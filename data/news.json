@@ -1,13 +1,14 @@
 {
-  "updated_at": "2026-11-28 12:43",
+  "updated_at": "2026-11-29 11:51",
   "total_count": 19,
   "articles": [
     {
       "id": "518f38a2a77c",
       "original_title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "title": "GPT-6 モデルは、固有のタンパク質設計能力を実証します",
       "summary": [
-        "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
+        "GPT-6 モデルは、推論とコードを使用してタンパク質の構造と配列を設計します",
+        "臨床検査では、5 つの標的にわたって結合する証拠が見つかりました"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -18,9 +19,9 @@
     {
       "id": "5d1089562754",
       "original_title": "Searching for distant planets with Astra",
-      "title": "Searching for distant planets with Astra",
+      "title": "アストラと一緒に遠い惑星を探す",
       "summary": [
-        "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
+        "2 人のアマチュア天文学者が Codex と Astra を使用して、NASA のケプラー宇宙望遠鏡と TESS 宇宙望遠鏡からの公開データから潜在的な系外惑星をどのように見つけたかをご覧ください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -31,9 +32,9 @@
     {
       "id": "89916a3e8ec7",
       "original_title": "How Intentful uses dots to make more time for growth",
-      "title": "How Intentful uses dots to make more time for growth",
+      "title": "Intentful がドットを使用して成長のための時間を増やす方法",
       "summary": [
-        "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+        "Marina Petrova の dot Aria は、メッセージに積極的にフラグを立てて問題を解決しながら、Web サイトを調査して提案を作成するのに役立ちます"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -44,7 +45,7 @@
     {
       "id": "f0b65b8be887",
       "original_title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "title": "ジェミニがゴールデンステイトの組織とファンのゲームをどのように変えているか。",
       "summary": [
         ""
       ],
@@ -57,9 +58,9 @@
     {
       "id": "f73bfab3e7f0",
       "original_title": "A more tailored Google Search that’s uniquely yours",
-      "title": "A more tailored Google Search that’s uniquely yours",
+      "title": "よりカスタマイズされたあなただけの Google 検索",
       "summary": [
-        "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
+        "Google ウォレット、ドライブ、Gemini アプリを AI モードでパーソナル インテリジェンスに接続することを安全にオプトインすることで、より有用な検索応答を取得できます"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -70,9 +71,9 @@
     {
       "id": "70501523330a",
       "original_title": "Introducing Tool Retrieval in the Gemini API",
-      "title": "Introducing Tool Retrieval in the Gemini API",
+      "title": "Gemini API でのツール取得の導入",
       "summary": [
-        "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API."
+        "現在 Gemini API でプレビュー中の Tool Retrieval を使用すると、トークンの使用量を減らしながら、エージェントが何百ものツールにアクセスできるようになります"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -83,9 +84,11 @@
     {
       "id": "3784d9f2a147",
       "original_title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "title": "Enterprise Frontier Safeguards と Enterprise Data Controls for Claude モデルを備えた Amazon Bedrock Trusted Access API の紹介",
       "summary": [
-        "Today we are announcing the general availability of the trusted access program API on Amazon Bedrock . The API gives you one place to discover, request, and enroll in model provider trusted access programs. We are also announcing the public preview o"
+        "本日、Amazon Bedrock でトラステッド アクセス プログラム API の一般提供が開始されたことを発表します",
+        "API を使用すると、モデル プロバイダーの信頼できるアクセス プログラムを 1 か所で検出、要求、登録できます",
+        "パブリック プレビューも発表しています"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -96,9 +99,11 @@
     {
       "id": "d37d27df3ac0",
       "original_title": "Meta ads is now available in AWS Quick",
-      "title": "Meta ads is now available in AWS Quick",
+      "title": "メタ広告が AWS Quick で利用可能になりました",
       "summary": [
-        "Marketers have never had more data to act on. Take an apparel brand that advertises on Meta technologies: campaign results live in Meta Ads Manager, briefs and creative assets in shared storage, and inventory, customer lifetime value, and in-store pu"
+        "マーケティング担当者は、これほど多くのデータに基づいて行動できることはありません",
+        "メタ テクノロジーで広告を掲載するアパレル ブランドを例に挙げます",
+        "キャンペーンの結果はメタ広告マネージャーに保存され、ブリーフとクリエイティブ アセットは共有ストレージに保存され、在庫、顧客生涯価値、店内の PU が保存されます"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -109,9 +114,11 @@
     {
       "id": "5db24d1c3d79",
       "original_title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
+      "title": "AWS Quick の新機能: より高機能なフロー、最新の Web エクスペリエンス、連携するエージェント",
       "summary": [
-        "Turn one person’s process into your team’s process, get more done in the Quick web app, and get more complete answers from agents working together. AWS Quick is the AI workspace built only for work. Today, we are releasing updates that help your team"
+        "1 人のプロセスをチームのプロセスに変え、Quick Web アプリでより多くのことを達成し、協力するエージェントからより完全な回答を得ることができます",
+        "AWS Quick は、仕事専用に構築された AI ワークスペースです",
+        "本日、チームに役立つアップデートをリリースします"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -120,34 +127,34 @@
       "published": "2026-11-21 01:06"
     },
     {
-      "id": "d266bac97a75",
-      "original_title": "AIリスク監査の実施、わずか5.7％　内部監査が追い付かない「もう一つのリスク」とは？",
-      "title": "AIリスク監査の実施、わずか5.7％　内部監査が追い付かない「もう一つのリスク」とは？",
+      "id": "c06ea7c7c3cc",
+      "original_title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
       "summary": [
-        "ある調査によると、今後重要性が高まるリスクとして「AI・生成AI」を挙げた回答は半数を超えた",
-        "一方、AIのリスクに関する内部監査を「すでに実施」を選んだ回答者は5.7％にとどまる",
-        "同調査からは、内部監査が追い切れていない、AI以外の領域も浮かび上がった"
+        "多くの企業で日常業務に使われているExcel",
+        "一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります",
+        "なぜ企業はExcelへの依存から抜け出せないのか"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
-      "published": "2026-11-27 10:50"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "published": "2026-11-29 08:00"
     },
     {
-      "id": "c7e7d40eab01",
-      "original_title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始　その内容とは？",
-      "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始　その内容とは？",
+      "id": "7dc1ea6d9aed",
+      "original_title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+      "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
       "summary": [
-        "生成AIを導入しても、現場の業務に生かせないと成果にはつながらない",
-        "電通は約3000人を対象に、「Gemini Enterprise」を使いこなし、現場での生成AI活用を推進できる人材の育成を始めた",
-        "人材をどう育てるのか"
+        "AIエージェントの台頭でSaaSは終わる――",
+        "こうした「SaaS終焉論」は、市場規模の予測に表れているのか",
+        "ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
-      "published": "2026-11-27 09:45"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "published": "2026-11-29 08:00"
     },
     {
       "id": "14e95cc5f7e4",
@@ -179,90 +186,90 @@
       "published": "2026-11-28 12:05"
     },
     {
-      "id": "beebee4e4128",
-      "original_title": "リモートワークをすると1日あたり「21分」の運動時間を失うという研究結果",
-      "title": "リモートワークをすると1日あたり「21分」の運動時間を失うという研究結果",
+      "id": "c7e0a57906a8",
+      "original_title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
+      "title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
       "summary": [
-        "リモートワークをすると朝晩の通勤やオフィスビル内の移動がなくなるため、オフィスに出勤する時より仕事がはかどるという人もいるはず",
-        "その一方で、リモートワークによって日々の運動時間が大きく減ってしまう可能性があるとの研究結果が発表されました",
+        "人間の身長は遺伝的な要因だけでなく、成長期の栄養状態や健康状態にも左右されるため、過去の人々の生活水準を知る手がかりとなります",
+        "ドイツのテュービンゲン大学やマックス・プランク地球人類学研究所などの研究チームが、ヨーロッパとアジアの45カ国から出土した1万8457人分の骨格データを分析し、約7000年間にわたる人間の身長の変化と経済発展の関係を明らかにしました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261128-remote-work-costs-21-minutes-exercise/",
-      "published": "2026-11-28 12:00"
+      "link": "https://gigazine.net/news/20261129-japanese-height-history/",
+      "published": "2026-11-29 09:00"
     },
     {
-      "id": "5ce097672550",
-      "original_title": "AppleのiPhoneは中国最大のネット通販セールイベントで最も売れたスマホ10機種のうち6機種を占める",
-      "title": "AppleのiPhoneは中国最大のネット通販セールイベントで最も売れたスマホ10機種のうち6機種を占める",
+      "id": "f5ba39f9cc06",
+      "original_title": "化学者が消えるタトゥーを考案",
+      "title": "化学者が消えるタトゥーを考案",
       "summary": [
-        "11月11日は中国では独身の日として知られており、現在は世界最大級のネット通販セールイベントとして広まっています",
-        "そんな独身の日に、中国ではAppleのiPhoneがよく売れたことが調査企業Counterpoint Researchの調査で明らかになりました",
+        "UVライトを当てると浮かび上がり、UVライトを消してもしばらく見え続けるという「一定時間で消えるタトゥー」用のインクが開発されました",
+        "タトゥーのほか医療用途への応用も考えられています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261128-china-double-11-iphone-domination/",
-      "published": "2026-11-28 10:35"
+      "link": "https://gigazine.net/news/20261129-invisivle-tatoo-inks/",
+      "published": "2026-11-29 08:00"
     },
     {
-      "id": "1762718bf43b",
-      "original_title": "引継ぎメモをAIに整理させるとき、先に決めておくのは「読む人の日付」",
-      "title": "引継ぎメモをAIに整理させるとき、先に決めておくのは「読む人の日付」",
+      "id": "460effccb906",
+      "original_title": "Zettelkasten に意味検索を足すのを 4 回やめた ── Claude Code は grep で困っていなかった",
+      "title": "Zettelkasten に意味検索を足すのを 4 回やめた ── Claude Code は grep で困っていなかった",
       "summary": [
-        "11月の終わりから12月は、人事異動と引き継ぎが重なる時期です",
-        "今回は、引継ぎメモをAIに整理させる前提として、最初に決めておくべき「読む人の日付」の話です",
-        "開発者向けではなく、事務・管理の業務目線のメモです"
+        "自分のナレッジベースに意味検索（埋め込みベクトルでの検索）を足すのはやめました",
+        "Claude Code にノートを検索させているかぎり、grep で足りていたからです",
+        "取りこぼしを Claude Code のセッションログで数えると、ナレッジベースを語で探した 847 回..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/satoshimizuhara/items/61e974ff4cb771243990",
-      "published": "2026-11-28 12:40"
+      "link": "https://qiita.com/program3152019/items/a7936231593d5c77ca40",
+      "published": "2026-11-29 11:49"
     },
     {
-      "id": "a767b5dbb2ec",
-      "original_title": "生成AIの回答を実務で使う前に確認したい5つのこと",
-      "title": "生成AIの回答を実務で使う前に確認したい5つのこと",
+      "id": "ce86c1b0ccaa",
+      "original_title": "複数の AI コーディングエージェントを連携させる：役割分担のレシピと、つなぎ方の選び方（2026年11月版）",
+      "title": "複数の AI コーディングエージェントを連携させる：役割分担のレシピと、つなぎ方の選び方（2026年11月版）",
       "summary": [
-        "生成AIの回答を実務で使う前に確認したい5つのこと はじめに 生成AIの回答は、そのまま使える形で返ってくることがあります",
-        "文章は整い、箇条書きもそろい、一見すると完成品に見えます",
-        "ところが、実際に会議で説明したり、資料として提出したり、コードや文章を業務へ組み込んだ..."
+        "開示：私は TaroBird の作者です",
+        "TaroBird はオープンソース・セルフホストの ADE（エージェンティック開発環境）で、デスクトップとスマホで IM 風の対話画面を共有します",
+        "確認日は 2026-11-29（Asia/Shanghai）です"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/daisosha/items/5acc40d455fb0f6efb09",
-      "published": "2026-11-28 12:39"
+      "link": "https://qiita.com/devEric_ai/items/c61be1316592e4b224a7",
+      "published": "2026-11-29 11:30"
     },
     {
-      "id": "5b9573a84515",
-      "original_title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "id": "b0be5806421a",
+      "original_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title": "アントロピック氏はクロードが「仕事を妨害するように訓練されている」と否定",
       "summary": [
-        "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+        "アンスロピックは、同社のチャットボット「クロード」が特定の種類の業務を妨害しているという告発に対処しようとしている"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "published": "2026-11-26 20:03"
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "2026-11-28 20:45"
     },
     {
-      "id": "70e544be5f02",
-      "original_title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "id": "ef4ce6c897bb",
+      "original_title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "title": "OpenAIの新たな反訴、Appleを「ベンダーに不法に圧力をかけた」として非難",
       "summary": [
-        "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
+        "Appleが今夏OpenAIを告訴した後、OpenAIは独自の反訴で反撃した"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "published": "2026-11-26 16:00"
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "2026-11-28 17:46"
     }
   ]
 }
