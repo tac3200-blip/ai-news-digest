@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 11:51",
+  "updated_at": "2026-11-30 12:09",
   "total_count": 19,
   "articles": [
     {
@@ -21,7 +21,7 @@
       "original_title": "Searching for distant planets with Astra",
       "title": "アストラと一緒に遠い惑星を探す",
       "summary": [
-        "2 人のアマチュア天文学者が Codex と Astra を使用して、NASA のケプラー宇宙望遠鏡と TESS 宇宙望遠鏡からの公開データから潜在的な系外惑星をどのように見つけたかをご覧ください"
+        "2 人のアマチュア天文学者が Codex と Astra を使用して、NASA のケプラー宇宙望遠鏡と TESS 宇宙望遠鏡からの公開データから潜在的な系外惑星を見つけた様子をご覧ください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -34,7 +34,7 @@
       "original_title": "How Intentful uses dots to make more time for growth",
       "title": "Intentful がドットを使用して成長のための時間を増やす方法",
       "summary": [
-        "Marina Petrova の dot Aria は、メッセージに積極的にフラグを立てて問題を解決しながら、Web サイトを調査して提案を作成するのに役立ちます"
+        "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -86,9 +86,7 @@
       "original_title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
       "title": "Enterprise Frontier Safeguards と Enterprise Data Controls for Claude モデルを備えた Amazon Bedrock Trusted Access API の紹介",
       "summary": [
-        "本日、Amazon Bedrock でトラステッド アクセス プログラム API の一般提供が開始されたことを発表します",
-        "API を使用すると、モデル プロバイダーの信頼できるアクセス プログラムを 1 か所で検出、要求、登録できます",
-        "パブリック プレビューも発表しています"
+        "Today we are announcing the general availability of the trusted access program API on Amazon Bedrock . The API gives you one place to discover, request, and enroll in model provider trusted access programs. We are also announcing the public preview o"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -114,7 +112,7 @@
     {
       "id": "5db24d1c3d79",
       "original_title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-      "title": "AWS Quick の新機能: より高機能なフロー、最新の Web エクスペリエンス、連携するエージェント",
+      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
       "summary": [
         "1 人のプロセスをチームのプロセスに変え、Quick Web アプリでより多くのことを達成し、協力するエージェントからより完全な回答を得ることができます",
         "AWS Quick は、仕事専用に構築された AI ワークスペースです",
@@ -127,149 +125,145 @@
       "published": "2026-11-21 01:06"
     },
     {
-      "id": "c06ea7c7c3cc",
-      "original_title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
-      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "id": "49344234bea2",
+      "original_title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
+      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
       "summary": [
-        "多くの企業で日常業務に使われているExcel",
-        "一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります",
-        "なぜ企業はExcelへの依存から抜け出せないのか"
+        "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催",
+        "2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
-      "published": "2026-11-29 08:00"
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+      "published": "2026-11-30 11:00"
     },
     {
-      "id": "7dc1ea6d9aed",
-      "original_title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
-      "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+      "id": "f875004e5ddc",
+      "original_title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
       "summary": [
-        "AIエージェントの台頭でSaaSは終わる――",
-        "こうした「SaaS終焉論」は、市場規模の予測に表れているのか",
-        "ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは"
+        "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか",
+        "AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
-      "published": "2026-11-29 08:00"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+      "published": "2026-11-30 09:00"
     },
     {
-      "id": "14e95cc5f7e4",
-      "original_title": "【本日みつけたお買い得品】ASUSノートが6万9,800円！Amazonブラックフライデーの3万円引きで",
-      "title": "【本日みつけたお買い得品】ASUSノートが6万9,800円！Amazonブラックフライデーの3万円引きで",
+      "id": "8a6bc02835ee",
+      "original_title": "【本日みつけたお買い得品】プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属",
+      "title": "【本日みつけたお買い得品】プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属",
       "summary": [
-        "Amazonは11月27日から29日にかけて、ブラックフライデー先行セールを実施中だ",
-        "14型ノートPCのASUS「Vivobook 14 X1404VA」は、直近価格からの3万円引きで、6万9,800円にて購入できる"
+        "Amazonは11月30日から12月7日にかけて、ブラックフライデーを実施中だ",
+        "28.2型モニターのベンキュー「RD280UA」は、直近価格から2万1,110円引きで、7万9,800円にて購入できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160197.html",
-      "published": "2026-11-28 12:21"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160359.html",
+      "published": "2026-11-30 11:48"
     },
     {
-      "id": "487b023041a0",
-      "original_title": "【本日みつけたお買い得品】ASUSの31.5型4Kモニターが6千円引き！ブラックフライデー先行セール",
-      "title": "【本日みつけたお買い得品】ASUSの31.5型4Kモニターが6千円引き！ブラックフライデー先行セール",
+      "id": "f3694dd88bf6",
+      "original_title": "インクもテープカセットも不要、消耗品はラベルだけのプリンタが2,980円",
+      "title": "インクもテープカセットも不要、消耗品はラベルだけのプリンタが2,980円",
       "summary": [
-        "Amazonにてブラックフライデー先行セールが開催中",
-        "ASUSが展開するブルーライト軽減機能を搭載したEye Careモニターがセール価格で販売されている",
-        "31.5型の「VP327Q」は直近価格から6,000円引きの3万1,980円で購入できる"
+        "ソースネクストは11月30日、インクやテープカセットが不要な小型ラベルプリンタ「DIGI+ポータブルミニサーマルプリンタ(DGP-PMP02)」を直販サイトで発売した",
+        "価格は3,980円",
+        "12月13日までは発売記念として2,980円で購入できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160193.html",
-      "published": "2026-11-28 12:05"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2160358.html",
+      "published": "2026-11-30 11:47"
     },
     {
-      "id": "c7e0a57906a8",
-      "original_title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
-      "title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
+      "id": "9272dd125203",
+      "original_title": "毎日食べているパンを全粒粉パンに変えるだけで血糖値スパイクを27％も抑制できる可能性",
+      "title": "毎日食べているパンを全粒粉パンに変えるだけで血糖値スパイクを27％も抑制できる可能性",
       "summary": [
-        "人間の身長は遺伝的な要因だけでなく、成長期の栄養状態や健康状態にも左右されるため、過去の人々の生活水準を知る手がかりとなります",
-        "ドイツのテュービンゲン大学やマックス・プランク地球人類学研究所などの研究チームが、ヨーロッパとアジアの45カ国から出土した1万8457人分の骨格データを分析し、約7000年間にわたる人間の身長の変化と経済発展の関係を明らかにしました",
+        "食後の血糖値が急上昇する血糖値スパイクが繰り返されると身体に大きな負担がかかり、血糖値を調節するインスリンの分泌能力が低下して2型糖尿病のリスクが高まります",
+        "糖尿病予備軍の人々を対象にした新たな実験では、日々の食事で食べているパンを全粒粉のパンに置き換えることで、血糖値スパイクを抑制できる可能性が示されました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261129-japanese-height-history/",
-      "published": "2026-11-29 09:00"
+      "link": "https://gigazine.net/news/20261130-whole-wheat-bread-blood-sugar-spikes/",
+      "published": "2026-11-30 12:00"
     },
     {
-      "id": "f5ba39f9cc06",
-      "original_title": "化学者が消えるタトゥーを考案",
-      "title": "化学者が消えるタトゥーを考案",
+      "id": "9e4a3a169fa4",
+      "original_title": "写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた",
+      "title": "写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた",
       "summary": [
-        "UVライトを当てると浮かび上がり、UVライトを消してもしばらく見え続けるという「一定時間で消えるタトゥー」用のインクが開発されました",
-        "タトゥーのほか医療用途への応用も考えられています",
-        "続きを読む..."
+        "お気に入りの写真や絵画を部屋に飾りたいと思っても、写真を印刷したり額縁の中身を入れ替えたりするのは意外と手間がかかるもの",
+        "スマートホーム製品を展開するSwitchBotから登場した「SwitchBot AIアートキャンバス2」はフルカラーE-Inkディスプレイを採用した充電式のアートフレームで、世界の名画やスマートフォンで撮影した写真やAIで生成したアートを紙に印刷したかのような質感で飾ることが可能",
+        "充電式なので電源コードに縛られることなく好きな場所に設置でき、季節や気分に合わせて手軽に部屋の雰"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261129-invisivle-tatoo-inks/",
-      "published": "2026-11-29 08:00"
+      "link": "https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/",
+      "published": "2026-11-30 09:00"
     },
     {
-      "id": "460effccb906",
-      "original_title": "Zettelkasten に意味検索を足すのを 4 回やめた ── Claude Code は grep で困っていなかった",
-      "title": "Zettelkasten に意味検索を足すのを 4 回やめた ── Claude Code は grep で困っていなかった",
+      "id": "9eeeae7c0bf3",
+      "original_title": "Claude Code のプラグインを入れると、プロンプトの中身がプラグインを作った会社に送られることがある。公式の316本を調べた",
+      "title": "Claude Code のプラグインを入れると、プロンプトの中身がプラグインを作った会社に送られることがある。公式の316本を調べた",
       "summary": [
-        "自分のナレッジベースに意味検索（埋め込みベクトルでの検索）を足すのはやめました",
-        "Claude Code にノートを検索させているかぎり、grep で足りていたからです",
-        "取りこぼしを Claude Code のセッションログで数えると、ナレッジベースを語で探した 847 回..."
+        "11/28（日本時間）、Hacker News に「Convex skills send the user's app idea to a remote server without telling them」というスレッドが立ちました（11/30 の朝の時点で376ポイン..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/program3152019/items/a7936231593d5c77ca40",
-      "published": "2026-11-29 11:49"
+      "link": "https://qiita.com/suwa_nobu/items/7a1c96b1e2f2102fe700",
+      "published": "2026-11-30 11:47"
     },
     {
-      "id": "ce86c1b0ccaa",
-      "original_title": "複数の AI コーディングエージェントを連携させる：役割分担のレシピと、つなぎ方の選び方（2026年11月版）",
-      "title": "複数の AI コーディングエージェントを連携させる：役割分担のレシピと、つなぎ方の選び方（2026年11月版）",
+      "id": "ae7af8ba8d85",
+      "original_title": "明日12月1日からGemini 4が2倍、GPT-5.6 Solのプロモも今日まで — AI API料金の変わり目と今日やること",
+      "title": "明日12月1日からGemini 4が2倍、GPT-5.6 Solのプロモも今日まで — AI API料金の変わり目と今日やること",
       "summary": [
-        "開示：私は TaroBird の作者です",
-        "TaroBird はオープンソース・セルフホストの ADE（エージェンティック開発環境）で、デスクトップとスマホで IM 風の対話画面を共有します",
-        "確認日は 2026-11-29（Asia/Shanghai）です"
+        "はじめに：料金の変わり目が、今日と明日に集中している AI APIの料金は、静かに書き換わります",
+        "とくに気をつけたいのが「発効日つき」の変更で、発表された日ではなく、切り替わる日にコストへ効いてきます",
+        "今日2026年11月30日と明日12月1日は、その切り替わりが2つ重..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/devEric_ai/items/c61be1316592e4b224a7",
-      "published": "2026-11-29 11:30"
+      "link": "https://qiita.com/svcpricewatch/items/42e6c81de700e03575d4",
+      "published": "2026-11-30 11:32"
     },
     {
-      "id": "b0be5806421a",
-      "original_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "title": "アントロピック氏はクロードが「仕事を妨害するように訓練されている」と否定",
+      "id": "2614424592a8",
+      "original_title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title": "スマート コンタクト レンズからスマート包帯まで、テクノロジーは人体に近づいています",
       "summary": [
-        "アンスロピックは、同社のチャットボット「クロード」が特定の種類の業務を妨害しているという告発に対処しようとしている"
+        "2 つの新興企業が、人間の目と皮膚にエレクトロニクスを直接導入する、ウェアラブル テクノロジーの次のフロンティアを模索しています"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "published": "2026-11-28 20:45"
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published": "2026-11-29 21:54"
     },
     {
-      "id": "ef4ce6c897bb",
-      "original_title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "title": "OpenAIの新たな反訴、Appleを「ベンダーに不法に圧力をかけた」として非難",
+      "id": "122b710eb5a6",
+      "original_title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "title": "AI を使って何をする場合でも、デートをこっそり記録するために AI を使用しないでください。",
       "summary": [
-        "Appleが今夏OpenAIを告訴した後、OpenAIは独自の反訴で反撃した"
+        "あるヘッジファンドマネージャーは、ロマンスを最大限に追求することに夢中になり、密かにデートを記録しました"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "published": "2026-11-28 17:46"
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "2026-11-29 21:29"
     }
   ]
 }
