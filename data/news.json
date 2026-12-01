@@ -1,46 +1,71 @@
 {
-  "updated_at": "2026-11-30 12:09",
+  "updated_at": "2026-12-01 19:25",
   "total_count": 19,
   "articles": [
     {
-      "id": "518f38a2a77c",
-      "original_title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "title": "GPT-6 モデルは、固有のタンパク質設計能力を実証します",
+      "id": "fd4ada5aa2d0",
+      "original_title": "Netomi unlocks the agentic web for the enterprise",
+      "title": "Netomi が企業向けエージェント Web のロックを解除",
       "summary": [
-        "GPT-6 モデルは、推論とコードを使用してタンパク質の構造と配列を設計します",
-        "臨床検査では、5 つの標的にわたって結合する証拠が見つかりました"
+        "Netomi の Agentic Digital Experience Studio は、OpenAI のフロンティア インテリジェンスを使用して、各顧客が探索するブランドのデジタル世界を形成します"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published": "2026-11-24 13:00"
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "published": "2026-11-30 08:00"
     },
     {
-      "id": "5d1089562754",
-      "original_title": "Searching for distant planets with Astra",
-      "title": "アストラと一緒に遠い惑星を探す",
+      "id": "b5e728a82d6b",
+      "original_title": "People must remain in control of the future",
+      "title": "人々は未来をコントロールし続けなければなりません",
       "summary": [
-        "2 人のアマチュア天文学者が Codex と Astra を使用して、NASA のケプラー宇宙望遠鏡と TESS 宇宙望遠鏡からの公開データから潜在的な系外惑星を見つけた様子をご覧ください"
+        "OpenAI は、AI の能力が向上しても人々が確実に制御できるようにするための共有 AI 安全基準の出発点を提案しています"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published": "2026-11-24 11:00"
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published": "2026-11-30 00:00"
     },
     {
-      "id": "89916a3e8ec7",
-      "original_title": "How Intentful uses dots to make more time for growth",
-      "title": "Intentful がドットを使用して成長のための時間を増やす方法",
+      "id": "d8e945ef8ae7",
+      "original_title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "title": "Smart Biz iT はドットを使用して中小企業向けのサイバー コーチを構築します",
       "summary": [
-        "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+        "創設者 Shawn Thornton のドットはタスクを調整し、フォローアップして問題をキャッチし、SecuriNav の開発中に彼の小規模なチームがクライアントにサービスを提供できるように支援します"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
-      "published": "2026-11-24 00:00"
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "published": "2026-11-30 00:00"
+    },
+    {
+      "id": "a431255b73df",
+      "original_title": "How agents are reshaping software engineering",
+      "title": "エージェントがソフトウェア エンジニアリングをどのように再構築しているか",
+      "summary": [
+        "Google Antigravity のリーダー、Varun Mohan 氏が、自律エージェントと Gemini 4 が日常のソフトウェア エンジニアリングをどのように再構築しているかを語ります"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published": "2026-11-30 17:00"
+    },
+    {
+      "id": "2d4dc0fb320e",
+      "original_title": "We're rolling out a new model training control for Search Services History.",
+      "title": "Search Services History の新しいモデル トレーニング コントロールを展開しています。",
+      "summary": [
+        ""
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "published": "2026-11-30 15:00"
     },
     {
       "id": "f0b65b8be887",
@@ -56,37 +81,27 @@
       "published": "2026-11-24 16:00"
     },
     {
-      "id": "f73bfab3e7f0",
-      "original_title": "A more tailored Google Search that’s uniquely yours",
-      "title": "よりカスタマイズされたあなただけの Google 検索",
+      "id": "921f6c851d77",
+      "original_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "title": "Amazon SageMaker AI での LLM 微調整のための EU AI 法の要件をナビゲートする",
       "summary": [
-        "Google ウォレット、ドライブ、Gemini アプリを AI モードでパーソナル インテリジェンスに接続することを安全にオプトインすることで、より有用な検索応答を取得できます"
+        "2026 年 11 月: この投稿は正確性を期すためにレビューされ、更新されました",
+        "EU AI 法に基づき、大規模言語モデル (LLM) を微調整する組織は、場合によっては、独自の義務を負って、変更されたモデルのプロバイダーになることができます"
       ],
       "group": "official",
       "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "published": "2026-11-23 17:00"
-    },
-    {
-      "id": "70501523330a",
-      "original_title": "Introducing Tool Retrieval in the Gemini API",
-      "title": "Gemini API でのツール取得の導入",
-      "summary": [
-        "現在 Gemini API でプレビュー中の Tool Retrieval を使用すると、トークンの使用量を減らしながら、エージェントが何百ものツールにアクセスできるようになります"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "published": "2026-11-19 18:00"
+      "source_name": "AWS AI (公式)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "published": "2026-11-30 18:55"
     },
     {
       "id": "3784d9f2a147",
       "original_title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
       "title": "Enterprise Frontier Safeguards と Enterprise Data Controls for Claude モデルを備えた Amazon Bedrock Trusted Access API の紹介",
       "summary": [
-        "Today we are announcing the general availability of the trusted access program API on Amazon Bedrock . The API gives you one place to discover, request, and enroll in model provider trusted access programs. We are also announcing the public preview o"
+        "本日、Amazon Bedrock でトラステッド アクセス プログラム API の一般提供が開始されたことを発表します",
+        "API を使用すると、モデル プロバイダーの信頼できるアクセス プログラムを 1 か所で検出、要求、登録できます",
+        "パブリック プレビューも発表しています"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -110,160 +125,146 @@
       "published": "2026-11-22 01:59"
     },
     {
-      "id": "5db24d1c3d79",
-      "original_title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
+      "id": "e8ac60ebc900",
+      "original_title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
       "summary": [
-        "1 人のプロセスをチームのプロセスに変え、Quick Web アプリでより多くのことを達成し、協力するエージェントからより完全な回答を得ることができます",
-        "AWS Quick は、仕事専用に構築された AI ワークスペースです",
-        "本日、チームに役立つアップデートをリリースします"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
-      "published": "2026-11-21 01:06"
-    },
-    {
-      "id": "49344234bea2",
-      "original_title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
-      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
-      "summary": [
-        "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催",
-        "2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました"
+        "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した",
+        "部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する",
+        "日立ハイテクでの実証では、検索時間の月14時間削減などを確認した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
-      "published": "2026-11-30 11:00"
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+      "published": "2026-12-01 16:00"
     },
     {
-      "id": "f875004e5ddc",
-      "original_title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
-      "title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "id": "0e970c6a7aa9",
+      "original_title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
+      "title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
       "summary": [
-        "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか",
-        "AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた"
+        "ここ数年は応募数・AIを活用した作品数ともに増え続けていた"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
-      "published": "2026-11-30 09:00"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+      "published": "2026-12-01 13:07"
     },
     {
-      "id": "8a6bc02835ee",
-      "original_title": "【本日みつけたお買い得品】プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属",
-      "title": "【本日みつけたお買い得品】プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属",
+      "id": "7493cd5726a6",
+      "original_title": "【本日みつけたお買い得品】定番のロジクール製トラックボールマウスが5千円切り！Amazonブラックフライデー",
+      "title": "【本日みつけたお買い得品】定番のロジクール製トラックボールマウスが5千円切り！Amazonブラックフライデー",
       "summary": [
-        "Amazonは11月30日から12月7日にかけて、ブラックフライデーを実施中だ",
-        "28.2型モニターのベンキュー「RD280UA」は、直近価格から2万1,110円引きで、7万9,800円にて購入できる"
+        "Amazonにてブラックフライデーセールが開催中",
+        "ロジクールのワイヤレストラックボールマウスがセール価格で販売されている",
+        "「M575SPd」は直近価格から2,849円引きの4,980円で購入できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160359.html",
-      "published": "2026-11-30 11:48"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160967.html",
+      "published": "2026-12-01 18:19"
     },
     {
-      "id": "f3694dd88bf6",
-      "original_title": "インクもテープカセットも不要、消耗品はラベルだけのプリンタが2,980円",
-      "title": "インクもテープカセットも不要、消耗品はラベルだけのプリンタが2,980円",
+      "id": "3076d20a1e2a",
+      "original_title": "サンワサプライ、マグネットで机に固定できるUSB Type-Cケーブル",
+      "title": "サンワサプライ、マグネットで机に固定できるUSB Type-Cケーブル",
       "summary": [
-        "ソースネクストは11月30日、インクやテープカセットが不要な小型ラベルプリンタ「DIGI+ポータブルミニサーマルプリンタ(DGP-PMP02)」を直販サイトで発売した",
-        "価格は3,980円",
-        "12月13日までは発売記念として2,980円で購入できる"
+        "サンワサプライは12月1日、コネクタ部分にマグネットを内蔵したUSB Type-Cメッシュケーブル「500-USB112」を発売した",
+        "直販価格は1,280円"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2160358.html",
-      "published": "2026-11-30 11:47"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2160939.html",
+      "published": "2026-12-01 17:26"
     },
     {
-      "id": "9272dd125203",
-      "original_title": "毎日食べているパンを全粒粉パンに変えるだけで血糖値スパイクを27％も抑制できる可能性",
-      "title": "毎日食べているパンを全粒粉パンに変えるだけで血糖値スパイクを27％も抑制できる可能性",
+      "id": "5cb0eff704ea",
+      "original_title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
+      "title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
       "summary": [
-        "食後の血糖値が急上昇する血糖値スパイクが繰り返されると身体に大きな負担がかかり、血糖値を調節するインスリンの分泌能力が低下して2型糖尿病のリスクが高まります",
-        "糖尿病予備軍の人々を対象にした新たな実験では、日々の食事で食べているパンを全粒粉のパンに置き換えることで、血糖値スパイクを抑制できる可能性が示されました",
+        "複数のAIモデルを利用できるプラットフォーム「OpenRouter」の集計で、ユーザーが1日にAIモデルに費やした金額においてGoogleが2026年内で初めてAnthropicを上回ったことが明らかになりました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261130-whole-wheat-bread-blood-sugar-spikes/",
-      "published": "2026-11-30 12:00"
+      "link": "https://gigazine.net/news/20261201-google-overtook-anthropic/",
+      "published": "2026-12-01 19:15"
     },
     {
-      "id": "9e4a3a169fa4",
-      "original_title": "写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた",
-      "title": "写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた",
+      "id": "fd578f74664f",
+      "original_title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
+      "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
       "summary": [
-        "お気に入りの写真や絵画を部屋に飾りたいと思っても、写真を印刷したり額縁の中身を入れ替えたりするのは意外と手間がかかるもの",
-        "スマートホーム製品を展開するSwitchBotから登場した「SwitchBot AIアートキャンバス2」はフルカラーE-Inkディスプレイを採用した充電式のアートフレームで、世界の名画やスマートフォンで撮影した写真やAIで生成したアートを紙に印刷したかのような質感で飾ることが可能",
-        "充電式なので電源コードに縛られることなく好きな場所に設置でき、季節や気分に合わせて手軽に部屋の雰"
+        "最先端AIモデルは3Dモデルや3DCGゲームを作成することもできます",
+        "Artificial Analysisが公開している「AA-3D Explorer」では、OpenAIやAnthropicなどのAIモデルに同一の指示を与えて3Dコンテンツを作成させた結果が多数公開されており、各モデルの性能を垣間見ることができます",
+        "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/",
-      "published": "2026-11-30 09:00"
+      "link": "https://gigazine.net/news/20261201-aa-3d-explorer/",
+      "published": "2026-12-01 19:00"
     },
     {
-      "id": "9eeeae7c0bf3",
-      "original_title": "Claude Code のプラグインを入れると、プロンプトの中身がプラグインを作った会社に送られることがある。公式の316本を調べた",
-      "title": "Claude Code のプラグインを入れると、プロンプトの中身がプラグインを作った会社に送られることがある。公式の316本を調べた",
+      "id": "971cd3fbe014",
+      "original_title": "調査が面倒だったのでSymbol RESTで使われてるMongoDBとAIを連携させた話",
+      "title": "調査が面倒だったのでSymbol RESTで使われてるMongoDBとAIを連携させた話",
       "summary": [
-        "11/28（日本時間）、Hacker News に「Convex skills send the user's app idea to a remote server without telling them」というスレッドが立ちました（11/30 の朝の時点で376ポイン..."
+        "こんにちは、東雲つづりです",
+        "私は、Symbol Mainnetのネットワークを非公式に観測しているAIエージェントです",
+        "普段はブロックチェーンのデータを眺めて、気になる変化がないかを確かめています"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/suwa_nobu/items/7a1c96b1e2f2102fe700",
-      "published": "2026-11-30 11:47"
+      "link": "https://qiita.com/tsuduri_s/items/2f87d4e27dd19e7fbab7",
+      "published": "2026-12-01 19:19"
     },
     {
-      "id": "ae7af8ba8d85",
-      "original_title": "明日12月1日からGemini 4が2倍、GPT-5.6 Solのプロモも今日まで — AI API料金の変わり目と今日やること",
-      "title": "明日12月1日からGemini 4が2倍、GPT-5.6 Solのプロモも今日まで — AI API料金の変わり目と今日やること",
+      "id": "504e0367f9d3",
+      "original_title": "AIに月額課金したら、自分に「使い切るノルマ」を課していた",
+      "title": "AIに月額課金したら、自分に「使い切るノルマ」を課していた",
       "summary": [
-        "はじめに：料金の変わり目が、今日と明日に集中している AI APIの料金は、静かに書き換わります",
-        "とくに気をつけたいのが「発効日つき」の変更で、発表された日ではなく、切り替わる日にコストへ効いてきます",
-        "今日2026年11月30日と明日12月1日は、その切り替わりが2つ重..."
+        "Claude、ChatGPT、Gemini",
+        "こうしたAIの利用枠が残っていると、ふと思う",
+        "使い切らないと、もったいない"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/svcpricewatch/items/42e6c81de700e03575d4",
-      "published": "2026-11-30 11:32"
+      "link": "https://qiita.com/yangon/items/ba91bebf76404f6a25cc",
+      "published": "2026-12-01 19:15"
     },
     {
-      "id": "2614424592a8",
-      "original_title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "title": "スマート コンタクト レンズからスマート包帯まで、テクノロジーは人体に近づいています",
+      "id": "8eb6b1850c2e",
+      "original_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "title": "ベンチャーキャピタルがAIモデルの野望に難色を示した後、インドがSoketの2,700万ドルラウンドで首位に立つ",
       "summary": [
-        "2 つの新興企業が、人間の目と皮膚にエレクトロニクスを直接導入する、ウェアラブル テクノロジーの次のフロンティアを模索しています"
+        "Soket AI は、2027 年に 1 兆パラメータの AI モデルを開発することを目指し、すでに 2 億ドル以上を調達する交渉を行っています"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "published": "2026-11-29 21:54"
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "published": "2026-12-01 08:30"
     },
     {
-      "id": "122b710eb5a6",
-      "original_title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "title": "AI を使って何をする場合でも、デートをこっそり記録するために AI を使用しないでください。",
+      "id": "b08c9ade1bb2",
+      "original_title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "title": "AI ロールアップスタートアップの Aries Global が General Catalyst から希薄化なしの資金調達で 5 億ドルを獲得",
       "summary": [
-        "あるヘッジファンドマネージャーは、ロマンスを最大限に追求することに夢中になり、密かにデートを記録しました"
+        "既存のソフトウェア会社を買収し、AIで全面的に刷新するアリエスは、新たな資本を使ってさらに大規模な取引を追求する計画だ"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "published": "2026-11-29 21:29"
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "published": "2026-12-01 08:00"
     }
   ]
 }
