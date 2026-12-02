@@ -1,13 +1,39 @@
 {
-  "updated_at": "2026-12-01 19:25",
+  "updated_at": "2026-12-03 02:15",
   "total_count": 19,
   "articles": [
     {
+      "id": "467f00df6c38",
+      "original_title": "Bringing dots to more people in ChatGPT",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": [
+        "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "2026-12-02 00:00"
+    },
+    {
+      "id": "ceccd9742667",
+      "original_title": "OpenAI and AWS expand partnership at re:Invent",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": [
+        "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-01 16:30"
+    },
+    {
       "id": "fd4ada5aa2d0",
       "original_title": "Netomi unlocks the agentic web for the enterprise",
-      "title": "Netomi が企業向けエージェント Web のロックを解除",
+      "title": "Netomi unlocks the agentic web for the enterprise",
       "summary": [
-        "Netomi の Agentic Digital Experience Studio は、OpenAI のフロンティア インテリジェンスを使用して、各顧客が探索するブランドのデジタル世界を形成します"
+        "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -16,37 +42,11 @@
       "published": "2026-11-30 08:00"
     },
     {
-      "id": "b5e728a82d6b",
-      "original_title": "People must remain in control of the future",
-      "title": "人々は未来をコントロールし続けなければなりません",
-      "summary": [
-        "OpenAI は、AI の能力が向上しても人々が確実に制御できるようにするための共有 AI 安全基準の出発点を提案しています"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "published": "2026-11-30 00:00"
-    },
-    {
-      "id": "d8e945ef8ae7",
-      "original_title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "title": "Smart Biz iT はドットを使用して中小企業向けのサイバー コーチを構築します",
-      "summary": [
-        "創設者 Shawn Thornton のドットはタスクを調整し、フォローアップして問題をキャッチし、SecuriNav の開発中に彼の小規模なチームがクライアントにサービスを提供できるように支援します"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "published": "2026-11-30 00:00"
-    },
-    {
       "id": "a431255b73df",
       "original_title": "How agents are reshaping software engineering",
-      "title": "エージェントがソフトウェア エンジニアリングをどのように再構築しているか",
+      "title": "How agents are reshaping software engineering",
       "summary": [
-        "Google Antigravity のリーダー、Varun Mohan 氏が、自律エージェントと Gemini 4 が日常のソフトウェア エンジニアリングをどのように再構築しているかを語ります"
+        "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -57,7 +57,7 @@
     {
       "id": "2d4dc0fb320e",
       "original_title": "We're rolling out a new model training control for Search Services History.",
-      "title": "Search Services History の新しいモデル トレーニング コントロールを展開しています。",
+      "title": "We're rolling out a new model training control for Search Services History.",
       "summary": [
         ""
       ],
@@ -70,7 +70,7 @@
     {
       "id": "f0b65b8be887",
       "original_title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "title": "ジェミニがゴールデンステイトの組織とファンのゲームをどのように変えているか。",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
       "summary": [
         ""
       ],
@@ -83,10 +83,9 @@
     {
       "id": "921f6c851d77",
       "original_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "title": "Amazon SageMaker AI での LLM 微調整のための EU AI 法の要件をナビゲートする",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
       "summary": [
-        "2026 年 11 月: この投稿は正確性を期すためにレビューされ、更新されました",
-        "EU AI 法に基づき、大規模言語モデル (LLM) を微調整する組織は、場合によっては、独自の義務を負って、変更されたモデルのプロバイダーになることができます"
+        "November 2026: This post was reviewed and updated for accuracy. Under the EU AI Act, organizations that fine-tune large language models (LLMs) can in some cases become providers of the modified model, with obligations of their own. The European Commi"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -97,11 +96,9 @@
     {
       "id": "3784d9f2a147",
       "original_title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "title": "Enterprise Frontier Safeguards と Enterprise Data Controls for Claude モデルを備えた Amazon Bedrock Trusted Access API の紹介",
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
       "summary": [
-        "本日、Amazon Bedrock でトラステッド アクセス プログラム API の一般提供が開始されたことを発表します",
-        "API を使用すると、モデル プロバイダーの信頼できるアクセス プログラムを 1 か所で検出、要求、登録できます",
-        "パブリック プレビューも発表しています"
+        "Today we are announcing the general availability of the trusted access program API on Amazon Bedrock . The API gives you one place to discover, request, and enroll in model provider trusted access programs. We are also announcing the public preview o"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -112,11 +109,9 @@
     {
       "id": "d37d27df3ac0",
       "original_title": "Meta ads is now available in AWS Quick",
-      "title": "メタ広告が AWS Quick で利用可能になりました",
+      "title": "Meta ads is now available in AWS Quick",
       "summary": [
-        "マーケティング担当者は、これほど多くのデータに基づいて行動できることはありません",
-        "メタ テクノロジーで広告を掲載するアパレル ブランドを例に挙げます",
-        "キャンペーンの結果はメタ広告マネージャーに保存され、ブリーフとクリエイティブ アセットは共有ストレージに保存され、在庫、顧客生涯価値、店内の PU が保存されます"
+        "Marketers have never had more data to act on. Take an apparel brand that advertises on Meta technologies: campaign results live in Meta Ads Manager, briefs and creative assets in shared storage, and inventory, customer lifetime value, and in-store pu"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -125,146 +120,145 @@
       "published": "2026-11-22 01:59"
     },
     {
-      "id": "e8ac60ebc900",
-      "original_title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
-      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "id": "aeba7d5b701d",
+      "original_title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
+      "title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
       "summary": [
-        "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した",
-        "部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する",
-        "日立ハイテクでの実証では、検索時間の月14時間削減などを確認した"
+        "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した",
+        "発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
-      "published": "2026-12-01 16:00"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "published": "2026-12-02 17:30"
     },
     {
-      "id": "0e970c6a7aa9",
-      "original_title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
-      "title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
+      "id": "2fb3de6c9c62",
+      "original_title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
+      "title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
       "summary": [
-        "ここ数年は応募数・AIを活用した作品数ともに増え続けていた"
+        "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した",
+        "AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
-      "published": "2026-12-01 13:07"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+      "published": "2026-12-02 17:00"
     },
     {
-      "id": "7493cd5726a6",
-      "original_title": "【本日みつけたお買い得品】定番のロジクール製トラックボールマウスが5千円切り！Amazonブラックフライデー",
-      "title": "【本日みつけたお買い得品】定番のロジクール製トラックボールマウスが5千円切り！Amazonブラックフライデー",
+      "id": "bc0ade66b830",
+      "original_title": "RTX SparkがLinuxに対応。UbuntuとOmarchyで",
+      "title": "RTX SparkがLinuxに対応。UbuntuとOmarchyで",
       "summary": [
-        "Amazonにてブラックフライデーセールが開催中",
-        "ロジクールのワイヤレストラックボールマウスがセール価格で販売されている",
-        "「M575SPd」は直近価格から2,849円引きの4,980円で購入できる"
+        "NVIDIAのPC向けチップ「RTX Spark」を搭載するシステムで、Linuxがサポートされた",
+        "同社が12月1日に発表したもので、UbuntuおよびOmarchyが実験的な対応ディストリビューションとして提供される"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160967.html",
-      "published": "2026-12-01 18:19"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2161306.html",
+      "published": "2026-12-02 17:12"
     },
     {
-      "id": "3076d20a1e2a",
-      "original_title": "サンワサプライ、マグネットで机に固定できるUSB Type-Cケーブル",
-      "title": "サンワサプライ、マグネットで机に固定できるUSB Type-Cケーブル",
+      "id": "bf8b6f28eebf",
+      "original_title": "PCで動くAIにスマホから話しかけて指示、「OpenCode Mobile」登場",
+      "title": "PCで動くAIにスマホから話しかけて指示、「OpenCode Mobile」登場",
       "summary": [
-        "サンワサプライは12月1日、コネクタ部分にマグネットを内蔵したUSB Type-Cメッシュケーブル「500-USB112」を発売した",
-        "直販価格は1,280円"
+        "Anomalyは11月30日、PC上で動作するコーディングエージェント「OpenCode」をスマートフォンから操作できるアプリ「OpenCode Mobile」を公開した",
+        "iPhoneおよびAndroidに対応する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2160939.html",
-      "published": "2026-12-01 17:26"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2161307.html",
+      "published": "2026-12-02 17:11"
     },
     {
-      "id": "5cb0eff704ea",
-      "original_title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
-      "title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
+      "id": "ac01ee305319",
+      "original_title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
+      "title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
       "summary": [
-        "複数のAIモデルを利用できるプラットフォーム「OpenRouter」の集計で、ユーザーが1日にAIモデルに費やした金額においてGoogleが2026年内で初めてAnthropicを上回ったことが明らかになりました",
+        "X(旧Twitter)・YouTube・Instagram・Blueskyなど複数のSNSを並行して運用していると、投稿予約・サムネイル作成・動画編集・コメントやDMの確認が別々のサービスへ分散して手間がかかります",
+        "こうした投稿作成・予約投稿・自動再投稿・受信箱管理・画像編集・動画編集・GitHubリリースやRSSからの自動投稿ワークフローまでを1つの画面にまとめ、Dockerコンテナ1つでPostgreSQLごと手軽にセルフホストできる無料のオープンソースツール「OpenPost」を実際に構築"
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261202-openpost/",
+      "published": "2026-12-02 23:00"
+    },
+    {
+      "id": "f4fca82cbd95",
+      "original_title": "いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー",
+      "title": "いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー",
+      "summary": [
+        "家電ごとにそれぞれ分かれているリモコンを1つにまとめることができるスマートリモコン「SwitchBot ハブ」シリーズに、スマートスピーカーがなくても単体でAI音声操作が可能な「SwitchBot ハブ4」が2026年12月20日(日)から加わります",
+        "新しいハブで生活がどのように変化することになるのか、実際に音声操作を試してみました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261201-google-overtook-anthropic/",
-      "published": "2026-12-01 19:15"
+      "link": "https://gigazine.net/news/20261202-switchbot-hub4/",
+      "published": "2026-12-02 09:00"
     },
     {
-      "id": "fd578f74664f",
-      "original_title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
-      "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
+      "id": "9c5cd6d423fd",
+      "original_title": "AIがあった方が便利だけど、AIがない方が楽しいかもしれない",
+      "title": "AIがあった方が便利だけど、AIがない方が楽しいかもしれない",
       "summary": [
-        "最先端AIモデルは3Dモデルや3DCGゲームを作成することもできます",
-        "Artificial Analysisが公開している「AA-3D Explorer」では、OpenAIやAnthropicなどのAIモデルに同一の指示を与えて3Dコンテンツを作成させた結果が多数公開されており、各モデルの性能を垣間見ることができます",
-        "続きを読む..."
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261201-aa-3d-explorer/",
-      "published": "2026-12-01 19:00"
-    },
-    {
-      "id": "971cd3fbe014",
-      "original_title": "調査が面倒だったのでSymbol RESTで使われてるMongoDBとAIを連携させた話",
-      "title": "調査が面倒だったのでSymbol RESTで使われてるMongoDBとAIを連携させた話",
-      "summary": [
-        "こんにちは、東雲つづりです",
-        "私は、Symbol Mainnetのネットワークを非公式に観測しているAIエージェントです",
-        "普段はブロックチェーンのデータを眺めて、気になる変化がないかを確かめています"
+        "はじめに 僕は普段からかなりAIを使っています",
+        "文章作成とか、調べ物とか、勉強とか、プログラミングとか",
+        "本当にいろいろなことに使っています"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/tsuduri_s/items/2f87d4e27dd19e7fbab7",
-      "published": "2026-12-01 19:19"
+      "link": "https://qiita.com/duck_ahiru_Z/items/d00eae270ed9c33e4411",
+      "published": "2026-12-03 02:11"
     },
     {
-      "id": "504e0367f9d3",
-      "original_title": "AIに月額課金したら、自分に「使い切るノルマ」を課していた",
-      "title": "AIに月額課金したら、自分に「使い切るノルマ」を課していた",
+      "id": "86b41236ad7a",
+      "original_title": "ディープフェイク検出結果を判定根拠にしてはいけない理由：NIST AI 100-4の指摘と音声クローン・ビデオ認証悪用の事例（技術メモ）",
+      "title": "ディープフェイク検出結果を判定根拠にしてはいけない理由：NIST AI 100-4の指摘と音声クローン・ビデオ認証悪用の事例（技術メモ）",
       "summary": [
-        "Claude、ChatGPT、Gemini",
-        "こうしたAIの利用枠が残っていると、ふと思う",
-        "使い切らないと、もったいない"
+        "数値・推奨事項は末尾の出典の範囲に限定しています",
+        "製品紹介ではなく、ディープフェイク検出（deepfake detection）の結果をシステムや業務フローでどう扱うかを整理するためのメモです",
+        "背景 「動画や音声がディープフェイクかどうかを判定して、その結果で処理を分..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/yangon/items/ba91bebf76404f6a25cc",
-      "published": "2026-12-01 19:15"
+      "link": "https://qiita.com/biometric-vision/items/64df09cfd93bbd15cb43",
+      "published": "2026-12-03 01:32"
     },
     {
-      "id": "8eb6b1850c2e",
-      "original_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "title": "ベンチャーキャピタルがAIモデルの野望に難色を示した後、インドがSoketの2,700万ドルラウンドで首位に立つ",
+      "id": "06aa986e2186",
+      "original_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
       "summary": [
-        "Soket AI は、2027 年に 1 兆パラメータの AI モデルを開発することを目指し、すでに 2 億ドル以上を調達する交渉を行っています"
+        "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "published": "2026-12-01 08:30"
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "published": "2026-12-02 17:02"
     },
     {
-      "id": "b08c9ade1bb2",
-      "original_title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "title": "AI ロールアップスタートアップの Aries Global が General Catalyst から希薄化なしの資金調達で 5 億ドルを獲得",
+      "id": "8703725aa6ed",
+      "original_title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
       "summary": [
-        "既存のソフトウェア会社を買収し、AIで全面的に刷新するアリエスは、新たな資本を使ってさらに大規模な取引を追求する計画だ"
+        "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "published": "2026-12-01 08:00"
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "published": "2026-12-02 16:55"
     }
   ]
 }
