@@ -1,45 +1,71 @@
 {
-  "updated_at": "2026-12-03 02:15",
+  "updated_at": "2026-12-04 06:21",
   "total_count": 19,
   "articles": [
     {
-      "id": "467f00df6c38",
-      "original_title": "Bringing dots to more people in ChatGPT",
-      "title": "Bringing dots to more people in ChatGPT",
+      "id": "62da3487e385",
+      "original_title": "How we measure alignment",
+      "title": "How we measure alignment",
       "summary": [
-        "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+        "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "published": "2026-12-02 00:00"
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "published": "2026-12-03 12:00"
     },
     {
-      "id": "ceccd9742667",
-      "original_title": "OpenAI and AWS expand partnership at re:Invent",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "id": "fe61d534b14a",
+      "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "summary": [
-        "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026",
-      "published": "2026-12-01 16:30"
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "published": "2026-12-03 14:00"
     },
     {
-      "id": "fd4ada5aa2d0",
-      "original_title": "Netomi unlocks the agentic web for the enterprise",
-      "title": "Netomi unlocks the agentic web for the enterprise",
+      "id": "8dc54995d77e",
+      "original_title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "summary": [
-        "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+        "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "published": "2026-11-30 08:00"
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "published": "2026-12-03 08:00"
+    },
+    {
+      "id": "0c898ce9b453",
+      "original_title": "Introducing mid-conversation instructions in the Gemini API",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": [
+        "Update system instructions and tools mid-conversation while preserving your prompt cache."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "published": "2026-12-03 18:00"
+    },
+    {
+      "id": "be7f78e4f9df",
+      "original_title": "3 Gemini holiday trends — and prompts to try",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": [
+        "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "published": "2026-12-03 14:00"
     },
     {
       "id": "a431255b73df",
@@ -53,32 +79,6 @@
       "source_name": "Google AI (公式)",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "published": "2026-11-30 17:00"
-    },
-    {
-      "id": "2d4dc0fb320e",
-      "original_title": "We're rolling out a new model training control for Search Services History.",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": [
-        ""
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "published": "2026-11-30 15:00"
-    },
-    {
-      "id": "f0b65b8be887",
-      "original_title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": [
-        ""
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "published": "2026-11-24 16:00"
     },
     {
       "id": "921f6c851d77",
@@ -120,145 +120,142 @@
       "published": "2026-11-22 01:59"
     },
     {
-      "id": "aeba7d5b701d",
-      "original_title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
-      "title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
+      "id": "5003f26eb16c",
+      "original_title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+      "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
       "summary": [
-        "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した",
-        "発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ"
+        "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
-      "published": "2026-12-02 17:30"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+      "published": "2026-12-03 17:44"
     },
     {
-      "id": "2fb3de6c9c62",
-      "original_title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
-      "title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
+      "id": "503955997a79",
+      "original_title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+      "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
       "summary": [
-        "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した",
-        "AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする"
+        "安川電機は、両手を使った複雑な作業に対応する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始した",
+        "計15軸の自由度や内蔵カメラ、新開発のトルクセンサーを備え、これまで人に依存してきた複雑作業の自動化を支援する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
-      "published": "2026-12-02 17:00"
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
+      "published": "2026-12-03 14:00"
     },
     {
-      "id": "bc0ade66b830",
-      "original_title": "RTX SparkがLinuxに対応。UbuntuとOmarchyで",
-      "title": "RTX SparkがLinuxに対応。UbuntuとOmarchyで",
+      "id": "33815f166cc4",
+      "original_title": "【やじうまミニレビュー】専属の同時通訳者を持ち歩ける!? SIM対応AIレコーダー「iFLYTEK S6」",
+      "title": "【やじうまミニレビュー】専属の同時通訳者を持ち歩ける!? SIM対応AIレコーダー「iFLYTEK S6」",
       "summary": [
-        "NVIDIAのPC向けチップ「RTX Spark」を搭載するシステムで、Linuxがサポートされた",
-        "同社が12月1日に発表したもので、UbuntuおよびOmarchyが実験的な対応ディストリビューションとして提供される"
+        ""
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2161306.html",
-      "published": "2026-12-02 17:12"
+      "link": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161600.html",
+      "published": "2026-12-04 06:06"
     },
     {
-      "id": "bf8b6f28eebf",
-      "original_title": "PCで動くAIにスマホから話しかけて指示、「OpenCode Mobile」登場",
-      "title": "PCで動くAIにスマホから話しかけて指示、「OpenCode Mobile」登場",
+      "id": "e4e5c49486c4",
+      "original_title": "JAPANNEXT、ホワイトでWQHD/200Hzの27型ゲーミングモニターなど4製品",
+      "title": "JAPANNEXT、ホワイトでWQHD/200Hzの27型ゲーミングモニターなど4製品",
       "summary": [
-        "Anomalyは11月30日、PC上で動作するコーディングエージェント「OpenCode」をスマートフォンから操作できるアプリ「OpenCode Mobile」を公開した",
-        "iPhoneおよびAndroidに対応する"
+        "JAPANNEXTは12月3日、WQHD(2,560×1,440ドット)対応の27型IPSパネルを搭載したゲーミングモニター「JN-IPS27G200Q-W」など4製品を発売した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2161307.html",
-      "published": "2026-12-02 17:11"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2161747.html",
+      "published": "2026-12-03 18:30"
     },
     {
-      "id": "ac01ee305319",
-      "original_title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
-      "title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
+      "id": "7ab852b559fe",
+      "original_title": "Windows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」",
+      "title": "Windows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」",
       "summary": [
-        "X(旧Twitter)・YouTube・Instagram・Blueskyなど複数のSNSを並行して運用していると、投稿予約・サムネイル作成・動画編集・コメントやDMの確認が別々のサービスへ分散して手間がかかります",
-        "こうした投稿作成・予約投稿・自動再投稿・受信箱管理・画像編集・動画編集・GitHubリリースやRSSからの自動投稿ワークフローまでを1つの画面にまとめ、Dockerコンテナ1つでPostgreSQLごと手軽にセルフホストできる無料のオープンソースツール「OpenPost」を実際に構築"
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261202-openpost/",
-      "published": "2026-12-02 23:00"
-    },
-    {
-      "id": "f4fca82cbd95",
-      "original_title": "いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー",
-      "title": "いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー",
-      "summary": [
-        "家電ごとにそれぞれ分かれているリモコンを1つにまとめることができるスマートリモコン「SwitchBot ハブ」シリーズに、スマートスピーカーがなくても単体でAI音声操作が可能な「SwitchBot ハブ4」が2026年12月20日(日)から加わります",
-        "新しいハブで生活がどのように変化することになるのか、実際に音声操作を試してみました",
+        "Windows 11は多機能な反面、広告の表示やテレメトリの送信に加え、多数のプリインストールアプリやバックグラウンドプロセスが常駐してCPU使用率やメモリ使用量を押し上げがちです",
+        "こうしたバックグラウンドの負荷や不要なデータ収集を削減し、無料でWindows 11をゲームや作業向けの軽量環境へと調整できるオープンソースのプロジェクトが「AtlasOS」です",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261202-switchbot-hub4/",
-      "published": "2026-12-02 09:00"
+      "link": "https://gigazine.net/news/20261203-atlasos/",
+      "published": "2026-12-03 23:00"
     },
     {
-      "id": "9c5cd6d423fd",
-      "original_title": "AIがあった方が便利だけど、AIがない方が楽しいかもしれない",
-      "title": "AIがあった方が便利だけど、AIがない方が楽しいかもしれない",
+      "id": "b93655c40586",
+      "original_title": "【今なら15％オフ】レスポンスが爆速になった「SwitchBot ロックUltra Max」と顔やQRコードで認証でき双方向通話やリアルタイム映像確認もできる「SwitchBot 顔認証ドアベル」レビュー",
+      "title": "【今なら15％オフ】レスポンスが爆速になった「SwitchBot ロックUltra Max」と顔やQRコードで認証でき双方向通話やリアルタイム映像確認もできる「SwitchBot 顔認証ドアベル」レビュー",
       "summary": [
-        "はじめに 僕は普段からかなりAIを使っています",
-        "文章作成とか、調べ物とか、勉強とか、プログラミングとか",
-        "本当にいろいろなことに使っています"
+        "SwitchBotのスマートロック製品群に、新たに「SwitchBot ロックUltra Max」と「SwitchBot 顔認証ドアベル」が加わりました",
+        "アプリで鍵を開けたり閉めたり、近づくだけで顔を認証したり、ドアベルを通じて来訪者と話したりといった玄関周りのあれこれを一括で管理できる製品です",
+        "どうやって使うのか、どんなドアに付けられるかなどを確認してみました"
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/",
+      "published": "2026-12-03 09:00"
+    },
+    {
+      "id": "058d4c6bf154",
+      "original_title": "Claude CodeのCode Modeを有効にする前に確認すること——JavaScriptでツールを呼ぶ実験機能と権限・フックの変化",
+      "title": "Claude CodeのCode Modeを有効にする前に確認すること——JavaScriptでツールを呼ぶ実験機能と権限・フックの変化",
+      "summary": [
+        "3 行まとめ Claude Code v2.1.323（2026-11-12）で、Code Mode が実験機能として入った",
+        "Claude がツールを1つずつ呼ぶ代わりに、Bash・Read・Edit などを呼ぶ JavaScript を書き、まとめて実行する",
+        "デフォル..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/duck_ahiru_Z/items/d00eae270ed9c33e4411",
-      "published": "2026-12-03 02:11"
+      "link": "https://qiita.com/sakutto-panda/items/97d20f809d0a13656826",
+      "published": "2026-12-04 06:12"
     },
     {
-      "id": "86b41236ad7a",
-      "original_title": "ディープフェイク検出結果を判定根拠にしてはいけない理由：NIST AI 100-4の指摘と音声クローン・ビデオ認証悪用の事例（技術メモ）",
-      "title": "ディープフェイク検出結果を判定根拠にしてはいけない理由：NIST AI 100-4の指摘と音声クローン・ビデオ認証悪用の事例（技術メモ）",
+      "id": "2a8ce7c49090",
+      "original_title": "Claude Platform 向け Terraform プロバイダーがベータ公開｜IaC 管理",
+      "title": "Claude Platform 向け Terraform プロバイダーがベータ公開｜IaC 管理",
       "summary": [
-        "数値・推奨事項は末尾の出典の範囲に限定しています",
-        "製品紹介ではなく、ディープフェイク検出（deepfake detection）の結果をシステムや業務フローでどう扱うかを整理するためのメモです",
-        "背景 「動画や音声がディープフェイクかどうかを判定して、その結果で処理を分..."
+        "はじめに 2026年12月3日、Anthropic は Claude Platform 向けの Terraform プロバイダーをベータ版として公開しました",
+        "Terraform Registry のソースアドレス anthropics/anthropic からインストール..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/biometric-vision/items/64df09cfd93bbd15cb43",
-      "published": "2026-12-03 01:32"
+      "link": "https://qiita.com/picnic/items/18ba57dd7a8d3db46ef4",
+      "published": "2026-12-04 04:42"
     },
     {
-      "id": "06aa986e2186",
-      "original_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "id": "6c127f864ed1",
+      "original_title": "The most important indicator in AI hasn’t turned red yet",
+      "title": "The most important indicator in AI hasn’t turned red yet",
       "summary": [
-        "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+        "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "published": "2026-12-02 17:02"
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "published": "2026-12-03 19:59"
     },
     {
-      "id": "8703725aa6ed",
-      "original_title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "id": "3fb3f07694dc",
+      "original_title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
       "summary": [
-        "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+        "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "published": "2026-12-02 16:55"
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "published": "2026-12-03 19:52"
     }
   ]
 }
