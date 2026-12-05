@@ -1,14 +1,39 @@
 {
-  "updated_at": "2026-12-04 19:56",
+  "updated_at": "2026-12-05 12:21",
   "total_count": 19,
   "articles": [
     {
+      "id": "9c2f9796a6fd",
+      "original_title": "Expanding AI access for California’s public servants",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": [
+        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "published": "2026-12-04 16:00"
+    },
+    {
+      "id": "c7e523643c03",
+      "original_title": "Sierra completes 3 months of work in 2 days with Codex",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": [
+        "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published": "2026-12-04 00:00"
+    },
+    {
       "id": "62da3487e385",
       "original_title": "How we measure alignment",
-      "title": "アライメントの測定方法",
+      "title": "How we measure alignment",
       "summary": [
-        "私たちは、静的評価、トレーニングおよびデプロイ中のモニタリング、および敵対的監査を通じて調整を測定します",
-        "それぞれのアプローチで何が明らかになり、どこが不十分なのかについて説明します"
+        "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -17,37 +42,11 @@
       "published": "2026-12-03 12:00"
     },
     {
-      "id": "fe61d534b14a",
-      "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "title": "Intuit と OpenAI が複雑なワークフローを保護するために NightFalcon を構築",
-      "summary": [
-        "NightFalcon は、Intuit のビジネス コンテキストと OpenAI のサイバー機能を組み合わせて、調査を自動化し、修復を導きます"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "published": "2026-12-03 14:00"
-    },
-    {
-      "id": "8dc54995d77e",
-      "original_title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "title": "ピルズベリーは、集合的な法的知識へのアクセスを再考している",
-      "summary": [
-        "最高 AI オフィサーのオズ・ベナムラム氏は、弁護士が法的判断を掌握しながら、弁護士が同社のこれまでの業績を活用するのに AI がどのように役立つかを説明します"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "published": "2026-12-03 08:00"
-    },
-    {
       "id": "0c898ce9b453",
       "original_title": "Introducing mid-conversation instructions in the Gemini API",
-      "title": "Gemini API での会話中の指示の導入",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": [
-        "プロンプトのキャッシュを保持しながら、会話中にシステムの手順とツールを更新します"
+        "Update system instructions and tools mid-conversation while preserving your prompt cache."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -58,9 +57,9 @@
     {
       "id": "98df43bf32c8",
       "original_title": "The latest AI news we announced in November 2026",
-      "title": "2026年11月に発表したAI最新ニュース",
+      "title": "The latest AI news we announced in November 2026",
       "summary": [
-        "2026 年 11 月の Google の最新 AI アップデートは次のとおりです"
+        "Here are Google’s latest AI updates from November 2026"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -71,9 +70,9 @@
     {
       "id": "be7f78e4f9df",
       "original_title": "3 Gemini holiday trends — and prompts to try",
-      "title": "双子座の 3 つの休日の傾向 — 試してみるべきこと",
+      "title": "3 Gemini holiday trends — and prompts to try",
       "summary": [
-        "2026 年のホリデー ギフトのショッピング、旅行計画、キッチンの交換について、双子座のトレンドが明らかにするものと、試してみるべきヒントをご覧ください"
+        "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -82,12 +81,24 @@
       "published": "2026-12-03 14:00"
     },
     {
+      "id": "fdd32b8a6cbb",
+      "original_title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "summary": [
+        "When leadership asks who uses AWS Quick and Kiro , how much, and where agent hours go, you need answers that trace back to records. Administrators also ask for agent hours by team, which supports internal cost allocation by team, and for usage by sur"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "AWS AI (公式)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "published": "2026-12-04 15:47"
+    },
+    {
       "id": "921f6c851d77",
       "original_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "title": "Amazon SageMaker AI での LLM 微調整のための EU AI 法の要件をナビゲートする",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
       "summary": [
-        "2026 年 11 月: この投稿は正確性を期すためにレビューされ、更新されました",
-        "EU AI 法に基づき、大規模言語モデル (LLM) を微調整する組織は、場合によっては、独自の義務を負って、変更されたモデルのプロバイダーになることができます"
+        "November 2026: This post was reviewed and updated for accuracy. Under the EU AI Act, organizations that fine-tune large language models (LLMs) can in some cases become providers of the modified model, with obligations of their own. The European Commi"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -98,11 +109,9 @@
     {
       "id": "3784d9f2a147",
       "original_title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "title": "Enterprise Frontier Safeguards と Enterprise Data Controls for Claude モデルを備えた Amazon Bedrock Trusted Access API の紹介",
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
       "summary": [
-        "本日、Amazon Bedrock でトラステッド アクセス プログラム API の一般提供が開始されたことを発表します",
-        "API を使用すると、モデル プロバイダーの信頼できるアクセス プログラムを 1 か所で検出、要求、登録できます",
-        "パブリック プレビューも発表しています"
+        "Today we are announcing the general availability of the trusted access program API on Amazon Bedrock . The API gives you one place to discover, request, and enroll in model provider trusted access programs. We are also announcing the public preview o"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -111,159 +120,145 @@
       "published": "2026-11-24 05:01"
     },
     {
-      "id": "d37d27df3ac0",
-      "original_title": "Meta ads is now available in AWS Quick",
-      "title": "メタ広告が AWS Quick で利用可能になりました",
+      "id": "68b8552fa0bb",
+      "original_title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
       "summary": [
-        "マーケティング担当者は、これほど多くのデータに基づいて行動できることはありません",
-        "メタ テクノロジーで広告を掲載するアパレル ブランドを例に挙げます",
-        "キャンペーンの結果はメタ広告マネージャーに保存され、ブリーフとクリエイティブ アセットは共有ストレージに保存され、在庫、顧客生涯価値、店内の PU が保存されます"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
-      "published": "2026-11-22 01:59"
-    },
-    {
-      "id": "cfb4ceb0fef7",
-      "original_title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "summary": [
-        "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した"
+        "ローソンはロボットを使用して調理したラーメンを販売する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
-      "published": "2026-12-04 16:36"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+      "published": "2026-12-05 08:00"
     },
     {
-      "id": "7ba150aacb0a",
-      "original_title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
-      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+      "id": "3f1e79431f07",
+      "original_title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+      "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
       "summary": [
-        "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した",
-        "20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める"
+        "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した",
+        "無料プランを含む全てのプランで利用できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
-      "published": "2026-12-04 16:00"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "published": "2026-12-05 07:00"
     },
     {
-      "id": "2f612784f5a1",
-      "original_title": "300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売",
-      "title": "300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売",
+      "id": "1c0641d8e022",
+      "original_title": "【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた - PC Watch",
+      "title": "【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた - PC Watch",
       "summary": [
-        "PFUは、同社が展開するHappy Hacking Keyboardシリーズの生誕30周年を記念したモデル「HHKB Professional Elite」の一般販売を、直販サイトにて12月7日11時に開始する",
-        "直販価格は33万円"
+        "画面下部に固定されてきたWindows 11のタスクバーが、上や左右にも置けるようになった",
+        "Microsoftは9月29日、Windows 11の最新バージョンとなる「Windows 11 2026 Update」、バージョン26H2の一般提供を開始した",
+        "OSのビルド番号は25H2の「26200」番台から「26300」番台へと更新される"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2162103.html",
-      "published": "2026-12-04 17:02"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162224.html",
+      "published": "2026-12-05 06:09"
     },
     {
-      "id": "3d5eb2156bee",
-      "original_title": "古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に",
-      "title": "古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に",
+      "id": "be70528d38a1",
+      "original_title": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch",
+      "title": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch",
       "summary": [
-        "昔のCD/DVD書き込みソフトを入れたままにしているPCは要注意だ",
-        "Microsoftは12月2日(米国時間)、10月28日以降に配信されたWindows 11の更新プログラムを適用すると、一部の環境でWindowsが起動しなくなる問題が起きているとして、Windows release healthで告知した"
+        "近頃は高機能なネットワークカメラがリーズナブルに入手でき、AIで人やクルマなどを検知するような機能も標準的に備えている",
+        "購入して設置したら、それだけでもうAIカメラ監視システムの完成だ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2162097.html",
-      "published": "2026-12-04 16:50"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html",
+      "published": "2026-12-05 06:06"
     },
     {
-      "id": "2d554b7e950f",
-      "original_title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
-      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
+      "id": "b2623275e34e",
+      "original_title": "「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた",
+      "title": "「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた",
       "summary": [
-        "OpenAIがAIの利用に関する報告書を公開しました",
-        "報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです",
-        "なお、「大規模推論モデル」とは「GPT-5.5-Thinking」「Astraシリーズ」「Solシリーズ」を指しており、「GPT-5.5-Instant」「Lunaシリーズ」などは含まれません"
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
-      "published": "2026-12-04 19:30"
-    },
-    {
-      "id": "16d2436d5339",
-      "original_title": "自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭きモップの給排水まで全自動OK",
-      "title": "自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭きモップの給排水まで全自動OK",
-      "summary": [
-        "通常の吸引掃除だけでなく専用ローラーモップによる水拭きも可能で、付属の全自動ステーションでゴミ収集やモップへの給排水、モップの乾燥まで自動で行ってくれる便利なロボット掃除機「SwitchBot お掃除ロボットS30」が登場しました",
-        "ゴミ掃除から水拭きまで一手に担ってくれる上にメンテナンスの手間も最小限で済み、アプリで清掃予約をしておけば自分が家を空けている時に勝手に掃除してくれる優れものということで、実際の使い心地を確かめてみました",
+        "キャラクターの3DモデルをPCの画面上に表示できる「Desktop Mate」から、1st PLACEのバーチャルアーティスト「OИE(オネ)」のDLCが2026年11月26日に登場しました",
+        "10月にDesktop Mateで登場した「IA(イア)」の妹分であり、両方持っているとマルチキャラクター機能により並べて表示する事もできます",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261204-switchbot-s30/",
-      "published": "2026-12-04 09:00"
+      "link": "https://gigazine.net/news/20261205-desktop-mate-one/",
+      "published": "2026-12-05 12:00"
     },
     {
-      "id": "8101e3bae27c",
-      "original_title": "MiniMax M4 が RouterBase で利用可能に（公式価格から 5% オフ）— Coding Agent クイック設定",
-      "title": "MiniMax M4 が RouterBase で利用可能に（公式価格から 5% オフ）— Coding Agent クイック設定",
+      "id": "dba958e825c4",
+      "original_title": "AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定",
+      "title": "AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定",
       "summary": [
-        "MiniMax の最新ネイティブマルチモーダルモデル MiniMax M4（minimax/minimax-m4）が、RouterBase の OpenAI 互換 API 経由で利用できるようになりました",
-        "通常の入出力トークンは公式定価から 5% オフで利用可能です（キャッ..."
+        "Amazonが、傘下の読書記録・書評コミュニティサイト「Goodreads」を含む複数部門で人員削減を実施しました",
+        "AmazonはGoodreadsのエンジニア全員を解雇したとのウワサも流れていましたが、Amazonはこれを正式に否定しています",
+        "続きを読む..."
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261205-amazon-lay-off-goodreads/",
+      "published": "2026-12-05 09:00"
+    },
+    {
+      "id": "ab6b446d1896",
+      "original_title": "Jev の Noul で記事の言い換えを lint する、正規表現と補完し合った実測",
+      "title": "Jev の Noul で記事の言い換えを lint する、正規表現と補完し合った実測",
+      "summary": [
+        "この記事は Jev Advent Calendar 2026 の 5 日目の記事です",
+        "はじめに 対象読者は、自分やチームの執筆規範を正規表現の lint で機械チェックしていて、「言い回しを少し変えただけで素通りされる」ことに困っているエンジニアです",
+        "Jev を触ったこ..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/routerbase/items/4a1e775b2df2f923596d",
-      "published": "2026-12-04 19:46"
+      "link": "https://qiita.com/kai_kou/items/52105b674a377b86a132",
+      "published": "2026-12-05 12:09"
     },
     {
-      "id": "0c68bdb26dbc",
-      "original_title": "レガシーシステムを捨てずに、AIを導入できるのか？日本企業が今考えるべきシステム刷新の新しい選択肢",
-      "title": "レガシーシステムを捨てずに、AIを導入できるのか？日本企業が今考えるべきシステム刷新の新しい選択肢",
+      "id": "e0bd597ffdaf",
+      "original_title": "AWS Context × AWS Quick × Kiro：AIエージェントに渡す「定義」の変更を、Cedarのレビューと評価で管理する",
+      "title": "AWS Context × AWS Quick × Kiro：AIエージェントに渡す「定義」の変更を、Cedarのレビューと評価で管理する",
       "summary": [
-        "「AIを導入したい",
-        "でも、既存システムが古すぎる",
-        "」 そんな悩みを抱えている企業は少なくないのではないでしょうか"
+        "この記事は「Japan AWS Jr. Champions Advent Calendar 2026」の5日目の記事です",
+        "2023年から続く Jr. Champions のアドベントカレンダー、4年目となる今年は 2026 Japan AWS Jr. Champion..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/kieutrang_h/items/d50e5def9350852597bc",
-      "published": "2026-12-04 19:33"
+      "link": "https://qiita.com/somasun_aws/items/bc12031c9174e2a8851a",
+      "published": "2026-12-05 11:53"
     },
     {
-      "id": "95f75851cdbc",
-      "original_title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "title": "Nvidia CEO ジェンセン・ファンの信頼性が上院で打撃を受ける",
+      "id": "1d17f91a7d4f",
+      "original_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "summary": [
-        "両党の上院議員はエヌビディアのジェンセン・フアン最高経営責任者（CEO）の信頼性に異議を唱え、同氏に中国へのチップ密輸、トランプ氏との関係、メガスピード元幹部との関係を追及した"
+        "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "published": "2026-12-04 00:35"
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published": "2026-12-05 01:29"
     },
     {
-      "id": "a6e83a38edf8",
-      "original_title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "title": "ウォーレン氏、ジェンセン・ファン氏は議会に嘘をついたので訴追されるべきだと語る",
+      "id": "d7f70b2ac2ed",
+      "original_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "summary": [
-        "上院銀行委員会の民主党トップは、刑事訴追の可能性を念頭にファン氏を司法省に付託することについて同僚らと話し合うと述べた"
+        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "published": "2026-12-04 00:14"
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "published": "2026-12-05 00:14"
     }
   ]
 }
