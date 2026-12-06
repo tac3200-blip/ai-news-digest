@@ -1,13 +1,27 @@
 {
-  "updated_at": "2026-12-05 12:21",
+  "updated_at": "2026-12-06 11:59",
   "total_count": 19,
   "articles": [
     {
+      "id": "8a9292240ae5",
+      "original_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "title": "OpenAI と Anthropic による最近の暗号技術の進歩に関する共同声明",
+      "summary": [
+        "OpenAI と Anthropic は、オンラインで使用される一部の暗号化の弱点を報告し、影響を受けない NIST のポスト量子標準の迅速な採用をサポートします"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05 09:00"
+    },
+    {
       "id": "9c2f9796a6fd",
       "original_title": "Expanding AI access for California’s public servants",
-      "title": "Expanding AI access for California’s public servants",
+      "title": "カリフォルニア州公務員の AI アクセスを拡大",
       "summary": [
-        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+        "対象となるカリフォルニア州および地方機関は、ユーザーあたりの月額プラットフォーム料金が無料で、使用量が 50% 割引で ChatGPT Enterprise を入手できます",
+        "見積もりをリクエストする方法をご覧ください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -18,9 +32,9 @@
     {
       "id": "c7e523643c03",
       "original_title": "Sierra completes 3 months of work in 2 days with Codex",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "title": "Sierra は Codex を使用して 3 か月の作業を 2 日で完了",
       "summary": [
-        "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+        "Sierra は Codex を使用して、従業員が答えを見つけたり、会議の準備をしたり、コードを配布したりできるようにする社内 AI プラットフォームを構築および拡張しています"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -29,24 +43,11 @@
       "published": "2026-12-04 00:00"
     },
     {
-      "id": "62da3487e385",
-      "original_title": "How we measure alignment",
-      "title": "How we measure alignment",
-      "summary": [
-        "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "published": "2026-12-03 12:00"
-    },
-    {
       "id": "0c898ce9b453",
       "original_title": "Introducing mid-conversation instructions in the Gemini API",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "title": "Gemini API での会話中の指示の導入",
       "summary": [
-        "Update system instructions and tools mid-conversation while preserving your prompt cache."
+        "プロンプトのキャッシュを保持しながら、会話中にシステムの手順とツールを更新します"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -57,9 +58,9 @@
     {
       "id": "98df43bf32c8",
       "original_title": "The latest AI news we announced in November 2026",
-      "title": "The latest AI news we announced in November 2026",
+      "title": "2026年11月に発表したAI最新ニュース",
       "summary": [
-        "Here are Google’s latest AI updates from November 2026"
+        "2026 年 11 月の Google の最新 AI アップデートは次のとおりです"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -70,9 +71,9 @@
     {
       "id": "be7f78e4f9df",
       "original_title": "3 Gemini holiday trends — and prompts to try",
-      "title": "3 Gemini holiday trends — and prompts to try",
+      "title": "双子座の 3 つの休日の傾向 — 試してみるべきこと",
       "summary": [
-        "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+        "2026 年のホリデー ギフトのショッピング、旅行計画、キッチンの交換について、双子座のトレンドが明らかにするものと、試してみるべきヒントをご覧ください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -83,9 +84,11 @@
     {
       "id": "fdd32b8a6cbb",
       "original_title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "title": "組織全体での AWS Quick と Kiro の使用状況と導入を監視する",
       "summary": [
-        "When leadership asks who uses AWS Quick and Kiro , how much, and where agent hours go, you need answers that trace back to records. Administrators also ask for agent hours by team, which supports internal cost allocation by team, and for usage by sur"
+        "リーダーが AWS Quick と Kiro を誰がどのくらい使用し、エージェントの時間がどこに費やされているかを尋ねる場合、記録を遡って答える必要があります",
+        "管理者は、チームごとのエージェント時間も要求します",
+        "これにより、チームごとの内部コスト割り当てと、担当者による使用量がサポートされます"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -96,9 +99,10 @@
     {
       "id": "921f6c851d77",
       "original_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "title": "Amazon SageMaker AI での LLM 微調整のための EU AI 法の要件をナビゲートする",
       "summary": [
-        "November 2026: This post was reviewed and updated for accuracy. Under the EU AI Act, organizations that fine-tune large language models (LLMs) can in some cases become providers of the modified model, with obligations of their own. The European Commi"
+        "2026 年 11 月: この投稿は正確性を期すためにレビューされ、更新されました",
+        "EU AI 法に基づき、大規模言語モデル (LLM) を微調整する組織は、場合によっては、独自の義務を負って、変更されたモデルのプロバイダーになることができます"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -109,15 +113,31 @@
     {
       "id": "3784d9f2a147",
       "original_title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "title": "Enterprise Frontier Safeguards と Enterprise Data Controls for Claude モデルを備えた Amazon Bedrock Trusted Access API の紹介",
       "summary": [
-        "Today we are announcing the general availability of the trusted access program API on Amazon Bedrock . The API gives you one place to discover, request, and enroll in model provider trusted access programs. We are also announcing the public preview o"
+        "本日、Amazon Bedrock でトラステッド アクセス プログラム API の一般提供が開始されたことを発表します",
+        "API を使用すると、モデル プロバイダーの信頼できるアクセス プログラムを 1 か所で検出、要求、登録できます",
+        "パブリック プレビューも発表しています"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
       "published": "2026-11-24 05:01"
+    },
+    {
+      "id": "25c803cf78fc",
+      "original_title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "summary": [
+        "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した",
+        "NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている"
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "ITmedia AI+",
+      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "published": "2026-12-06 07:42"
     },
     {
       "id": "68b8552fa0bb",
@@ -131,20 +151,6 @@
       "source_name": "ITmedia AI+",
       "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
       "published": "2026-12-05 08:00"
-    },
-    {
-      "id": "3f1e79431f07",
-      "original_title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
-      "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
-      "summary": [
-        "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した",
-        "無料プランを含む全てのプランで利用できる"
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-      "published": "2026-12-05 07:00"
     },
     {
       "id": "1c0641d8e022",
@@ -176,89 +182,85 @@
       "published": "2026-12-05 06:06"
     },
     {
-      "id": "b2623275e34e",
-      "original_title": "「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた",
-      "title": "「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた",
+      "id": "48b21e552d11",
+      "original_title": "Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに",
+      "title": "Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに",
       "summary": [
-        "キャラクターの3DモデルをPCの画面上に表示できる「Desktop Mate」から、1st PLACEのバーチャルアーティスト「OИE(オネ)」のDLCが2026年11月26日に登場しました",
-        "10月にDesktop Mateで登場した「IA(イア)」の妹分であり、両方持っているとマルチキャラクター機能により並べて表示する事もできます",
+        "世界最大級の成人向け動画サイト・Pornhubが、2026年11月19日に発売された『グランド・セフト・オートVI(GTA6)』の発売前後における利用状況を公表しました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261205-desktop-mate-one/",
-      "published": "2026-12-05 12:00"
+      "link": "https://gigazine.net/news/20261206-gta-6-pornhub-traffic/",
+      "published": "2026-12-06 11:00"
     },
     {
-      "id": "dba958e825c4",
-      "original_title": "AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定",
-      "title": "AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定",
+      "id": "57b5410a1117",
+      "original_title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
+      "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
       "summary": [
-        "Amazonが、傘下の読書記録・書評コミュニティサイト「Goodreads」を含む複数部門で人員削減を実施しました",
-        "AmazonはGoodreadsのエンジニア全員を解雇したとのウワサも流れていましたが、Amazonはこれを正式に否定しています",
+        "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261205-amazon-lay-off-goodreads/",
-      "published": "2026-12-05 09:00"
+      "link": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
+      "published": "2026-12-06 09:00"
     },
     {
-      "id": "ab6b446d1896",
-      "original_title": "Jev の Noul で記事の言い換えを lint する、正規表現と補完し合った実測",
-      "title": "Jev の Noul で記事の言い換えを lint する、正規表現と補完し合った実測",
+      "id": "9e43cdeb0daa",
+      "original_title": "無料のAIアシスタント（Muse）に全部任せたら、1週間でOracle CloudにWordPress＋バックアップ＋監視＋ハニーポットができた",
+      "title": "無料のAIアシスタント（Muse）に全部任せたら、1週間でOracle CloudにWordPress＋バックアップ＋監視＋ハニーポットができた",
       "summary": [
-        "この記事は Jev Advent Calendar 2026 の 5 日目の記事です",
-        "はじめに 対象読者は、自分やチームの執筆規範を正規表現の lint で機械チェックしていて、「言い回しを少し変えただけで素通りされる」ことに困っているエンジニアです",
-        "Jev を触ったこ..."
+        "結論 MetaのAIアシスタント「Muse」の無料プランにサーバー構築を全部任せたら、1週間でOracle Cloud Infrastructure（OCI）上にWordPressブログ＋自動バックアップ＋死活監視＋ハニーポット＋監視アラートメールまで構築できました"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/kai_kou/items/52105b674a377b86a132",
-      "published": "2026-12-05 12:09"
+      "link": "https://qiita.com/fuetas/items/5127ffde613cb17b3a9d",
+      "published": "2026-12-06 11:45"
     },
     {
-      "id": "e0bd597ffdaf",
-      "original_title": "AWS Context × AWS Quick × Kiro：AIエージェントに渡す「定義」の変更を、Cedarのレビューと評価で管理する",
-      "title": "AWS Context × AWS Quick × Kiro：AIエージェントに渡す「定義」の変更を、Cedarのレビューと評価で管理する",
+      "id": "b3df790b1ee1",
+      "original_title": "AIアーティストについて解説",
+      "title": "AIアーティストについて解説",
       "summary": [
-        "この記事は「Japan AWS Jr. Champions Advent Calendar 2026」の5日目の記事です",
-        "2023年から続く Jr. Champions のアドベントカレンダー、4年目となる今年は 2026 Japan AWS Jr. Champion..."
+        "AIアーティストとは、AI（人工知能）を主要な表現手段・制作基盤として創作活動を行うクリエイター、またはAI技術によって人格・歌声・ビジュアルが構築された仮想的な表現者（バーチャルアーティスト）を指す総称です",
+        "​従来の「楽器演奏」「絵筆」「手書きコーディング」といった個別..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/somasun_aws/items/bc12031c9174e2a8851a",
-      "published": "2026-12-05 11:53"
+      "link": "https://qiita.com/good59548/items/fe8db3a99ca90decfd8e",
+      "published": "2026-12-06 11:22"
     },
     {
-      "id": "1d17f91a7d4f",
-      "original_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "id": "1e5684d2f05e",
+      "original_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title": "OpenAIとAnthropicは、新たに見つかった暗号化の脆弱性は「差し迫った脅威ではない」と述べている",
       "summary": [
-        "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+        "OpenAIとAnthropicは、連邦治安機関に警告を発したと思われる最近の研究について議論する共同声明を発表した"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "published": "2026-12-05 01:29"
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published": "2026-12-05 20:22"
     },
     {
-      "id": "d7f70b2ac2ed",
-      "original_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "id": "863a3ae2729e",
+      "original_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "title": "YouTube、「完全AI」トラックを定期購読料の支払いから除外すると発表",
       "summary": [
-        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+        "YouTube は、AI が生成した音楽を削除または完全に収益化するまでには至りませんでした"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "published": "2026-12-05 00:14"
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published": "2026-12-05 18:51"
     }
   ]
 }
