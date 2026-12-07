@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06 11:59",
+  "updated_at": "2026-12-07 12:00",
   "total_count": 19,
   "articles": [
     {
       "id": "8a9292240ae5",
       "original_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "title": "OpenAI と Anthropic による最近の暗号技術の進歩に関する共同声明",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "summary": [
-        "OpenAI と Anthropic は、オンラインで使用される一部の暗号化の弱点を報告し、影響を受けない NIST のポスト量子標準の迅速な採用をサポートします"
+        "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -18,10 +18,9 @@
     {
       "id": "9c2f9796a6fd",
       "original_title": "Expanding AI access for California’s public servants",
-      "title": "カリフォルニア州公務員の AI アクセスを拡大",
+      "title": "Expanding AI access for California’s public servants",
       "summary": [
-        "対象となるカリフォルニア州および地方機関は、ユーザーあたりの月額プラットフォーム料金が無料で、使用量が 50% 割引で ChatGPT Enterprise を入手できます",
-        "見積もりをリクエストする方法をご覧ください"
+        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -32,9 +31,9 @@
     {
       "id": "c7e523643c03",
       "original_title": "Sierra completes 3 months of work in 2 days with Codex",
-      "title": "Sierra は Codex を使用して 3 か月の作業を 2 日で完了",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
       "summary": [
-        "Sierra は Codex を使用して、従業員が答えを見つけたり、会議の準備をしたり、コードを配布したりできるようにする社内 AI プラットフォームを構築および拡張しています"
+        "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -45,9 +44,9 @@
     {
       "id": "0c898ce9b453",
       "original_title": "Introducing mid-conversation instructions in the Gemini API",
-      "title": "Gemini API での会話中の指示の導入",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": [
-        "プロンプトのキャッシュを保持しながら、会話中にシステムの手順とツールを更新します"
+        "Update system instructions and tools mid-conversation while preserving your prompt cache."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -58,9 +57,9 @@
     {
       "id": "98df43bf32c8",
       "original_title": "The latest AI news we announced in November 2026",
-      "title": "2026年11月に発表したAI最新ニュース",
+      "title": "The latest AI news we announced in November 2026",
       "summary": [
-        "2026 年 11 月の Google の最新 AI アップデートは次のとおりです"
+        "Here are Google’s latest AI updates from November 2026"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -71,9 +70,9 @@
     {
       "id": "be7f78e4f9df",
       "original_title": "3 Gemini holiday trends — and prompts to try",
-      "title": "双子座の 3 つの休日の傾向 — 試してみるべきこと",
+      "title": "3 Gemini holiday trends — and prompts to try",
       "summary": [
-        "2026 年のホリデー ギフトのショッピング、旅行計画、キッチンの交換について、双子座のトレンドが明らかにするものと、試してみるべきヒントをご覧ください"
+        "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -84,11 +83,9 @@
     {
       "id": "fdd32b8a6cbb",
       "original_title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "title": "組織全体での AWS Quick と Kiro の使用状況と導入を監視する",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
       "summary": [
-        "リーダーが AWS Quick と Kiro を誰がどのくらい使用し、エージェントの時間がどこに費やされているかを尋ねる場合、記録を遡って答える必要があります",
-        "管理者は、チームごとのエージェント時間も要求します",
-        "これにより、チームごとの内部コスト割り当てと、担当者による使用量がサポートされます"
+        "When leadership asks who uses AWS Quick and Kiro , how much, and where agent hours go, you need answers that trace back to records. Administrators also ask for agent hours by team, which supports internal cost allocation by team, and for usage by sur"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -99,10 +96,9 @@
     {
       "id": "921f6c851d77",
       "original_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "title": "Amazon SageMaker AI での LLM 微調整のための EU AI 法の要件をナビゲートする",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
       "summary": [
-        "2026 年 11 月: この投稿は正確性を期すためにレビューされ、更新されました",
-        "EU AI 法に基づき、大規模言語モデル (LLM) を微調整する組織は、場合によっては、独自の義務を負って、変更されたモデルのプロバイダーになることができます"
+        "November 2026: This post was reviewed and updated for accuracy. Under the EU AI Act, organizations that fine-tune large language models (LLMs) can in some cases become providers of the modified model, with obligations of their own. The European Commi"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -113,11 +109,9 @@
     {
       "id": "3784d9f2a147",
       "original_title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "title": "Enterprise Frontier Safeguards と Enterprise Data Controls for Claude モデルを備えた Amazon Bedrock Trusted Access API の紹介",
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
       "summary": [
-        "本日、Amazon Bedrock でトラステッド アクセス プログラム API の一般提供が開始されたことを発表します",
-        "API を使用すると、モデル プロバイダーの信頼できるアクセス プログラムを 1 か所で検出、要求、登録できます",
-        "パブリック プレビューも発表しています"
+        "Today we are announcing the general availability of the trusted access program API on Amazon Bedrock . The API gives you one place to discover, request, and enroll in model provider trusted access programs. We are also announcing the public preview o"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -126,141 +120,147 @@
       "published": "2026-11-24 05:01"
     },
     {
-      "id": "25c803cf78fc",
-      "original_title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "id": "48301fccdf10",
+      "original_title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
       "summary": [
-        "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した",
-        "NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている"
+        "「生成AIを使って制作したファンアートの投稿はご遠慮ください",
+        "クリエイターの方々を傷つけることになります」"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-      "published": "2026-12-06 07:42"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+      "published": "2026-12-07 09:47"
     },
     {
-      "id": "68b8552fa0bb",
-      "original_title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
-      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+      "id": "83b8752f1a4f",
+      "original_title": "“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+      "title": "“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
       "summary": [
-        "ローソンはロボットを使用して調理したラーメンを販売する"
+        "ソブリンAIを選ぶ際、ベンダーがうたうソブリン性をどこまで信頼できるのか",
+        "データの保管場所だけではなく、契約やネットワークにも目を向ける必要があるのはなぜか",
+        "Omdiaの調査から探る"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
-      "published": "2026-12-05 08:00"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+      "published": "2026-12-07 09:45"
     },
     {
-      "id": "1c0641d8e022",
-      "original_title": "【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた - PC Watch",
-      "title": "【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた - PC Watch",
+      "id": "d3af0806ca72",
+      "original_title": "【本日みつけたお買い得品】HHKBやREALFORCEなどコンパクトキーボードがAmazonでセールに",
+      "title": "【本日みつけたお買い得品】HHKBやREALFORCEなどコンパクトキーボードがAmazonでセールに",
       "summary": [
-        "画面下部に固定されてきたWindows 11のタスクバーが、上や左右にも置けるようになった",
-        "Microsoftは9月29日、Windows 11の最新バージョンとなる「Windows 11 2026 Update」、バージョン26H2の一般提供を開始した",
-        "OSのビルド番号は25H2の「26200」番台から「26300」番台へと更新される"
+        "Amazonは本日までブラックフライデーを実施中だ",
+        "コンパクトキーボードのPFU「HHKB Professional HYBRID Type-S」は、直近価格から3,850円引きで、3万3,000円にて購入できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162224.html",
-      "published": "2026-12-05 06:09"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162385.html",
+      "published": "2026-12-07 10:58"
     },
     {
-      "id": "be70528d38a1",
-      "original_title": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch",
-      "title": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch",
+      "id": "9d62dceb5a67",
+      "original_title": "国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル",
+      "title": "国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル",
       "summary": [
-        "近頃は高機能なネットワークカメラがリーズナブルに入手でき、AIで人やクルマなどを検知するような機能も標準的に備えている",
-        "購入して設置したら、それだけでもうAIカメラ監視システムの完成だ"
+        "国産LLMの生成が速くなる",
+        "国立情報学研究所(NII)の大規模言語モデル研究開発センター(LLMC)は12月4日、LLM「LLM-jp-4.1 Thinking」シリーズ向けに、投機的デコーディング用のドラフトモデル3種をHugging Faceで公開した",
+        "ライセンスはApache 2.0"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html",
-      "published": "2026-12-05 06:06"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2162361.html",
+      "published": "2026-12-07 10:54"
     },
     {
-      "id": "48b21e552d11",
-      "original_title": "Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに",
-      "title": "Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに",
+      "id": "6af6959d4dfb",
+      "original_title": "『フォートナイト』内で開催されたラッパー・ドレイクのデジタルコンサートに1900万人以上が集結、ゲームのライブイベント＆デジタルコンサートの動員記録を更新",
+      "title": "『フォートナイト』内で開催されたラッパー・ドレイクのデジタルコンサートに1900万人以上が集結、ゲームのライブイベント＆デジタルコンサートの動員記録を更新",
       "summary": [
-        "世界最大級の成人向け動画サイト・Pornhubが、2026年11月19日に発売された『グランド・セフト・オートVI(GTA6)』の発売前後における利用状況を公表しました",
+        "世界的に大人気のゲーム『フォートナイト』の1日限定イベント『Out of Time』の中で、キャプテンXの正体がラッパーのドレイク(Drake)であることが明かされてデジタルコンサートが開催されました",
+        "集まったプレイヤーの数は1900万人以上で、デジタルコンサートの動員記録を更新しています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261206-gta-6-pornhub-traffic/",
-      "published": "2026-12-06 11:00"
+      "link": "https://gigazine.net/news/20261207-fortnite-drake-digital-concert/",
+      "published": "2026-12-07 11:51"
     },
     {
-      "id": "57b5410a1117",
-      "original_title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
-      "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
+      "id": "1438a1fa55e0",
+      "original_title": "広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能",
+      "title": "広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能",
       "summary": [
-        "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました",
+        "ホテルやカフェなどの公衆Wi-Fiで通信を保護したいときや、海外から日本のサーバーを経由して普段使うサービスにアクセスしたいときなどに役立つのがVPNです",
+        "AdGuardが提供している「AdGuard VPN」にはVPN接続中にウェブページやアプリに表示される広告をブロックする設定もあるということで、IPアドレスや広告の表示がどう変わるかをiPhoneとAndroidで確かめてみました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
-      "published": "2026-12-06 09:00"
+      "link": "https://gigazine.net/news/20261207-adguard-vpn/",
+      "published": "2026-12-07 09:00"
     },
     {
-      "id": "9e43cdeb0daa",
-      "original_title": "無料のAIアシスタント（Muse）に全部任せたら、1週間でOracle CloudにWordPress＋バックアップ＋監視＋ハニーポットができた",
-      "title": "無料のAIアシスタント（Muse）に全部任せたら、1週間でOracle CloudにWordPress＋バックアップ＋監視＋ハニーポットができた",
+      "id": "ed173594c241",
+      "original_title": "【2026/11/9】Claude Fable 5.2/Mythos 5.2登場。2割値下げと、APIの移行で壊れる4つの変更",
+      "title": "【2026/11/9】Claude Fable 5.2/Mythos 5.2登場。2割値下げと、APIの移行で壊れる4つの変更",
       "summary": [
-        "結論 MetaのAIアシスタント「Muse」の無料プランにサーバー構築を全部任せたら、1週間でOracle Cloud Infrastructure（OCI）上にWordPressブログ＋自動バックアップ＋死活監視＋ハニーポット＋監視アラートメールまで構築できました"
+        "3行まとめ 2026年11月9日、Anthropic が Claude Fable 5.2 と Claude Mythos 5.2 を発表",
+        "価格は入力 $8 / 出力 $40 per MTok で、Fable 5.1（$10 / $50）から2割の値下げ",
+        "出力は最大30..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/fuetas/items/5127ffde613cb17b3a9d",
-      "published": "2026-12-06 11:45"
+      "link": "https://qiita.com/sakutto-panda/items/a0ca4baf599cd2c30be2",
+      "published": "2026-12-07 11:55"
     },
     {
-      "id": "b3df790b1ee1",
-      "original_title": "AIアーティストについて解説",
-      "title": "AIアーティストについて解説",
+      "id": "8f4275ce1a29",
+      "original_title": "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実",
+      "title": "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実",
       "summary": [
-        "AIアーティストとは、AI（人工知能）を主要な表現手段・制作基盤として創作活動を行うクリエイター、またはAI技術によって人格・歌声・ビジュアルが構築された仮想的な表現者（バーチャルアーティスト）を指す総称です",
-        "​従来の「楽器演奏」「絵筆」「手書きコーディング」といった個別..."
+        "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実 元記事：The Coders Became Reviewers - Leslie Li（2026年11月19日公開",
+        "Fiona Chen・James Stratton「Artifici..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/good59548/items/fe8db3a99ca90decfd8e",
-      "published": "2026-12-06 11:22"
+      "link": "https://qiita.com/mobileay/items/577bae87c9b2d04859ec",
+      "published": "2026-12-07 11:33"
     },
     {
-      "id": "1e5684d2f05e",
-      "original_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "title": "OpenAIとAnthropicは、新たに見つかった暗号化の脆弱性は「差し迫った脅威ではない」と述べている",
+      "id": "71e11907a71b",
+      "original_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "summary": [
-        "OpenAIとAnthropicは、連邦治安機関に警告を発したと思われる最近の研究について議論する共同声明を発表した"
+        "Anything is recommending that its app-building customers migrate to rival Replit."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "published": "2026-12-05 20:22"
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published": "2026-12-06 21:42"
     },
     {
-      "id": "863a3ae2729e",
-      "original_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "title": "YouTube、「完全AI」トラックを定期購読料の支払いから除外すると発表",
+      "id": "8fc5257bf281",
+      "original_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
       "summary": [
-        "YouTube は、AI が生成した音楽を削除または完全に収益化するまでには至りませんでした"
+        "This was probably inevitable."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "published": "2026-12-05 18:51"
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "published": "2026-12-06 21:03"
     }
   ]
 }
