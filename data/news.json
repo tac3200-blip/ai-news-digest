@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:00",
+  "updated_at": "2026-12-08 16:25",
   "total_count": 19,
   "articles": [
     {
@@ -42,6 +42,19 @@
       "published": "2026-12-04 00:00"
     },
     {
+      "id": "75fbbb30653c",
+      "original_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": [
+        "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published": "2026-12-07 18:00"
+    },
+    {
       "id": "0c898ce9b453",
       "original_title": "Introducing mid-conversation instructions in the Gemini API",
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -68,129 +81,115 @@
       "published": "2026-12-03 17:00"
     },
     {
-      "id": "be7f78e4f9df",
-      "original_title": "3 Gemini holiday trends — and prompts to try",
-      "title": "3 Gemini holiday trends — and prompts to try",
+      "id": "15def60cc12d",
+      "original_title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
       "summary": [
-        "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "published": "2026-12-03 14:00"
-    },
-    {
-      "id": "fdd32b8a6cbb",
-      "original_title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "summary": [
-        "When leadership asks who uses AWS Quick and Kiro , how much, and where agent hours go, you need answers that trace back to records. Administrators also ask for agent hours by team, which supports internal cost allocation by team, and for usage by sur"
+        "We are announcing a new set of developer experience capabilities for Amazon SageMaker HyperPod that bring training job submission, model deployment, and observability directly into Amazon SageMaker Studio . Amazon SageMaker Studio is a web-based inte"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "published": "2026-12-04 15:47"
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "published": "2026-12-07 21:20"
     },
     {
-      "id": "921f6c851d77",
-      "original_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "id": "360c33143fd0",
+      "original_title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
       "summary": [
-        "November 2026: This post was reviewed and updated for accuracy. Under the EU AI Act, organizations that fine-tune large language models (LLMs) can in some cases become providers of the modified model, with obligations of their own. The European Commi"
+        "Enterprise teams spend hours each day searching through lengthy technical manuals, compliance documents, and image-heavy engineering reports. Consider a 200-page document full of technical diagrams. Engineers need information buried deep inside it, a"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-      "published": "2026-11-30 18:55"
+      "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "published": "2026-12-07 17:08"
     },
     {
-      "id": "3784d9f2a147",
-      "original_title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "id": "cdf985c8ee02",
+      "original_title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
       "summary": [
-        "Today we are announcing the general availability of the trusted access program API on Amazon Bedrock . The API gives you one place to discover, request, and enroll in model provider trusted access programs. We are also announcing the public preview o"
+        "If you build AI agents that reach multiple backend services, you are managing a different credential for each one. Your AI coding agent opens pull requests on GitHub (using a GitHub App, a first-party integration that acts on behalf of users through"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-      "published": "2026-11-24 05:01"
+      "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "published": "2026-12-07 16:54"
     },
     {
-      "id": "48301fccdf10",
-      "original_title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
-      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+      "id": "291610680144",
+      "original_title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
       "summary": [
-        "「生成AIを使って制作したファンアートの投稿はご遠慮ください",
-        "クリエイターの方々を傷つけることになります」"
+        "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した",
+        "ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案",
+        "安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
-      "published": "2026-12-07 09:47"
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "published": "2026-12-08 12:19"
     },
     {
-      "id": "83b8752f1a4f",
-      "original_title": "“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
-      "title": "“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+      "id": "b05bafcb603f",
+      "original_title": "AIで「ABC予想」も証明か　Anthropicの数学者がXに投稿　リーマン予想に続き",
+      "title": "AIで「ABC予想」も証明か　Anthropicの数学者がXに投稿　リーマン予想に続き",
       "summary": [
-        "ソブリンAIを選ぶ際、ベンダーがうたうソブリン性をどこまで信頼できるのか",
-        "データの保管場所だけではなく、契約やネットワークにも目を向ける必要があるのはなぜか",
-        "Omdiaの調査から探る"
+        "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
-      "published": "2026-12-07 09:45"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+      "published": "2026-12-08 11:47"
     },
     {
-      "id": "d3af0806ca72",
-      "original_title": "【本日みつけたお買い得品】HHKBやREALFORCEなどコンパクトキーボードがAmazonでセールに",
-      "title": "【本日みつけたお買い得品】HHKBやREALFORCEなどコンパクトキーボードがAmazonでセールに",
+      "id": "7e642c6e266d",
+      "original_title": "消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ",
+      "title": "消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ",
       "summary": [
-        "Amazonは本日までブラックフライデーを実施中だ",
-        "コンパクトキーボードのPFU「HHKB Professional HYBRID Type-S」は、直近価格から3,850円引きで、3万3,000円にて購入できる"
+        "不要になったフォルダーを削除しようとしたら「別のプログラムがこのフォルダーまたはファイルを開いているので、操作を完了できません」といわれ、片っ端からアプリを閉じては削除を試みた……という経験はないだろうか",
+        "Microsoftが12月4日(現地時間)に、Experimentalチャネル向けに公開したWindows 11のInsider Previewビルド26340.10147で、ついにこの悩みを解消する改良を加えた"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162385.html",
-      "published": "2026-12-07 10:58"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2162789.html",
+      "published": "2026-12-08 13:05"
     },
     {
-      "id": "9d62dceb5a67",
-      "original_title": "国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル",
-      "title": "国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル",
+      "id": "29f455a6e4cb",
+      "original_title": "2.74Tの「MiniMax M4」登場。限られたHBM容量でも高効率動作",
+      "title": "2.74Tの「MiniMax M4」登場。限られたHBM容量でも高効率動作",
       "summary": [
-        "国産LLMの生成が速くなる",
-        "国立情報学研究所(NII)の大規模言語モデル研究開発センター(LLMC)は12月4日、LLM「LLM-jp-4.1 Thinking」シリーズ向けに、投機的デコーディング用のドラフトモデル3種をHugging Faceで公開した",
-        "ライセンスはApache 2.0"
+        "HBM容量や演算性能が限られるチップでも高効率な動作が可能な総パラメータ数2.74T(2兆7,400億)のAIモデル「MiniMax M4」が登場した",
+        "MiniMaxが12月4日に発表したもので、API料金は100万入力トークンあたり0.8ドル、(日本円で約129円)、キャッシュ済みの場合は0.05ドル(約8円)、100万出力トークンあたり3.1ドル(約499円)",
+        "社内および第三者による安全性評価の後、オープンウェイト(モデルの重み)の公開も予定している"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2162361.html",
-      "published": "2026-12-07 10:54"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2162765.html",
+      "published": "2026-12-08 12:33"
     },
     {
-      "id": "6af6959d4dfb",
-      "original_title": "『フォートナイト』内で開催されたラッパー・ドレイクのデジタルコンサートに1900万人以上が集結、ゲームのライブイベント＆デジタルコンサートの動員記録を更新",
-      "title": "『フォートナイト』内で開催されたラッパー・ドレイクのデジタルコンサートに1900万人以上が集結、ゲームのライブイベント＆デジタルコンサートの動員記録を更新",
+      "id": "f351a2841b47",
+      "original_title": "ファイナルファンタジーVII風のUIコンポーネントライブラリ「Materia-UI」",
+      "title": "ファイナルファンタジーVII風のUIコンポーネントライブラリ「Materia-UI」",
       "summary": [
-        "世界的に大人気のゲーム『フォートナイト』の1日限定イベント『Out of Time』の中で、キャプテンXの正体がラッパーのドレイク(Drake)であることが明かされてデジタルコンサートが開催されました",
-        "集まったプレイヤーの数は1900万人以上で、デジタルコンサートの動員記録を更新しています",
+        "1997年1月31日に発売されたPlayStation向けゲーム「ファイナルファンタジーVII」のUIコンポーネントをまとめたライブラリ「Materia-UI」が公開されています",
+        "React 19およびCSSに対応したコンポーネントライブラリになっており、MITライセンスで配布されています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261207-fortnite-drake-digital-concert/",
-      "published": "2026-12-07 11:51"
+      "link": "https://gigazine.net/news/20261208-materia-ui/",
+      "published": "2026-12-08 16:12"
     },
     {
       "id": "1438a1fa55e0",
@@ -208,59 +207,60 @@
       "published": "2026-12-07 09:00"
     },
     {
-      "id": "ed173594c241",
-      "original_title": "【2026/11/9】Claude Fable 5.2/Mythos 5.2登場。2割値下げと、APIの移行で壊れる4つの変更",
-      "title": "【2026/11/9】Claude Fable 5.2/Mythos 5.2登場。2割値下げと、APIの移行で壊れる4つの変更",
+      "id": "72f02e94679d",
+      "original_title": "LLMにSIEMでの調査任せたらいくらかかるの？（Splunk）",
+      "title": "LLMにSIEMでの調査任せたらいくらかかるの？（Splunk）",
       "summary": [
-        "3行まとめ 2026年11月9日、Anthropic が Claude Fable 5.2 と Claude Mythos 5.2 を発表",
-        "価格は入力 $8 / 出力 $40 per MTok で、Fable 5.1（$10 / $50）から2割の値下げ",
-        "出力は最大30..."
+        "はじめに 「SIEMデータ分析、MCP使ってさせればいいのでは」という世の中になってきてますよね",
+        "とは言ってもハードルはまだまだあります",
+        "そもそもSIEMのデータをLLMに渡すことはできない 精度どうなの"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/sakutto-panda/items/a0ca4baf599cd2c30be2",
-      "published": "2026-12-07 11:55"
+      "link": "https://qiita.com/symmr/items/cf1c2746169c610b2ce5",
+      "published": "2026-12-08 16:24"
     },
     {
-      "id": "8f4275ce1a29",
-      "original_title": "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実",
-      "title": "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実",
+      "id": "1bf721f9fc0c",
+      "original_title": "Claude Code 2.1.336〜337：auto mode未判定でclaude -pがexit 1に、status lineも変更",
+      "title": "Claude Code 2.1.336〜337：auto mode未判定でclaude -pがexit 1に、status lineも変更",
       "summary": [
-        "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実 元記事：The Coders Became Reviewers - Leslie Li（2026年11月19日公開",
-        "Fiona Chen・James Stratton「Artifici..."
+        "3 行まとめ 2.1.337 で、claude -p と Agent SDK の実行は、auto mode が操作の安全性を判定できなかったときに is_error: true・exit 1 で終わるようになった",
+        "CI や cron で auto mode を使っている..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/mobileay/items/577bae87c9b2d04859ec",
-      "published": "2026-12-07 11:33"
+      "link": "https://qiita.com/sakutto-panda/items/9b38d805a8b6ca1804e9",
+      "published": "2026-12-08 16:19"
     },
     {
-      "id": "71e11907a71b",
-      "original_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "id": "44dcca52134a",
+      "original_title": "Instinct and DoorDash team up for agent-led deliveries",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
       "summary": [
-        "Anything is recommending that its app-building customers migrate to rival Replit."
+        "Want AI to order a burrito for you",
+        "A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "published": "2026-12-06 21:42"
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "published": "2026-12-07 23:21"
     },
     {
-      "id": "8fc5257bf281",
-      "original_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "id": "a90a1b6fa03f",
+      "original_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
       "summary": [
-        "This was probably inevitable."
+        "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "published": "2026-12-06 21:03"
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "published": "2026-12-07 21:23"
     }
   ]
 }
