@@ -1,45 +1,71 @@
 {
-  "updated_at": "2026-12-09 15:28",
+  "updated_at": "2026-12-10 19:10",
   "total_count": 19,
   "articles": [
     {
-      "id": "b97dbecb69ef",
-      "original_title": "Scaling a coordinated response to critical vulnerabilities",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "id": "45f5f484306f",
+      "original_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "summary": [
-        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+        "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "published": "2026-12-08 18:00"
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "2026-12-09 18:00"
     },
     {
-      "id": "021681ad4671",
-      "original_title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "id": "1c338cad02e4",
+      "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "summary": [
-        "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+        "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "published": "2026-12-08 08:00"
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published": "2026-12-09 16:00"
     },
     {
-      "id": "87c4178de118",
-      "original_title": "Millennium expands access to OpenAI models and expertise",
-      "title": "Millennium expands access to OpenAI models and expertise",
+      "id": "289b989dca03",
+      "original_title": "How much water and electricity does AI use?",
+      "title": "How much water and electricity does AI use?",
       "summary": [
-        "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+        "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "published": "2026-12-08 05:00"
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "published": "2026-12-09 09:00"
+    },
+    {
+      "id": "ce209eda7dfd",
+      "original_title": "Try your Google AI Ultra plan in eligible coding agents",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": [
+        "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published": "2026-12-09 22:30"
+    },
+    {
+      "id": "24990892269d",
+      "original_title": "We’re co-designing an AI research assistant for policymakers.",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": [
+        ""
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "published": "2026-12-09 17:00"
     },
     {
       "id": "051b569d2dda",
@@ -55,30 +81,30 @@
       "published": "2026-12-08 17:00"
     },
     {
-      "id": "7bfc16dc4f3d",
-      "original_title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "id": "6469887678eb",
+      "original_title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
       "summary": [
-        ""
+        "As agentic commerce gains momentum merchants are adding AI agents to their sites and apps to help their customers to look for a flight, a concert ticket, or a pair of running shoes. Many work with consulting partners and ISVs to build them. Today, ho"
       ],
       "group": "official",
       "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "published": "2026-12-08 17:00"
+      "source_name": "AWS AI (公式)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "published": "2026-12-09 17:59"
     },
     {
-      "id": "75fbbb30653c",
-      "original_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "id": "e9f8858e0a1b",
+      "original_title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
       "summary": [
-        "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+        "Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce. AgentCore payments has been generally available since August for agents that pay for APIs, Model Context Protocol (MCP)"
       ],
       "group": "official",
       "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "published": "2026-12-07 18:00"
+      "source_name": "AWS AI (公式)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "published": "2026-12-09 17:59"
     },
     {
       "id": "3873a068e1cd",
@@ -94,173 +120,148 @@
       "published": "2026-12-08 21:36"
     },
     {
-      "id": "c0d3f6cb313e",
-      "original_title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "id": "5eeda502e732",
+      "original_title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
       "summary": [
-        "Before November 20, 2026, you had two options for transcription of recorded audio with Amazon Transcribe service. Batch transcription is built for throughput: you upload audio to Amazon Simple Storage Service (Amazon S3) , start a transcription job,"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-      "published": "2026-12-08 21:31"
-    },
-    {
-      "id": "8ecb938d13b9",
-      "original_title": "How CentralSquare builds and tests software with AI-driven development",
-      "title": "How CentralSquare builds and tests software with AI-driven development",
-      "summary": [
-        "When a support request reaches a CentralSquare Technologies developer, it often arrives as a screenshot, a truncated stack trace, or a work item with partial acceptance criteria. Before any code changes, the developer must trace that request to the r"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-      "published": "2026-12-08 19:52"
-    },
-    {
-      "id": "9cae1fd0a363",
-      "original_title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
-      "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
-      "summary": [
-        "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した",
-        "画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応",
-        "Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる"
+        "Dockerは、AIコーディングエージェントのトラブル連載ブログ第6回を公開した",
+        "読み取り専用エージェントが、存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策を推奨した問題を取り上げ、防ぐための6つのベストプラクティスも示している"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-      "published": "2026-12-09 14:33"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "published": "2026-12-10 18:00"
     },
     {
-      "id": "d8f0eccae8e7",
-      "original_title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
-      "title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
+      "id": "133bd9f17cd5",
+      "original_title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
       "summary": [
-        "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した",
-        "規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する",
-        "その内容とは"
+        "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った",
+        "産官学を挙げたAI開発は、さながら総力戦の様相を呈している",
+        "GENIACやノエトラなど“最強の布陣”の全容は"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
-      "published": "2026-12-09 13:00"
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "published": "2026-12-10 17:15"
     },
     {
-      "id": "df3ab13851d3",
-      "original_title": "Windows 11のスリープ、バッテリ十分ならモダンスタンバイを優先するように",
-      "title": "Windows 11のスリープ、バッテリ十分ならモダンスタンバイを優先するように",
+      "id": "f55fd5429da1",
+      "original_title": "MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター",
+      "title": "MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター",
       "summary": [
-        "十分にバッテリがある状態でスリープしても、高速復帰できないケースが45.4%もあった",
-        "Microsoftは、2026年10月度のプレビューパッチおよび11月度の定例パッチを通じて展開した、電源管理に関する機能改善について説明した"
+        "MSIは12月10日、120Hz駆動のフルHD IPSパネルを採用し、目の疲労度合いをチェックできる機能も備えた24.5型モニター「PRO MP251P12」を発売した",
+        "直販価格は1万9,800円"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2163219.html",
-      "published": "2026-12-09 15:12"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2163635.html",
+      "published": "2026-12-10 18:31"
     },
     {
-      "id": "107cb0149be7",
-      "original_title": "安くなったのに性能は上。Meta「Muse Ember 1.1」、16日夕方まで無料",
-      "title": "安くなったのに性能は上。Meta「Muse Ember 1.1」、16日夕方まで無料",
+      "id": "9b1f20354995",
+      "original_title": "読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」",
+      "title": "読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」",
       "summary": [
-        "Metaの最小AIモデル「Ember」が、1.0の登場からわずか1カ月で性能向上と値下げを果たした",
-        "Metaは12月8日(現地時間)、軽量AIモデル「Muse Ember 1.1」を公開した",
-        "開発者向けの「Meta Model API」とコーディングツール「Muse Code」で利用でき、日本時間12月16日16時59分までは無料だ"
+        "読み上げ精度をさらに高めた日本語特化の音声生成モデルの新バージョン「Irodori-TTS-v5-Small」が公開された",
+        "MITライセンスの下、Hugging Faceでオープンウェイト(モデルの重み)となっており、誰でも入手できる",
+        "ただし、なりすましやディープフェイクへの悪用禁止などの倫理的制限が追加で設けられている"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2163185.html",
-      "published": "2026-12-09 15:11"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2163601.html",
+      "published": "2026-12-10 14:49"
     },
     {
-      "id": "2bcef2f4d0e3",
-      "original_title": "CIAがアメリカの主要AI企業に一部の極秘情報を共有しているとの報道",
-      "title": "CIAがアメリカの主要AI企業に一部の極秘情報を共有しているとの報道",
+      "id": "ae4824f17f18",
+      "original_title": "コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため",
+      "title": "コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため",
       "summary": [
-        "AI競争におけるアメリカの優位性を保つため、CIA(中央情報局)がアメリカの主要AI企業に対して最高機密に指定された情報や分析結果を共有しているとワシントン・ポストが報じました",
+        "老舗写真用品メーカーとして知られるイーストマン・コダックが、マイクロフィルム事業に再参入することを明らかにしました",
+        "背景には、サイバー攻撃やデータ損失からデジタルアーカイブを保護するにあたり、アナログとデジタルの両方のストレージを組み合わせるハイブリッド戦略が注目されていることがあります",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261209-cia-share-ai-company/",
-      "published": "2026-12-09 15:19"
+      "link": "https://gigazine.net/news/20261210-kodak-microfilm/",
+      "published": "2026-12-10 19:05"
     },
     {
-      "id": "40964b03cee9",
-      "original_title": "「Firefox 162」正式版リリース、URLコピー時に追跡用パラメーターを自動削除＆サービス終了間近の「Arc」からの移行に対応",
-      "title": "「Firefox 162」正式版リリース、URLコピー時に追跡用パラメーターを自動削除＆サービス終了間近の「Arc」からの移行に対応",
+      "id": "3f0db27aea25",
+      "original_title": "AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘",
+      "title": "AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘",
       "summary": [
-        "ウェブブラウザ「Firefox 162」の正式版が公開されました",
-        "キーボードショートカットで閲覧中のタブのURLをコピーする際にトラッキング用のパラメーターが削除されるようになったほか、サービス終了を控えたウェブブラウザ「Arc」からデータをインポートできるようになりました",
-        "また、Android版ではフィンガープリンティングに対する保護機能が強化され、iOS版では内蔵VPNの提供が開始されています"
+        "AI開発企業のAnthropicが2026年12月9日に、AIの事前学習に用いられるデータが、人間の意図に反するAIの振る舞いを引き起こす大きな要因になり得るという研究結果を発表しました",
+        "AIの安全性を検証するために公開された研究論文や実験データが、かえってAIに有害な振る舞いを学習させてしまったとみられるケースも確認されています",
+        "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261209-firefox-162/",
-      "published": "2026-12-09 14:45"
+      "link": "https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/",
+      "published": "2026-12-10 19:05"
     },
     {
-      "id": "6961e8d15d33",
-      "original_title": "Claude Code のコードレビュースキルで効いた2つの改善",
-      "title": "Claude Code のコードレビュースキルで効いた2つの改善",
+      "id": "a6ee9eee1512",
+      "original_title": "並列実行しているエージェントの管理がしんどいので、AIに任せる",
+      "title": "並列実行しているエージェントの管理がしんどいので、AIに任せる",
       "summary": [
-        "はじめに Claude Code で、git diff をレビューする自作スキルを使っています",
-        "Claude Code チームのコードレビューに関する記事（How the Claude Code team does code review）を参考にスキルを改修し、実際の..."
+        "はじめに ここ最近、AIに任せられる仕事の幅が一気に広がりました",
+        "任せられるものが増えると、1つずつ順番に頼むより、複数のエージェントに並列で任せたくなります",
+        "私も、Claude Codeのセッションをいくつも立てて、別々の仕事を同時に進めています"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/kaorikatakura/items/13358129a2b086eb6d9d",
-      "published": "2026-12-09 15:20"
+      "link": "https://qiita.com/Gaakuu/items/f36e5e8ffc4eb92bf348",
+      "published": "2026-12-10 18:59"
     },
     {
-      "id": "7556ce367f17",
-      "original_title": "学習と推論は何が違うのか？ ～ LLMの正体を知る25日間・7日目 ～",
-      "title": "学習と推論は何が違うのか？ ～ LLMの正体を知る25日間・7日目 ～",
+      "id": "d7ebbda3082a",
+      "original_title": "【本番に届くまで：権限とシークレット #6】漏れたとき ― 気づく、止める、影響を調べる。そして守りをアップデートし続ける",
+      "title": "【本番に届くまで：権限とシークレット #6】漏れたとき ― 気づく、止める、影響を調べる。そして守りをアップデートし続ける",
       "summary": [
-        "学習と推論は何が違うのか",
-        "この記事は「LLMの正体を知る25日間 Advent Calendar 2026」の7日目の記事です",
-        "はじめに これまでの記事では、機械学習のモデル、パラメータ、学習の仕組みについて考えてきました"
+        "はじめに シリーズ「権限とシークレット」の最終回です",
+        "#2 で置いた原則は、きっちり防ぎ、それでも漏れる前提で設計するでした",
+        "この回は、その「それでも漏れたとき」を扱います"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/lowgain/items/0e0d6ddf40769578e136",
-      "published": "2026-12-09 15:10"
+      "link": "https://qiita.com/Doc-Tanukichi/items/dbaf1b7016474f2f61a2",
+      "published": "2026-12-10 18:57"
     },
     {
-      "id": "be3c486cbea0",
-      "original_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "id": "a1463bb06b1f",
+      "original_title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
       "summary": [
-        "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+        "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "published": "2026-12-08 23:54"
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "published": "2026-12-10 02:00"
     },
     {
-      "id": "96bb11d6bc7b",
-      "original_title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "id": "583bd5a0d496",
+      "original_title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
       "summary": [
-        "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+        "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "published": "2026-12-08 23:06"
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "published": "2026-12-10 00:38"
     }
   ]
 }
