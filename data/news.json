@@ -1,267 +1,271 @@
 {
-  "updated_at": "2026-12-10 19:10",
+  "updated_at": "2026-12-11 20:24",
   "total_count": 19,
   "articles": [
     {
-      "id": "45f5f484306f",
-      "original_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "id": "79b9e5a318d2",
+      "original_title": "Investing in San Francisco",
+      "title": "サンフランシスコへの投資",
       "summary": [
-        "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+        "OpenAI は、ハウジング アクセラレーター ファンドに最大 1 億ドルの融資を約束しています",
+        "目標は、サンフランシスコで滞っている住宅プロジェクトの着工を支援することです"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published": "2026-12-09 18:00"
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published": "2026-12-10 15:00"
     },
     {
-      "id": "1c338cad02e4",
-      "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "id": "3e615be360c2",
+      "original_title": "Honoring human rights defenders",
+      "title": "人権擁護活動家を讃える",
       "summary": [
-        "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+        "人権デーに、OpenAI は AI を使用する人権活動家向けのリソースを共有します",
+        "アカウントを保護し、データを管理し、懸念事項を報告する方法を学びます"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published": "2026-12-09 16:00"
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "published": "2026-12-10 14:00"
     },
     {
-      "id": "289b989dca03",
-      "original_title": "How much water and electricity does AI use?",
-      "title": "How much water and electricity does AI use?",
+      "id": "6e96832ec8da",
+      "original_title": "Additional privacy information for Australian users",
+      "title": "オーストラリアのユーザー向けの追加のプライバシー情報",
       "summary": [
-        "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+        "OpenAI のコンピューター プログラムがアカウントを管理し、オーストラリアのユーザー向けにサービスをパーソナライズするためにどのような個人情報を使用する可能性があるかをご覧ください"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "published": "2026-12-09 09:00"
+      "link": "https://openai.com/policies/au-privacy-information",
+      "published": "2026-12-10 12:00"
     },
     {
-      "id": "ce209eda7dfd",
-      "original_title": "Try your Google AI Ultra plan in eligible coding agents",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary": [
-        "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "published": "2026-12-09 22:30"
-    },
-    {
-      "id": "24990892269d",
-      "original_title": "We’re co-designing an AI research assistant for policymakers.",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "id": "ed7063e04264",
+      "original_title": "New updates to SynthID Detector",
+      "title": "SynthID Detector の新しいアップデート",
       "summary": [
         ""
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "published": "2026-12-09 17:00"
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "published": "2026-12-10 17:00"
     },
     {
-      "id": "051b569d2dda",
-      "original_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "id": "7252170be438",
+      "original_title": "Playground is expanding to more countries and languages around the world.",
+      "title": "Playground は世界中でさらに多くの国と言語に拡大されています。",
       "summary": [
         ""
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "Google AI (公式)",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "published": "2026-12-08 17:00"
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "published": "2026-12-10 17:00"
     },
     {
-      "id": "6469887678eb",
-      "original_title": "Enable safe agentic payments through your agent with AgentCore payments",
-      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "id": "8e076cc405db",
+      "original_title": "Search Live adds new visual responses for your voice conversations.",
+      "title": "Search Live は、音声会話に新しい視覚的な応答を追加します。",
       "summary": [
-        "As agentic commerce gains momentum merchants are adding AI agents to their sites and apps to help their customers to look for a flight, a concert ticket, or a pair of running shoes. Many work with consulting partners and ISVs to build them. Today, ho"
+        ""
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "published": "2026-12-10 17:00"
+    },
+    {
+      "id": "fb3ed03ef7f4",
+      "original_title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "title": "Jamf が Amazon Bedrock AgentCore を使用してエージェント AI アシスタントを構築した方法",
+      "summary": [
+        "大規模な Apple デバイス フリートを管理する IT 管理者は、共通の課題に直面しています",
+        "それは、コンプライアンス、構成、セキュリティのために依存するフリート データが API や管理コンソール全体に分散しているということです",
+        "これらの構成レイヤーを学習するには時間がかかる場合があります"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
-      "published": "2026-12-09 17:59"
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-10 22:29"
     },
     {
-      "id": "e9f8858e0a1b",
-      "original_title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "id": "2dc3edab00b1",
+      "original_title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "title": "Amazon IVS を使用して WebRTC 上に会話型音声エージェントを構築する",
       "summary": [
-        "Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce. AgentCore payments has been generally available since August for agents that pay for APIs, Model Context Protocol (MCP)"
+        "ユーザーは最初の数秒で会話型音声エージェントを判断します",
+        "返信が遅れたり、途切れ途切れに到着したりすると、モデルがどれほど有能であっても、会話が自然に感じられなくなります",
+        "WebRTC はインターネット上のリアルタイム通信をサポートします"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
-      "published": "2026-12-09 17:59"
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "published": "2026-12-10 21:29"
     },
     {
-      "id": "3873a068e1cd",
-      "original_title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "id": "11558f48d495",
+      "original_title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "title": "Databox が Amazon Bedrock AgentCore Memory を使用して Genie にパーソナライゼーションを組み込んだ方法",
       "summary": [
-        "This post was written with Fabian Güra and Jeff Hawke from Odyssey. Interactive applications such as robotics control and generative AI gaming demand real-time inference: In these scenarios, low latency is a product requirement, not only a performanc"
+        "Databox は、技術的能力に関係なく、事業者がデータを使用してより迅速に、より多くの情報に基づいた意思決定を行えるように支援します",
+        "20,000 を超えるチームが自社のプラットフォームを使用して、営業など 130 以上のソースからデータを 1 つの管理された場所に取り込んでいます"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-      "published": "2026-12-08 21:36"
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "published": "2026-12-10 20:12"
     },
     {
-      "id": "5eeda502e732",
-      "original_title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
-      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "id": "39a604936ca0",
+      "original_title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+      "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
       "summary": [
-        "Dockerは、AIコーディングエージェントのトラブル連載ブログ第6回を公開した",
-        "読み取り専用エージェントが、存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策を推奨した問題を取り上げ、防ぐための6つのベストプラクティスも示している"
+        "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
-      "published": "2026-12-10 18:00"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "published": "2026-12-11 19:05"
     },
     {
-      "id": "133bd9f17cd5",
-      "original_title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
-      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "id": "1a91900006f1",
+      "original_title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
       "summary": [
-        "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った",
-        "産官学を挙げたAI開発は、さながら総力戦の様相を呈している",
-        "GENIACやノエトラなど“最強の布陣”の全容は"
+        "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した",
+        "「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
-      "published": "2026-12-10 17:15"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "published": "2026-12-11 18:00"
     },
     {
-      "id": "f55fd5429da1",
-      "original_title": "MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター",
-      "title": "MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター",
+      "id": "4029807e5677",
+      "original_title": "【本日みつけたお買い得品】Google TV内蔵プロジェクタが約8千円引き。2,500lmでHDR10+にも対応",
+      "title": "【本日みつけたお買い得品】Google TV内蔵プロジェクタが約8千円引き。2,500lmでHDR10+にも対応",
       "summary": [
-        "MSIは12月10日、120Hz駆動のフルHD IPSパネルを採用し、目の疲労度合いをチェックできる機能も備えた24.5型モニター「PRO MP251P12」を発売した",
-        "直販価格は1万9,800円"
+        "Amazonにて、Google TV内蔵のプロジェクタ「WiMiUS G2」が特価で販売中",
+        "タイムセールと商品ページのクーポンの併用で、直近価格から7,974円引きの4万7,016円にて購入できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2163635.html",
-      "published": "2026-12-10 18:31"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2164040.html",
+      "published": "2026-12-11 14:02"
     },
     {
-      "id": "9b1f20354995",
-      "original_title": "読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」",
-      "title": "読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」",
+      "id": "6dd955fb5dfc",
+      "original_title": "展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた",
+      "title": "展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた",
       "summary": [
-        "読み上げ精度をさらに高めた日本語特化の音声生成モデルの新バージョン「Irodori-TTS-v5-Small」が公開された",
-        "MITライセンスの下、Hugging Faceでオープンウェイト(モデルの重み)となっており、誰でも入手できる",
-        "ただし、なりすましやディープフェイクへの悪用禁止などの倫理的制限が追加で設けられている"
+        "HPは、12月9日(現地時間)より米国ワシントン州シアトル市の会場において、同社の年次イベント「HP Amplify」を開催した",
+        "この中で、HPはビジネス向けノートPCのフラグシップ製品となる「HP EliteBook X G3i」および「HP EliteBook X Flip G3i」を発表し、会場展示を行なった",
+        "本レポートでは、最新製品の展示を紹介していきたい"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2163601.html",
-      "published": "2026-12-10 14:49"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2164046.html",
+      "published": "2026-12-11 13:39"
     },
     {
-      "id": "ae4824f17f18",
-      "original_title": "コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため",
-      "title": "コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため",
+      "id": "2de6c046609c",
+      "original_title": "「史上最悪のレンタカー体験」をブロガーが告白",
+      "title": "「史上最悪のレンタカー体験」をブロガーが告白",
       "summary": [
-        "老舗写真用品メーカーとして知られるイーストマン・コダックが、マイクロフィルム事業に再参入することを明らかにしました",
-        "背景には、サイバー攻撃やデータ損失からデジタルアーカイブを保護するにあたり、アナログとデジタルの両方のストレージを組み合わせるハイブリッド戦略が注目されていることがあります",
+        "「史上最悪のレンタカーを借りることになった」とブロガーのロンさんが報告しています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261210-kodak-microfilm/",
-      "published": "2026-12-10 19:05"
+      "link": "https://gigazine.net/news/20261211-worst-car-rental-ever/",
+      "published": "2026-12-11 20:00"
     },
     {
-      "id": "3f0db27aea25",
-      "original_title": "AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘",
-      "title": "AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘",
+      "id": "a64712398b20",
+      "original_title": "2026年12月11日のヘッドラインニュース",
+      "title": "2026年12月11日のヘッドラインニュース",
       "summary": [
-        "AI開発企業のAnthropicが2026年12月9日に、AIの事前学習に用いられるデータが、人間の意図に反するAIの振る舞いを引き起こす大きな要因になり得るという研究結果を発表しました",
-        "AIの安全性を検証するために公開された研究論文や実験データが、かえってAIに有害な振る舞いを学習させてしまったとみられるケースも確認されています",
-        "続きを読む..."
+        "2005年にPlayStation 2向けに発売されたRPG「テイルズ オブ ジ アビス」が、20年以上の時を経てフルリメイクされることが発表されました",
+        "オリジナル版は「テイルズ オブ」シリーズの10周年記念作品で、フルリメイク版はシリーズ30周年を記念した作品となっています",
+        "タイトルは「テイルズ オブ ジ アビス リプライズ」で、2027年にPlayStation 5、Nintendo Switch 2、Xbox Series X|S、Steam向けに発売予定です"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/",
-      "published": "2026-12-10 19:05"
+      "link": "https://gigazine.net/news/20261211-headline/",
+      "published": "2026-12-11 18:38"
     },
     {
-      "id": "a6ee9eee1512",
-      "original_title": "並列実行しているエージェントの管理がしんどいので、AIに任せる",
-      "title": "並列実行しているエージェントの管理がしんどいので、AIに任せる",
+      "id": "e26c44810c41",
+      "original_title": "HappyWan vs Seedance 2.6（45秒・70参照）プレリリース整理と現行API実装ワークフロー",
+      "title": "HappyWan vs Seedance 2.6（45秒・70参照）プレリリース整理と現行API実装ワークフロー",
       "summary": [
-        "はじめに ここ最近、AIに任せられる仕事の幅が一気に広がりました",
-        "任せられるものが増えると、1つずつ順番に頼むより、複数のエージェントに並列で任せたくなります",
-        "私も、Claude Codeのセッションをいくつも立てて、別々の仕事を同時に進めています"
+        "リリース境界の明記（2026-12-11 確認済）： 2026年12月10日に @renoiseai から Seedance 2.6 のパートナー予告（45秒ワンテイク / 70参照入力 / 任意の画風での同一キャラクター維持）が公開されましたが、現時点で Seedan..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/Gaakuu/items/f36e5e8ffc4eb92bf348",
-      "published": "2026-12-10 18:59"
+      "link": "https://qiita.com/beatapi/items/abf9cdc61797a9993e56",
+      "published": "2026-12-11 20:04"
     },
     {
-      "id": "d7ebbda3082a",
-      "original_title": "【本番に届くまで：権限とシークレット #6】漏れたとき ― 気づく、止める、影響を調べる。そして守りをアップデートし続ける",
-      "title": "【本番に届くまで：権限とシークレット #6】漏れたとき ― 気づく、止める、影響を調べる。そして守りをアップデートし続ける",
+      "id": "566117823458",
+      "original_title": "AI で実装が速くなったら、レビュー待ちが残った 〜リスクで分けるPR自動承認〜",
+      "title": "AI で実装が速くなったら、レビュー待ちが残った 〜リスクで分けるPR自動承認〜",
       "summary": [
-        "はじめに シリーズ「権限とシークレット」の最終回です",
-        "#2 で置いた原則は、きっちり防ぎ、それでも漏れる前提で設計するでした",
-        "この回は、その「それでも漏れたとき」を扱います"
+        "リンクアンドモチベーションの大塚です",
+        "この記事は リンクアンドモチベーション Advent Calendar 2026 シリーズ2の11日目です",
+        "この記事で書くこと AI にコードを書かせるようになって、自分のチームでは実装にかかる時間が短くなりました"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/Doc-Tanukichi/items/dbaf1b7016474f2f61a2",
-      "published": "2026-12-10 18:57"
+      "link": "https://qiita.com/OtsukaTomoaki/items/b25c1511655f4c3c91f0",
+      "published": "2026-12-11 19:42"
     },
     {
-      "id": "a1463bb06b1f",
-      "original_title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "id": "100366f7c890",
+      "original_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "title": "AIエージェントInstinctがWhatsApp削除に先立って独自アプリを公開",
       "summary": [
-        "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+        "WhatsAppから排除されるAIエージェントはInstinctだけではない",
+        "Twin のようなスタートアップ企業も同様です"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "published": "2026-12-10 02:00"
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "published": "2026-12-11 07:41"
     },
     {
-      "id": "583bd5a0d496",
-      "original_title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "id": "268965d7e7dd",
+      "original_title": "Nvidia’s stock gives back its Huang bump entirely",
+      "title": "Nvidiaの株価はHuangの隆起を完全に取り戻した",
       "summary": [
-        "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+        "ジェンセン・フアン氏は11月23日に英雄的な歓迎を受けた",
+        "それから3週間も経たないうちに、エヌビディア株はそれに伴う利益のほぼすべてを取り戻した"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "published": "2026-12-10 00:38"
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "published": "2026-12-11 00:55"
     }
   ]
 }
