@@ -1,14 +1,39 @@
 {
-  "updated_at": "2026-12-11 20:24",
+  "updated_at": "2026-12-12 20:43",
   "total_count": 19,
   "articles": [
     {
+      "id": "b8b4e22a4bce",
+      "original_title": "Introducing GPT‑6.3 Astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": [
+        "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11 19:00"
+    },
+    {
+      "id": "8d1d3fa9e8e2",
+      "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": [
+        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published": "2026-12-11 00:00"
+    },
+    {
       "id": "79b9e5a318d2",
       "original_title": "Investing in San Francisco",
-      "title": "サンフランシスコへの投資",
+      "title": "Investing in San Francisco",
       "summary": [
-        "OpenAI は、ハウジング アクセラレーター ファンドに最大 1 億ドルの融資を約束しています",
-        "目標は、サンフランシスコで滞っている住宅プロジェクトの着工を支援することです"
+        "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -17,36 +42,9 @@
       "published": "2026-12-10 15:00"
     },
     {
-      "id": "3e615be360c2",
-      "original_title": "Honoring human rights defenders",
-      "title": "人権擁護活動家を讃える",
-      "summary": [
-        "人権デーに、OpenAI は AI を使用する人権活動家向けのリソースを共有します",
-        "アカウントを保護し、データを管理し、懸念事項を報告する方法を学びます"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "published": "2026-12-10 14:00"
-    },
-    {
-      "id": "6e96832ec8da",
-      "original_title": "Additional privacy information for Australian users",
-      "title": "オーストラリアのユーザー向けの追加のプライバシー情報",
-      "summary": [
-        "OpenAI のコンピューター プログラムがアカウントを管理し、オーストラリアのユーザー向けにサービスをパーソナライズするためにどのような個人情報を使用する可能性があるかをご覧ください"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "published": "2026-12-10 12:00"
-    },
-    {
       "id": "ed7063e04264",
       "original_title": "New updates to SynthID Detector",
-      "title": "SynthID Detector の新しいアップデート",
+      "title": "New updates to SynthID Detector",
       "summary": [
         ""
       ],
@@ -59,7 +57,7 @@
     {
       "id": "7252170be438",
       "original_title": "Playground is expanding to more countries and languages around the world.",
-      "title": "Playground は世界中でさらに多くの国と言語に拡大されています。",
+      "title": "Playground is expanding to more countries and languages around the world.",
       "summary": [
         ""
       ],
@@ -72,7 +70,7 @@
     {
       "id": "8e076cc405db",
       "original_title": "Search Live adds new visual responses for your voice conversations.",
-      "title": "Search Live は、音声会話に新しい視覚的な応答を追加します。",
+      "title": "Search Live adds new visual responses for your voice conversations.",
       "summary": [
         ""
       ],
@@ -83,13 +81,24 @@
       "published": "2026-12-10 17:00"
     },
     {
+      "id": "e1797c1bf995",
+      "original_title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "summary": [
+        "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock . Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data. Teams that build agents writ"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "AWS AI (公式)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "published": "2026-12-11 16:12"
+    },
+    {
       "id": "fb3ed03ef7f4",
       "original_title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-      "title": "Jamf が Amazon Bedrock AgentCore を使用してエージェント AI アシスタントを構築した方法",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
       "summary": [
-        "大規模な Apple デバイス フリートを管理する IT 管理者は、共通の課題に直面しています",
-        "それは、コンプライアンス、構成、セキュリティのために依存するフリート データが API や管理コンソール全体に分散しているということです",
-        "これらの構成レイヤーを学習するには時間がかかる場合があります"
+        "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles. Learning these configuration layers can take mont"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -100,11 +109,9 @@
     {
       "id": "2dc3edab00b1",
       "original_title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "title": "Amazon IVS を使用して WebRTC 上に会話型音声エージェントを構築する",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
       "summary": [
-        "ユーザーは最初の数秒で会話型音声エージェントを判断します",
-        "返信が遅れたり、途切れ途切れに到着したりすると、モデルがどれほど有能であっても、会話が自然に感じられなくなります",
-        "WebRTC はインターネット上のリアルタイム通信をサポートします"
+        "Users judge a conversational voice agent in the first few seconds. If replies lag or arrive in choppy bursts, the conversation stops feeling natural, no matter how capable the model is. WebRTC supports real-time communication over the internet, which"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -113,18 +120,19 @@
       "published": "2026-12-10 21:29"
     },
     {
-      "id": "11558f48d495",
-      "original_title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
-      "title": "Databox が Amazon Bedrock AgentCore Memory を使用して Genie にパーソナライゼーションを組み込んだ方法",
+      "id": "9dd0660a684c",
+      "original_title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
       "summary": [
-        "Databox は、技術的能力に関係なく、事業者がデータを使用してより迅速に、より多くの情報に基づいた意思決定を行えるように支援します",
-        "20,000 を超えるチームが自社のプラットフォームを使用して、営業など 130 以上のソースからデータを 1 つの管理された場所に取り込んでいます"
+        "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した",
+        "新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入",
+        "標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた"
       ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
-      "published": "2026-12-10 20:12"
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "ITmedia AI+",
+      "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "published": "2026-12-12 09:26"
     },
     {
       "id": "39a604936ca0",
@@ -140,132 +148,119 @@
       "published": "2026-12-11 19:05"
     },
     {
-      "id": "1a91900006f1",
-      "original_title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
-      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+      "id": "ed66268ce9c5",
+      "original_title": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
+      "title": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
       "summary": [
-        "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した",
-        "「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している"
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-      "published": "2026-12-11 18:00"
-    },
-    {
-      "id": "4029807e5677",
-      "original_title": "【本日みつけたお買い得品】Google TV内蔵プロジェクタが約8千円引き。2,500lmでHDR10+にも対応",
-      "title": "【本日みつけたお買い得品】Google TV内蔵プロジェクタが約8千円引き。2,500lmでHDR10+にも対応",
-      "summary": [
-        "Amazonにて、Google TV内蔵のプロジェクタ「WiMiUS G2」が特価で販売中",
-        "タイムセールと商品ページのクーポンの併用で、直近価格から7,974円引きの4万7,016円にて購入できる"
+        "「Qwen4」を採用し、文章を書かないAIが大幅に賢くなった",
+        "Cloudflareは12月11日(現地時間)、文章を生成せず判断だけを確率で回答する「意思決定モデル」の第2世代「Clef 2」を公開した",
+        "Qwen4はAlibabaの新世代AIモデルで、その採用により、幅広い知識を問う難問ベンチマーク「MMLU-Pro」は初代Clefの66.0から91.0へ急伸した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2164040.html",
-      "published": "2026-12-11 14:02"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2164299.html",
+      "published": "2026-12-12 11:54"
     },
     {
-      "id": "6dd955fb5dfc",
-      "original_title": "展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた",
-      "title": "展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた",
+      "id": "ac50d0505b4c",
+      "original_title": "【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 - PC Watch",
+      "title": "【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 - PC Watch",
       "summary": [
-        "HPは、12月9日(現地時間)より米国ワシントン州シアトル市の会場において、同社の年次イベント「HP Amplify」を開催した",
-        "この中で、HPはビジネス向けノートPCのフラグシップ製品となる「HP EliteBook X G3i」および「HP EliteBook X Flip G3i」を発表し、会場展示を行なった",
-        "本レポートでは、最新製品の展示を紹介していきたい"
+        "以前の特集「Windows 10のサポート終了まであと1年を切った",
+        "これを機にUbuntuへの乗り換えも検討しませんか",
+        "」において、Windows 10がサポート終了を迎えるにあたって、ものは試しにUbuntuを入れてみてはいかが"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2164046.html",
-      "published": "2026-12-11 13:39"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html",
+      "published": "2026-12-12 11:37"
     },
     {
-      "id": "2de6c046609c",
-      "original_title": "「史上最悪のレンタカー体験」をブロガーが告白",
-      "title": "「史上最悪のレンタカー体験」をブロガーが告白",
+      "id": "d01d1f5fd98d",
+      "original_title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
+      "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
       "summary": [
-        "「史上最悪のレンタカーを借りることになった」とブロガーのロンさんが報告しています",
+        "Ankerは3種類の主要プラグを搭載して世界各国のプラグ形状に変換が可能なユニバーサルチャージャー「Anker Nano Universal Charger(4-in-1, 100W, Display)」を2026年11月24日に発売しました",
+        "コンパクトに持ち運び可能＆ディスプレイ付きでリアルタイムの情報を確認可能な海外旅行や出張に最適なアイテムになっているとのことなので、編集部に届いたものをさっそく使用してみました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261211-worst-car-rental-ever/",
-      "published": "2026-12-11 20:00"
+      "link": "https://gigazine.net/news/20261212-anker-nano-universal-charger/",
+      "published": "2026-12-12 20:30"
     },
     {
-      "id": "a64712398b20",
-      "original_title": "2026年12月11日のヘッドラインニュース",
-      "title": "2026年12月11日のヘッドラインニュース",
+      "id": "b25b5c7f91a1",
+      "original_title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
       "summary": [
-        "2005年にPlayStation 2向けに発売されたRPG「テイルズ オブ ジ アビス」が、20年以上の時を経てフルリメイクされることが発表されました",
-        "オリジナル版は「テイルズ オブ」シリーズの10周年記念作品で、フルリメイク版はシリーズ30周年を記念した作品となっています",
-        "タイトルは「テイルズ オブ ジ アビス リプライズ」で、2027年にPlayStation 5、Nintendo Switch 2、Xbox Series X|S、Steam向けに発売予定です"
+        "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました",
+        "報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコード生成タスクにおける挙動が変化するかを調査した予備的研究を実施しています",
+        "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261211-headline/",
-      "published": "2026-12-11 18:38"
+      "link": "https://gigazine.net/news/20261212-claude-sabotages/",
+      "published": "2026-12-12 18:00"
     },
     {
-      "id": "e26c44810c41",
-      "original_title": "HappyWan vs Seedance 2.6（45秒・70参照）プレリリース整理と現行API実装ワークフロー",
-      "title": "HappyWan vs Seedance 2.6（45秒・70参照）プレリリース整理と現行API実装ワークフロー",
+      "id": "44822b10aa93",
+      "original_title": "GEO対策（AI検索対策）とは？SEOとの違いを解説",
+      "title": "GEO対策（AI検索対策）とは？SEOとの違いを解説",
       "summary": [
-        "リリース境界の明記（2026-12-11 確認済）： 2026年12月10日に @renoiseai から Seedance 2.6 のパートナー予告（45秒ワンテイク / 70参照入力 / 任意の画風での同一キャラクター維持）が公開されましたが、現時点で Seedan..."
+        "本記事は GEOcheck の転載です",
+        "「ChatGPTに自社のサイトを紹介してほしい」「Geminiの回答に自分の記事を引用してほしい」——そんなニーズに応えるのが GEO対策（AI検索対策） です",
+        "GEOは Generative Engine Optimizati..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/beatapi/items/abf9cdc61797a9993e56",
-      "published": "2026-12-11 20:04"
+      "link": "https://qiita.com/geocheck_teck/items/99a54f8d494342cbe5d2",
+      "published": "2026-12-12 20:28"
     },
     {
-      "id": "566117823458",
-      "original_title": "AI で実装が速くなったら、レビュー待ちが残った 〜リスクで分けるPR自動承認〜",
-      "title": "AI で実装が速くなったら、レビュー待ちが残った 〜リスクで分けるPR自動承認〜",
+      "id": "0dec78eb67bf",
+      "original_title": "おひとり様Organizations管理者になってAIサービスの学習をオプトアウトできるようになろう！",
+      "title": "おひとり様Organizations管理者になってAIサービスの学習をオプトアウトできるようになろう！",
       "summary": [
-        "リンクアンドモチベーションの大塚です",
-        "この記事は リンクアンドモチベーション Advent Calendar 2026 シリーズ2の11日目です",
-        "この記事で書くこと AI にコードを書かせるようになって、自分のチームでは実装にかかる時間が短くなりました"
+        "はじめに AWSには、Amazon Bedrock（以下、Bedrock）以外にも多くのAIサービスが展開されています",
+        "サービス利用前に入力した情報をAIが学習するか否かを気にするところだと思いますが、シングルアカウント運用ではAIの学習をオプトアウトしたくてもできません..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/OtsukaTomoaki/items/b25c1511655f4c3c91f0",
-      "published": "2026-12-11 19:42"
+      "link": "https://qiita.com/amarelo_n24/items/cbfcc9c1d0d791816e10",
+      "published": "2026-12-12 20:26"
     },
     {
-      "id": "100366f7c890",
-      "original_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "title": "AIエージェントInstinctがWhatsApp削除に先立って独自アプリを公開",
+      "id": "4ed379c2ce02",
+      "original_title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "summary": [
-        "WhatsAppから排除されるAIエージェントはInstinctだけではない",
-        "Twin のようなスタートアップ企業も同様です"
+        "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "published": "2026-12-11 07:41"
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published": "2026-12-12 00:11"
     },
     {
-      "id": "268965d7e7dd",
-      "original_title": "Nvidia’s stock gives back its Huang bump entirely",
-      "title": "Nvidiaの株価はHuangの隆起を完全に取り戻した",
+      "id": "db5a5785b54e",
+      "original_title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "summary": [
-        "ジェンセン・フアン氏は11月23日に英雄的な歓迎を受けた",
-        "それから3週間も経たないうちに、エヌビディア株はそれに伴う利益のほぼすべてを取り戻した"
+        "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "published": "2026-12-11 00:55"
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published": "2026-12-11 20:57"
     }
   ]
 }
