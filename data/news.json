@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12 20:43",
+  "updated_at": "2026-12-13 18:26",
   "total_count": 19,
   "articles": [
     {
       "id": "b8b4e22a4bce",
       "original_title": "Introducing GPT‑6.3 Astra",
-      "title": "Introducing GPT‑6.3 Astra",
+      "title": "GPT‑6.3 アストラの紹介",
       "summary": [
-        "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        "最もハードな作業に応える新しいフラッグシップ モデル、GPT‑6.3 Astra をご紹介します"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -18,9 +18,10 @@
     {
       "id": "8d1d3fa9e8e2",
       "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "title": "Mozilla が GPT-6 Cyber​​ を使用して Firefox の 146 個のバグを発見した方法",
       "summary": [
-        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+        "Mozilla は、GPT-6 Cyber​​ による約 3 週間のテストで Firefox のバグを 146 件発見したと報告しました",
+        "同社のブラウザ エンジニアは、ユーザーに報告する前に調査結果を評価し、修正をレビューします"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -31,9 +32,10 @@
     {
       "id": "79b9e5a318d2",
       "original_title": "Investing in San Francisco",
-      "title": "Investing in San Francisco",
+      "title": "サンフランシスコへの投資",
       "summary": [
-        "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+        "OpenAI は、Housing Accelerator Fund に最大 1 億ドルの融資を約束しています",
+        "目標は、サンフランシスコで滞っている住宅プロジェクトの着工を支援することです"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -44,7 +46,7 @@
     {
       "id": "ed7063e04264",
       "original_title": "New updates to SynthID Detector",
-      "title": "New updates to SynthID Detector",
+      "title": "SynthID Detector の新しいアップデート",
       "summary": [
         ""
       ],
@@ -57,7 +59,7 @@
     {
       "id": "7252170be438",
       "original_title": "Playground is expanding to more countries and languages around the world.",
-      "title": "Playground is expanding to more countries and languages around the world.",
+      "title": "Playground は世界中でさらに多くの国と言語に拡大されています。",
       "summary": [
         ""
       ],
@@ -70,7 +72,7 @@
     {
       "id": "8e076cc405db",
       "original_title": "Search Live adds new visual responses for your voice conversations.",
-      "title": "Search Live adds new visual responses for your voice conversations.",
+      "title": "Search Live は、音声会話に新しい視覚的な応答を追加します。",
       "summary": [
         ""
       ],
@@ -83,9 +85,11 @@
     {
       "id": "e1797c1bf995",
       "original_title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "title": "Amazon Bedrock 用の Claude 管理エージェントの紹介 (プレビュー)",
       "summary": [
-        "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock . Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data. Teams that build agents writ"
+        "12 月 1 日に、Amazon Bedrock 用の Claude 管理エージェントのプレビューを発表しました",
+        "Amazon Bedrock の顧客は、AWS がサービスを運用し、データを処理することで、長時間実行される自律エージェントを構築して実行できるようになりました",
+        "エージェントを構築するチームの書き込み"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -96,9 +100,11 @@
     {
       "id": "fb3ed03ef7f4",
       "original_title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "title": "Jamf が Amazon Bedrock AgentCore を使用してエージェント AI アシスタントを構築した方法",
       "summary": [
-        "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles. Learning these configuration layers can take mont"
+        "大規模な Apple デバイス フリートを管理する IT 管理者は、共通の課題に直面しています",
+        "それは、コンプライアンス、構成、セキュリティのために依存するフリート データが API や管理コンソール全体に分散しているということです",
+        "これらの構成レイヤーを学習するには時間がかかる場合があります"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -109,15 +115,31 @@
     {
       "id": "2dc3edab00b1",
       "original_title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "title": "Amazon IVS を使用して WebRTC 上に会話型音声エージェントを構築する",
       "summary": [
-        "Users judge a conversational voice agent in the first few seconds. If replies lag or arrive in choppy bursts, the conversation stops feeling natural, no matter how capable the model is. WebRTC supports real-time communication over the internet, which"
+        "ユーザーは最初の数秒で会話型音声エージェントを判断します",
+        "返信が遅れたり、途切れ途切れに到着したりすると、モデルがどれほど有能であっても、会話が自然に感じられなくなります",
+        "WebRTC はインターネット上のリアルタイム通信をサポートします"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
       "published": "2026-12-10 21:29"
+    },
+    {
+      "id": "9a13f09221df",
+      "original_title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+      "summary": [
+        "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した",
+        "同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した"
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "ITmedia AI+",
+      "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "published": "2026-12-13 07:57"
     },
     {
       "id": "9dd0660a684c",
@@ -133,19 +155,6 @@
       "source_name": "ITmedia AI+",
       "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
       "published": "2026-12-12 09:26"
-    },
-    {
-      "id": "39a604936ca0",
-      "original_title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
-      "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
-      "summary": [
-        "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった"
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
-      "published": "2026-12-11 19:05"
     },
     {
       "id": "ed66268ce9c5",
@@ -178,89 +187,88 @@
       "published": "2026-12-12 11:37"
     },
     {
-      "id": "d01d1f5fd98d",
-      "original_title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
-      "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
+      "id": "52392b27809b",
+      "original_title": "変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功",
+      "title": "変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功",
       "summary": [
-        "Ankerは3種類の主要プラグを搭載して世界各国のプラグ形状に変換が可能なユニバーサルチャージャー「Anker Nano Universal Charger(4-in-1, 100W, Display)」を2026年11月24日に発売しました",
-        "コンパクトに持ち運び可能＆ディスプレイ付きでリアルタイムの情報を確認可能な海外旅行や出張に最適なアイテムになっているとのことなので、編集部に届いたものをさっそく使用してみました",
+        "チタンおよびその合金は軽量かつ丈夫であるため様々な分野で広く利用されている大変有用な金属ですが、加工が難しいという欠点がありました",
+        "香港科学技術大学(HKUST)の研究者たちにより開発された「変形するにつれて硬化し続けるチタン合金の3Dプリント技術」が、チタン合金の欠点を克服する可能性があります",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261212-anker-nano-universal-charger/",
-      "published": "2026-12-12 20:30"
+      "link": "https://gigazine.net/news/20261213-3d-print-titanium-alloy/",
+      "published": "2026-12-13 18:00"
     },
     {
-      "id": "b25b5c7f91a1",
-      "original_title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
-      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+      "id": "99ecce5710fa",
+      "original_title": "前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成",
+      "title": "前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成",
       "summary": [
-        "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました",
-        "報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコード生成タスクにおける挙動が変化するかを調査した予備的研究を実施しています",
-        "続きを読む..."
+        "2026年12月13日(日)に阪神競馬場で開催されたGⅠ・第78回阪神ジュベナイルフィリーズ(JF)を1枠1番・ジーティーマイカが制しました",
+        "調教師の前川恭子師はJRA初の女性調教師であり、「JRAの女性調教師として初のGⅠの制覇」の達成となりました",
+        "また、鞍上の松山弘平騎手にとってはJRA通算1500勝の区切りにもなりました"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261212-claude-sabotages/",
+      "link": "https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf/",
+      "published": "2026-12-13 17:24"
+    },
+    {
+      "id": "81cad228c999",
+      "original_title": "OpenAIのABC予想論文とLean検証の現在地",
+      "title": "OpenAIのABC予想論文とLean検証の現在地",
+      "summary": [
+        "個人開発しているもの 日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています",
+        "これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow など..."
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "Qiita AIトレンド",
+      "link": "https://qiita.com/sponge841841/items/1bb67464666999f6a52e",
+      "published": "2026-12-13 18:23"
+    },
+    {
+      "id": "70343ee2e831",
+      "original_title": "AWS SAA-C03合格体験記：「模試→誤答分析→補強リファレンス」のサイクルで2日で突破した学習法",
+      "title": "AWS SAA-C03合格体験記：「模試→誤答分析→補強リファレンス」のサイクルで2日で突破した学習法",
+      "summary": [
+        "はじめに AWS Certified Solutions Architect – Associate（SAA-C03）に合格できました",
+        "筆者は1年前にAWS Certified Developer - Associate (DVA-C02)を合格したうえで受験してお..."
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "Qiita AIトレンド",
+      "link": "https://qiita.com/masasi-1123/items/d0d9fcc69557c484cde9",
+      "published": "2026-12-13 18:22"
+    },
+    {
+      "id": "18138969285f",
+      "original_title": "Google may have paused its work with data labeling startup Mercor",
+      "title": "Googleはデータラベル付けのスタートアップMercorとの提携を一時停止した可能性がある",
+      "summary": [
+        "このニュースは表向き、メルコールの中国事業に関する告発とは無関係である"
+      ],
+      "group": "overseas",
+      "category": "海外・3大AI情報",
+      "source_name": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-12-12 20:50"
+    },
+    {
+      "id": "34fd30617fb6",
+      "original_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "title": "元OpenAIとAnthropicの安全関係者が元雇用主の抑制を議員に頼る",
+      "summary": [
+        "OpenAIとAnthropicの安全性の元従業員らは、研究所内の競争圧力がAIの安全性を確保する取り組みを弱体化させているとの懸念を理由に、最先端のAI開発を遅らせる法案の制定を求めている"
+      ],
+      "group": "overseas",
+      "category": "海外・3大AI情報",
+      "source_name": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "published": "2026-12-12 18:00"
-    },
-    {
-      "id": "44822b10aa93",
-      "original_title": "GEO対策（AI検索対策）とは？SEOとの違いを解説",
-      "title": "GEO対策（AI検索対策）とは？SEOとの違いを解説",
-      "summary": [
-        "本記事は GEOcheck の転載です",
-        "「ChatGPTに自社のサイトを紹介してほしい」「Geminiの回答に自分の記事を引用してほしい」——そんなニーズに応えるのが GEO対策（AI検索対策） です",
-        "GEOは Generative Engine Optimizati..."
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/geocheck_teck/items/99a54f8d494342cbe5d2",
-      "published": "2026-12-12 20:28"
-    },
-    {
-      "id": "0dec78eb67bf",
-      "original_title": "おひとり様Organizations管理者になってAIサービスの学習をオプトアウトできるようになろう！",
-      "title": "おひとり様Organizations管理者になってAIサービスの学習をオプトアウトできるようになろう！",
-      "summary": [
-        "はじめに AWSには、Amazon Bedrock（以下、Bedrock）以外にも多くのAIサービスが展開されています",
-        "サービス利用前に入力した情報をAIが学習するか否かを気にするところだと思いますが、シングルアカウント運用ではAIの学習をオプトアウトしたくてもできません..."
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/amarelo_n24/items/cbfcc9c1d0d791816e10",
-      "published": "2026-12-12 20:26"
-    },
-    {
-      "id": "4ed379c2ce02",
-      "original_title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": [
-        "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
-      ],
-      "group": "overseas",
-      "category": "海外・3大AI情報",
-      "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "published": "2026-12-12 00:11"
-    },
-    {
-      "id": "db5a5785b54e",
-      "original_title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "summary": [
-        "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things"
-      ],
-      "group": "overseas",
-      "category": "海外・3大AI情報",
-      "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "published": "2026-12-11 20:57"
     }
   ]
 }
