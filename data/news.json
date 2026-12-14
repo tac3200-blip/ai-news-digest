@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13 18:26",
+  "updated_at": "2026-12-14 18:51",
   "total_count": 19,
   "articles": [
     {
       "id": "b8b4e22a4bce",
       "original_title": "Introducing GPT‑6.3 Astra",
-      "title": "GPT‑6.3 アストラの紹介",
+      "title": "Introducing GPT‑6.3 Astra",
       "summary": [
-        "最もハードな作業に応える新しいフラッグシップ モデル、GPT‑6.3 Astra をご紹介します"
+        "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -18,10 +18,9 @@
     {
       "id": "8d1d3fa9e8e2",
       "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "title": "Mozilla が GPT-6 Cyber​​ を使用して Firefox の 146 個のバグを発見した方法",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "summary": [
-        "Mozilla は、GPT-6 Cyber​​ による約 3 週間のテストで Firefox のバグを 146 件発見したと報告しました",
-        "同社のブラウザ エンジニアは、ユーザーに報告する前に調査結果を評価し、修正をレビューします"
+        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -32,10 +31,9 @@
     {
       "id": "79b9e5a318d2",
       "original_title": "Investing in San Francisco",
-      "title": "サンフランシスコへの投資",
+      "title": "Investing in San Francisco",
       "summary": [
-        "OpenAI は、Housing Accelerator Fund に最大 1 億ドルの融資を約束しています",
-        "目標は、サンフランシスコで滞っている住宅プロジェクトの着工を支援することです"
+        "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -46,7 +44,7 @@
     {
       "id": "ed7063e04264",
       "original_title": "New updates to SynthID Detector",
-      "title": "SynthID Detector の新しいアップデート",
+      "title": "New updates to SynthID Detector",
       "summary": [
         ""
       ],
@@ -59,7 +57,7 @@
     {
       "id": "7252170be438",
       "original_title": "Playground is expanding to more countries and languages around the world.",
-      "title": "Playground は世界中でさらに多くの国と言語に拡大されています。",
+      "title": "Playground is expanding to more countries and languages around the world.",
       "summary": [
         ""
       ],
@@ -72,7 +70,7 @@
     {
       "id": "8e076cc405db",
       "original_title": "Search Live adds new visual responses for your voice conversations.",
-      "title": "Search Live は、音声会話に新しい視覚的な応答を追加します。",
+      "title": "Search Live adds new visual responses for your voice conversations.",
       "summary": [
         ""
       ],
@@ -85,11 +83,9 @@
     {
       "id": "e1797c1bf995",
       "original_title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "title": "Amazon Bedrock 用の Claude 管理エージェントの紹介 (プレビュー)",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
       "summary": [
-        "12 月 1 日に、Amazon Bedrock 用の Claude 管理エージェントのプレビューを発表しました",
-        "Amazon Bedrock の顧客は、AWS がサービスを運用し、データを処理することで、長時間実行される自律エージェントを構築して実行できるようになりました",
-        "エージェントを構築するチームの書き込み"
+        "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock . Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data. Teams that build agents writ"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -100,11 +96,9 @@
     {
       "id": "fb3ed03ef7f4",
       "original_title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-      "title": "Jamf が Amazon Bedrock AgentCore を使用してエージェント AI アシスタントを構築した方法",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
       "summary": [
-        "大規模な Apple デバイス フリートを管理する IT 管理者は、共通の課題に直面しています",
-        "それは、コンプライアンス、構成、セキュリティのために依存するフリート データが API や管理コンソール全体に分散しているということです",
-        "これらの構成レイヤーを学習するには時間がかかる場合があります"
+        "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles. Learning these configuration layers can take mont"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -115,11 +109,9 @@
     {
       "id": "2dc3edab00b1",
       "original_title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "title": "Amazon IVS を使用して WebRTC 上に会話型音声エージェントを構築する",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
       "summary": [
-        "ユーザーは最初の数秒で会話型音声エージェントを判断します",
-        "返信が遅れたり、途切れ途切れに到着したりすると、モデルがどれほど有能であっても、会話が自然に感じられなくなります",
-        "WebRTC はインターネット上のリアルタイム通信をサポートします"
+        "Users judge a conversational voice agent in the first few seconds. If replies lag or arrive in choppy bursts, the conversation stops feeling natural, no matter how capable the model is. WebRTC supports real-time communication over the internet, which"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -128,147 +120,148 @@
       "published": "2026-12-10 21:29"
     },
     {
-      "id": "9a13f09221df",
-      "original_title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+      "id": "06b9e2193b0f",
+      "original_title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
+      "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
       "summary": [
-        "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した",
-        "同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した"
+        "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか",
+        "「Gem」から「スキル」への移行にどう備えるか",
+        "こうした疑問に答える資料の無料提供を、AIworkerが始めた"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-      "published": "2026-12-13 07:57"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
+      "published": "2026-12-14 17:30"
     },
     {
-      "id": "9dd0660a684c",
-      "original_title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
-      "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "id": "1377d132da80",
+      "original_title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
       "summary": [
-        "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した",
-        "新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入",
-        "標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた"
+        "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ",
+        "権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか",
+        "アクセンチュアのAI事業責任者である保科学世氏に聞いてみた"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-      "published": "2026-12-12 09:26"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "published": "2026-12-14 14:20"
     },
     {
-      "id": "ed66268ce9c5",
-      "original_title": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
-      "title": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
+      "id": "b0e92e47300b",
+      "original_title": "マウス、GeForce RTX 5070搭載で約1.68kgの16型薄型軽量ノート",
+      "title": "マウス、GeForce RTX 5070搭載で約1.68kgの16型薄型軽量ノート",
       "summary": [
-        "「Qwen4」を採用し、文章を書かないAIが大幅に賢くなった",
-        "Cloudflareは12月11日(現地時間)、文章を生成せず判断だけを確率で回答する「意思決定モデル」の第2世代「Clef 2」を公開した",
-        "Qwen4はAlibabaの新世代AIモデルで、その採用により、幅広い知識を問う難問ベンチマーク「MMLU-Pro」は初代Clefの66.0から91.0へ急伸した"
+        "マウスコンピューターは12月14日、Core Ultra 9 285HとGeForce RTX 5070 Laptop GPUを搭載した16型クリエイター向けノート「DAIV Z6-I9G70SR-B」を発売した",
+        "価格は47万9,800円から"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2164299.html",
-      "published": "2026-12-12 11:54"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2164520.html",
+      "published": "2026-12-14 18:17"
     },
     {
-      "id": "ac50d0505b4c",
-      "original_title": "【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 - PC Watch",
-      "title": "【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 - PC Watch",
+      "id": "815225900884",
+      "original_title": "Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正",
+      "title": "Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正",
       "summary": [
-        "以前の特集「Windows 10のサポート終了まであと1年を切った",
-        "これを機にUbuntuへの乗り換えも検討しませんか",
-        "」において、Windows 10がサポート終了を迎えるにあたって、ものは試しにUbuntuを入れてみてはいかが"
+        "Microsoftは12月11日、Bluetooth経由のハンズフリー通話に関する不具合を修正するWindows 11向け定例外パッチ「KB5143899」および「KB5143901」を提供開始した",
+        "前者はバージョン26H2/25H2/24H2向け、後者はバージョン26H1向けのものとなる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html",
-      "published": "2026-12-12 11:37"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2164609.html",
+      "published": "2026-12-14 16:28"
     },
     {
-      "id": "52392b27809b",
-      "original_title": "変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功",
-      "title": "変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功",
+      "id": "a1cf24cf09c9",
+      "original_title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
+      "title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
       "summary": [
-        "チタンおよびその合金は軽量かつ丈夫であるため様々な分野で広く利用されている大変有用な金属ですが、加工が難しいという欠点がありました",
-        "香港科学技術大学(HKUST)の研究者たちにより開発された「変形するにつれて硬化し続けるチタン合金の3Dプリント技術」が、チタン合金の欠点を克服する可能性があります",
+        "AIコーディングツールが読み込む設定ファイルを改ざんし、マルウェアを実行させる攻撃「AI Hulud」がセキュリティ企業のAIRによって報告されました",
+        "Claude CodeやGemini CLI、Cursor、Visual Studio Codeが標的となっており、2026年12月10日の報告時点で約385件のGitHubリポジトリに悪意のあるファイルが仕込まれています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261213-3d-print-titanium-alloy/",
-      "published": "2026-12-13 18:00"
+      "link": "https://gigazine.net/news/20261214-ai-hulud/",
+      "published": "2026-12-14 18:30"
     },
     {
-      "id": "99ecce5710fa",
-      "original_title": "前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成",
-      "title": "前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成",
+      "id": "f88408826712",
+      "original_title": "2026年12月14日のヘッドラインニュース",
+      "title": "2026年12月14日のヘッドラインニュース",
       "summary": [
-        "2026年12月13日(日)に阪神競馬場で開催されたGⅠ・第78回阪神ジュベナイルフィリーズ(JF)を1枠1番・ジーティーマイカが制しました",
-        "調教師の前川恭子師はJRA初の女性調教師であり、「JRAの女性調教師として初のGⅠの制覇」の達成となりました",
-        "また、鞍上の松山弘平騎手にとってはJRA通算1500勝の区切りにもなりました"
+        "NHKの大河ドラマ『豊臣兄弟",
+        "』が2026年12月13日(日)の放送で最終回を迎えました",
+        "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf/",
-      "published": "2026-12-13 17:24"
+      "link": "https://gigazine.net/news/20261214-headline/",
+      "published": "2026-12-14 18:05"
     },
     {
-      "id": "81cad228c999",
-      "original_title": "OpenAIのABC予想論文とLean検証の現在地",
-      "title": "OpenAIのABC予想論文とLean検証の現在地",
+      "id": "75492e37996e",
+      "original_title": "GPT-6.3 AstraとClaude Fable 5.2を比較する：長文入力とコード修正で変わるAPI費用",
+      "title": "GPT-6.3 AstraとClaude Fable 5.2を比較する：長文入力とコード修正で変わるAPI費用",
       "summary": [
-        "個人開発しているもの 日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています",
-        "これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow など..."
+        "入力20万トークンの依頼を9件、30万トークンの依頼を1件処理するとする",
+        "どの依頼も出力は1万トークン、キャッシュは使わない",
+        "1件あたりの入力は平均21万トークンだ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/sponge841841/items/1bb67464666999f6a52e",
-      "published": "2026-12-13 18:23"
+      "link": "https://qiita.com/whitemarshall/items/60ae30141c113e95d731",
+      "published": "2026-12-14 18:39"
     },
     {
-      "id": "70343ee2e831",
-      "original_title": "AWS SAA-C03合格体験記：「模試→誤答分析→補強リファレンス」のサイクルで2日で突破した学習法",
-      "title": "AWS SAA-C03合格体験記：「模試→誤答分析→補強リファレンス」のサイクルで2日で突破した学習法",
+      "id": "560b52473837",
+      "original_title": "医療LLM開発学習の軌跡",
+      "title": "医療LLM開発学習の軌跡",
       "summary": [
-        "はじめに AWS Certified Solutions Architect – Associate（SAA-C03）に合格できました",
-        "筆者は1年前にAWS Certified Developer - Associate (DVA-C02)を合格したうえで受験してお..."
+        "はじめに 私は2024年後半から2026年3月まで、東大松尾・岩澤研究室の医療LLMプロジェクトで、主に継続事前学習と事後学習、RAG、評価を担当してきたNishijimaです",
+        "本記事では、モデルをどう学習してきたかを、チーム内の議論も含めて時系列で振り返ります",
+        "プロジェ..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/masasi-1123/items/d0d9fcc69557c484cde9",
-      "published": "2026-12-13 18:22"
+      "link": "https://qiita.com/Nishi-san/items/6d83636b697fc49669de",
+      "published": "2026-12-14 18:18"
     },
     {
-      "id": "18138969285f",
-      "original_title": "Google may have paused its work with data labeling startup Mercor",
-      "title": "Googleはデータラベル付けのスタートアップMercorとの提携を一時停止した可能性がある",
+      "id": "81911526a2cf",
+      "original_title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "summary": [
-        "このニュースは表向き、メルコールの中国事業に関する告発とは無関係である"
+        "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "published": "2026-12-12 20:50"
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "published": "2026-12-13 21:51"
     },
     {
-      "id": "34fd30617fb6",
-      "original_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "title": "元OpenAIとAnthropicの安全関係者が元雇用主の抑制を議員に頼る",
+      "id": "f61430468db9",
+      "original_title": "Claude users’ biggest request is AI safety",
+      "title": "Claude users’ biggest request is AI safety",
       "summary": [
-        "OpenAIとAnthropicの安全性の元従業員らは、研究所内の競争圧力がAIの安全性を確保する取り組みを弱体化させているとの懸念を理由に、最先端のAI開発を遅らせる法案の制定を求めている"
+        "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "published": "2026-12-12 18:00"
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "published": "2026-12-13 19:33"
     }
   ]
 }
