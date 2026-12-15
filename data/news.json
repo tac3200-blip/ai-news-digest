@@ -1,50 +1,80 @@
 {
-  "updated_at": "2026-12-14 18:51",
+  "updated_at": "2026-12-16 00:55",
   "total_count": 19,
   "articles": [
     {
-      "id": "b8b4e22a4bce",
-      "original_title": "Introducing GPT‑6.3 Astra",
-      "title": "Introducing GPT‑6.3 Astra",
+      "id": "3f0e6cb9e572",
+      "original_title": "AI use is accelerating. So is the gap between companies.",
+      "title": "AIの活用が加速しています。企業間の格差も同様です。",
       "summary": [
-        "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        "エンタープライズ AI の使用は 2026 年に 2 倍以上に増加し、エージェントは業界全体に広がりました",
+        "フロンティア企業が AI とどのように連携し、2027 年のエージェント企業にどのように備えるかをご覧ください"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published": "2026-12-11 19:00"
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "published": "2026-12-15 06:00"
     },
     {
-      "id": "8d1d3fa9e8e2",
-      "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "id": "2b1c7872663c",
+      "original_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "title": "OpenAI と NORAD が「NORAD Tracks Santa」にさらなるホリデーマジックをもたらします",
       "summary": [
-        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+        "ホリデー ワークショップで OpenAI と NORAD の 3 つのホリデー アクティビティを探索してください",
+        "エルフをドレスアップしたり、独自のおもちゃをデザインしたり、古典的なホリデーストーリーに独自のひねりを加えたりできます"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "published": "2026-12-11 00:00"
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "published": "2026-12-14 20:00"
     },
     {
-      "id": "79b9e5a318d2",
-      "original_title": "Investing in San Francisco",
-      "title": "Investing in San Francisco",
+      "id": "2b39aa4a6add",
+      "original_title": "Meet Skydive",
+      "title": "スカイダイブに会いましょう",
       "summary": [
-        "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+        "Skydive により、ChatGPT はリアルタイムで Mac を確認して操作できます",
+        "入力または音声で指示を出し、動作するまでガイドします"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "published": "2026-12-10 15:00"
+      "link": "https://openai.com/index/meet-skydive",
+      "published": "2026-12-14 18:00"
+    },
+    {
+      "id": "012fcc29a76d",
+      "original_title": "How scientists really use AI, according to new data",
+      "title": "新しいデータによると、科学者は実際に AI をどのように利用しているのか",
+      "summary": [
+        "Google、Google DeepMind、MIT FutureTech の新しい研究では、科学者が AI を使用して時間を節約し、新たな疑問に答える方法を示しています"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "published": "2026-12-15 15:00"
+    },
+    {
+      "id": "dce7e347cd32",
+      "original_title": "3 things we learned from 60 million AI interactions",
+      "title": "6,000 万回の AI インタラクションから学んだ 3 つのこと",
+      "summary": [
+        "AI は現在、5 つの職業のうち 4 つ近くに影響を与えていますが、会話の 10 件中 9 件は仕事以外で行われています",
+        "最新の ATLAS データが示すその他の点は次のとおりです"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "published": "2026-12-15 14:00"
     },
     {
       "id": "ed7063e04264",
       "original_title": "New updates to SynthID Detector",
-      "title": "New updates to SynthID Detector",
+      "title": "SynthID Detector の新しいアップデート",
       "summary": [
         ""
       ],
@@ -55,37 +85,43 @@
       "published": "2026-12-10 17:00"
     },
     {
-      "id": "7252170be438",
-      "original_title": "Playground is expanding to more countries and languages around the world.",
-      "title": "Playground is expanding to more countries and languages around the world.",
+      "id": "88d20690dff9",
+      "original_title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "title": "パイロットから本番まで: AWS Quick をエンタープライズ規模でデプロイするために必要なこと",
       "summary": [
-        ""
+        "AWS Quick のパイロットが成功した後、リーダーは通常、「これを何千人もの従業員に展開するにはどうすればよいですか",
+        "」という 2 つの新しい質問をします",
+        "「それが価値をもたらし、仕事を改善していることをどうやって知ることができるでしょうか"
       ],
       "group": "official",
       "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "published": "2026-12-10 17:00"
+      "source_name": "AWS AI (公式)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "published": "2026-12-14 20:02"
     },
     {
-      "id": "8e076cc405db",
-      "original_title": "Search Live adds new visual responses for your voice conversations.",
-      "title": "Search Live adds new visual responses for your voice conversations.",
+      "id": "06fbf62b6edd",
+      "original_title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "title": "re:Invent 2026 の要約: Amazon Bedrock、AgentCore、Strands を使用して AI コストを制御し、エージェント フリートを管理する",
       "summary": [
-        ""
+        "re:Invent 2026 では、エージェントが会話の中心にいました",
+        "基調講演の中で、AWS CEO Matt Garman はエージェントを AWS の新しいスーパー ユーザーと呼びました",
+        "彼は、コスト、信頼、セキュリティというパイロット段階を超えられないものに多くの時間を費やしました"
       ],
       "group": "official",
       "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "published": "2026-12-10 17:00"
+      "source_name": "AWS AI (公式)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "published": "2026-12-14 18:44"
     },
     {
       "id": "e1797c1bf995",
       "original_title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "title": "Amazon Bedrock 用の Claude 管理エージェントの紹介 (プレビュー)",
       "summary": [
-        "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock . Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data. Teams that build agents writ"
+        "12 月 1 日に、Amazon Bedrock 用の Claude 管理エージェントのプレビューを発表しました",
+        "Amazon Bedrock の顧客は、AWS がサービスを運用し、データを処理することで、長時間実行される自律エージェントを構築して実行できるようになりました",
+        "エージェントを構築するチームの書き込み"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -94,174 +130,144 @@
       "published": "2026-12-11 16:12"
     },
     {
-      "id": "fb3ed03ef7f4",
-      "original_title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "id": "9eada0a1bf6c",
+      "original_title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+      "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
       "summary": [
-        "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles. Learning these configuration layers can take mont"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-      "published": "2026-12-10 22:29"
-    },
-    {
-      "id": "2dc3edab00b1",
-      "original_title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "summary": [
-        "Users judge a conversational voice agent in the first few seconds. If replies lag or arrive in choppy bursts, the conversation stops feeling natural, no matter how capable the model is. WebRTC supports real-time communication over the internet, which"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
-      "published": "2026-12-10 21:29"
-    },
-    {
-      "id": "06b9e2193b0f",
-      "original_title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
-      "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
-      "summary": [
-        "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか",
-        "「Gem」から「スキル」への移行にどう備えるか",
-        "こうした疑問に答える資料の無料提供を、AIworkerが始めた"
+        "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
-      "published": "2026-12-14 17:30"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+      "published": "2026-12-15 17:04"
     },
     {
-      "id": "1377d132da80",
-      "original_title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
-      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+      "id": "e4baf4cdec88",
+      "original_title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+      "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
       "summary": [
-        "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ",
-        "権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか",
-        "アクセンチュアのAI事業責任者である保科学世氏に聞いてみた"
+        "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した",
+        "AI社員の“働きぶり”を監督する仕組みも開発",
+        "こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
-      "published": "2026-12-14 14:20"
+      "link": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+      "published": "2026-12-15 17:00"
     },
     {
-      "id": "b0e92e47300b",
-      "original_title": "マウス、GeForce RTX 5070搭載で約1.68kgの16型薄型軽量ノート",
-      "title": "マウス、GeForce RTX 5070搭載で約1.68kgの16型薄型軽量ノート",
+      "id": "8725327ef22e",
+      "original_title": "【本日みつけたお買い得品】3,696円引き！左手デバイス「TourBox NEO」がAmazonでセール",
+      "title": "【本日みつけたお買い得品】3,696円引き！左手デバイス「TourBox NEO」がAmazonでセール",
       "summary": [
-        "マウスコンピューターは12月14日、Core Ultra 9 285HとGeForce RTX 5070 Laptop GPUを搭載した16型クリエイター向けノート「DAIV Z6-I9G70SR-B」を発売した",
-        "価格は47万9,800円から"
+        "AmazonにてTourBoxの左手デバイス「TourBox NEO」が、直近価格から3,696円引きの2万1,284円で購入できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2164520.html",
-      "published": "2026-12-14 18:17"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165105.html",
+      "published": "2026-12-16 00:17"
     },
     {
-      "id": "815225900884",
-      "original_title": "Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正",
-      "title": "Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正",
+      "id": "acadc4ffa2b0",
+      "original_title": "【本日みつけたお買い得品】バッファローのスティック型SSDが1,280円引き。Amazonセール",
+      "title": "【本日みつけたお買い得品】バッファローのスティック型SSDが1,280円引き。Amazonセール",
       "summary": [
-        "Microsoftは12月11日、Bluetooth経由のハンズフリー通話に関する不具合を修正するWindows 11向け定例外パッチ「KB5143899」および「KB5143901」を提供開始した",
-        "前者はバージョン26H2/25H2/24H2向け、後者はバージョン26H1向けのものとなる"
+        "Amazonにてバッファローのスティック型SSD「SSD-PUT500U3-B/N」が、直近価格から1,280円引きの1万1,520円で購入できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2164609.html",
-      "published": "2026-12-14 16:28"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165113.html",
+      "published": "2026-12-16 00:11"
     },
     {
-      "id": "a1cf24cf09c9",
-      "original_title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
-      "title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
+      "id": "c9da573f5876",
+      "original_title": "数十万粒の砂の動きや音までブラウザで再現できる物理シミュレーター「Sand」",
+      "title": "数十万粒の砂の動きや音までブラウザで再現できる物理シミュレーター「Sand」",
       "summary": [
-        "AIコーディングツールが読み込む設定ファイルを改ざんし、マルウェアを実行させる攻撃「AI Hulud」がセキュリティ企業のAIRによって報告されました",
-        "Claude CodeやGemini CLI、Cursor、Visual Studio Codeが標的となっており、2026年12月10日の報告時点で約385件のGitHubリポジトリに悪意のあるファイルが仕込まれています",
+        "ブラウザ上で3Dグラフィックスを描画するWebGL2を使い、端末に応じて既定で最大40万粒の砂をリアルタイムに計算して質感や音の違いまで再現できるウェブアプリが「Sand」です",
+        "さらに画面を傾けるとサラサラと滑り落ち、指やマウスでなぞると溝ができるほどリアルに動くとのことなので、実際に使ってみました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261214-ai-hulud/",
-      "published": "2026-12-14 18:30"
+      "link": "https://gigazine.net/news/20261215-sand/",
+      "published": "2026-12-15 23:00"
     },
     {
-      "id": "f88408826712",
-      "original_title": "2026年12月14日のヘッドラインニュース",
-      "title": "2026年12月14日のヘッドラインニュース",
+      "id": "d15d27eaf42a",
+      "original_title": "中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及",
+      "title": "中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及",
       "summary": [
-        "NHKの大河ドラマ『豊臣兄弟",
-        "』が2026年12月13日(日)の放送で最終回を迎えました",
+        "中国・上海に本拠を置く大手半導体メーカー・中芯国際集成電路製造有限公司(SMIC)の共同創業者・謝志峰(Xie Zhifeng)氏が、騰訊科技(テンセントテクノロジーズ)の対談番組「翎听 theSignal」に登場し、SMICの企業としての歩みや半導体産業の現状などについて語りました",
+        "謝氏によると、SMICの最盛期には台湾・TSMCとの技術格差は1年ほどに詰まっていたそうですが、そこから差がつきTSMCに5～6年は後れを取っているそうです",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261214-headline/",
-      "published": "2026-12-14 18:05"
+      "link": "https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/",
+      "published": "2026-12-15 22:30"
     },
     {
-      "id": "75492e37996e",
-      "original_title": "GPT-6.3 AstraとClaude Fable 5.2を比較する：長文入力とコード修正で変わるAPI費用",
-      "title": "GPT-6.3 AstraとClaude Fable 5.2を比較する：長文入力とコード修正で変わるAPI費用",
+      "id": "1b5cc9e1cc04",
+      "original_title": "GiteaのAIエージェントを作るまでの話",
+      "title": "GiteaのAIエージェントを作るまでの話",
       "summary": [
-        "入力20万トークンの依頼を9件、30万トークンの依頼を1件処理するとする",
-        "どの依頼も出力は1万トークン、キャッシュは使わない",
-        "1件あたりの入力は平均21万トークンだ"
+        "最近、GiteaでAIエージェントにIssueをアサインできるようになりました",
+        "私も開発に関わっているのですが、実はこの機能のバックエンドには、以前趣味で作っていたチャットBotが元になっている部分があります",
+        "せっかくなので、メンテナーを辞めた私がまたGitea絡みでコード..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/whitemarshall/items/60ae30141c113e95d731",
-      "published": "2026-12-14 18:39"
+      "link": "https://qiita.com/yp05327/items/cd6c9a1fcb856719e31e",
+      "published": "2026-12-16 00:16"
     },
     {
-      "id": "560b52473837",
-      "original_title": "医療LLM開発学習の軌跡",
-      "title": "医療LLM開発学習の軌跡",
+      "id": "65edc115a1db",
+      "original_title": "【AI×オープンデータ】山の名は？ 写真から山を特定する！（Copernicus DEM GLO-90 x OpenStreetMap）",
+      "title": "【AI×オープンデータ】山の名は？ 写真から山を特定する！（Copernicus DEM GLO-90 x OpenStreetMap）",
       "summary": [
-        "はじめに 私は2024年後半から2026年3月まで、東大松尾・岩澤研究室の医療LLMプロジェクトで、主に継続事前学習と事後学習、RAG、評価を担当してきたNishijimaです",
-        "本記事では、モデルをどう学習してきたかを、チーム内の議論も含めて時系列で振り返ります",
-        "プロジェ..."
+        "はじめに 毎日1本、世界のオープンデータを組み合わせた「AI×ジャンル」のアプリを作ります",
+        "この記事は AI×世界のオープンデータ Advent Calendar 2026 の 16 日目の記事です",
+        "15日目の記事：【AI×オープンデータ】港の船ガイド その船はど..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/Nishi-san/items/6d83636b697fc49669de",
-      "published": "2026-12-14 18:18"
+      "link": "https://qiita.com/zzzzico/items/5b018455b6355d29394a",
+      "published": "2026-12-16 00:06"
     },
     {
-      "id": "81911526a2cf",
-      "original_title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "id": "2f0548a07be2",
+      "original_title": "Nvidia reportedly pauses AI chip shipments to China",
+      "title": "Nvidiaが中国へのAIチップの出荷を一時停止すると報じられている",
       "summary": [
-        "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+        "現在の米国の輸出管理法の下では技術的にこれらのチップの販売が許可されているにもかかわらず、NVIDIA は中国へのいくつかの AI チップの出荷を一時停止している"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "published": "2026-12-13 21:51"
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "published": "2026-12-15 15:11"
     },
     {
-      "id": "f61430468db9",
-      "original_title": "Claude users’ biggest request is AI safety",
-      "title": "Claude users’ biggest request is AI safety",
+      "id": "5113540a6e64",
+      "original_title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "title": "Freebuff が無料 AI ツールの代金を広告で支払えることに賭けて 1,500 万ドルを調達",
       "summary": [
-        "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+        "Y Combinator が支援するこのスタートアップは、ユーザー数が 100 万人、年間実行率が 750 万ドルであると述べています"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "published": "2026-12-13 19:33"
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "published": "2026-12-15 14:00"
     }
   ]
 }
