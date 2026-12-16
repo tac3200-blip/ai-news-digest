@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-16 00:55",
+  "updated_at": "2026-12-16 18:43",
   "total_count": 19,
   "articles": [
+    {
+      "id": "c1306b46ab6a",
+      "original_title": "The judgement bubble",
+      "title": "判断バブル",
+      "summary": [
+        "ヘーマンス・アシルヴァサムとエリオット・モクスキは、たとえ超知能 AI であっても、アドバイスを受け入れるコストに人間の判断の余地が残る理由を探ります"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "published": "2026-12-15 18:00"
+    },
+    {
+      "id": "17efde7e91fb",
+      "original_title": "Dynamic Weird Machine Programming",
+      "title": "動的で奇妙なマシンプログラミング",
+      "summary": [
+        "OpenAI は、GPT-6 Cyber​​ および動的な奇妙なマシン プログラミングを使用して、NGINX HTTP/2 の脆弱性を評価しました",
+        "一部の欠陥は、これまで考えられていたよりも確実に悪用可能である可能性があります"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published": "2026-12-15 18:00"
+    },
     {
       "id": "3f0e6cb9e572",
       "original_title": "AI use is accelerating. So is the gap between companies.",
@@ -17,32 +44,30 @@
       "published": "2026-12-15 06:00"
     },
     {
-      "id": "2b1c7872663c",
-      "original_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "title": "OpenAI と NORAD が「NORAD Tracks Santa」にさらなるホリデーマジックをもたらします",
+      "id": "9cd654db8f80",
+      "original_title": "A more helpful creative agent in Google Flow",
+      "title": "Google Flow のより便利なクリエイティブ エージェント",
       "summary": [
-        "ホリデー ワークショップで OpenAI と NORAD の 3 つのホリデー アクティビティを探索してください",
-        "エルフをドレスアップしたり、独自のおもちゃをデザインしたり、古典的なホリデーストーリーに独自のひねりを加えたりできます"
+        "Google Flow エージェントは AI Ultra の実験的プレビューに入り、1 つのワークスペースでブリーフを完成したマルチショットビデオに変換するのに役立ちます"
       ],
       "group": "official",
       "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "published": "2026-12-14 20:00"
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published": "2026-12-15 18:00"
     },
     {
-      "id": "2b39aa4a6add",
-      "original_title": "Meet Skydive",
-      "title": "スカイダイブに会いましょう",
+      "id": "fff69c9a5163",
+      "original_title": "How Gemini 4 is helping scientists accelerate their research",
+      "title": "Gemini 4 が科学者の研究の加速にどのように役立っているか",
       "summary": [
-        "Skydive により、ChatGPT はリアルタイムで Mac を確認して操作できます",
-        "入力または音声で指示を出し、動作するまでガイドします"
+        "Gemini 4 と Google Antigravity が量子物理学、タンパク質生物学、科学シミュレーションにわたる発見をどのように加速しているかをご覧ください"
       ],
       "group": "official",
       "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/meet-skydive",
-      "published": "2026-12-14 18:00"
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published": "2026-12-15 17:30"
     },
     {
       "id": "012fcc29a76d",
@@ -58,216 +83,191 @@
       "published": "2026-12-15 15:00"
     },
     {
-      "id": "dce7e347cd32",
-      "original_title": "3 things we learned from 60 million AI interactions",
-      "title": "6,000 万回の AI インタラクションから学んだ 3 つのこと",
+      "id": "f6d4d8128e96",
+      "original_title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "title": "チャーチルダウンズ競馬場が Amazon Bedrock でダービースケール用のパドック PRO をどのように準備したか",
       "summary": [
-        "AI は現在、5 つの職業のうち 4 つ近くに影響を与えていますが、会話の 10 件中 9 件は仕事以外で行われています",
-        "最新の ATLAS データが示すその他の点は次のとおりです"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "published": "2026-12-15 14:00"
-    },
-    {
-      "id": "ed7063e04264",
-      "original_title": "New updates to SynthID Detector",
-      "title": "SynthID Detector の新しいアップデート",
-      "summary": [
-        ""
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "published": "2026-12-10 17:00"
-    },
-    {
-      "id": "88d20690dff9",
-      "original_title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "title": "パイロットから本番まで: AWS Quick をエンタープライズ規模でデプロイするために必要なこと",
-      "summary": [
-        "AWS Quick のパイロットが成功した後、リーダーは通常、「これを何千人もの従業員に展開するにはどうすればよいですか",
-        "」という 2 つの新しい質問をします",
-        "「それが価値をもたらし、仕事を改善していることをどうやって知ることができるでしょうか"
+        "この投稿は、AWS の Ryan Kiel およびチャーチルダウンズ大学の企業である TwinSpires の Harold Reed との共同執筆です",
+        "チャーチルダウンズ大学は、Amazon Bedrock 上に構築されたエージェント型 AI アシスタントである Paddock PRO をダービー規模に合わせて準備しました",
+        "ケンタッキーダービーの日は船尾が最も混雑します"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
-      "published": "2026-12-14 20:02"
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "published": "2026-12-15 20:43"
     },
     {
-      "id": "06fbf62b6edd",
-      "original_title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-      "title": "re:Invent 2026 の要約: Amazon Bedrock、AgentCore、Strands を使用して AI コストを制御し、エージェント フリートを管理する",
+      "id": "2e44eff16e97",
+      "original_title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "title": "Amazon Bedrock AgentCore ポリシー作成における Amazon Bedrock Guardrails による新しい効果のサポートの導入",
       "summary": [
-        "re:Invent 2026 では、エージェントが会話の中心にいました",
-        "基調講演の中で、AWS CEO Matt Garman はエージェントを AWS の新しいスーパー ユーザーと呼びました",
-        "彼は、コスト、信頼、セキュリティというパイロット段階を超えられないものに多くの時間を費やしました"
+        "AI エージェントは、タスクを完了するときにツール、他のモデル、ユーザーと情報を交換します",
+        "ただし、ツールの応答やモデル生成の応答には、エージェント システムの設計者が指定したポリシーに反するコンテンツが含まれる場合があります"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-      "published": "2026-12-14 18:44"
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "published": "2026-12-15 19:38"
     },
     {
-      "id": "e1797c1bf995",
-      "original_title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "title": "Amazon Bedrock 用の Claude 管理エージェントの紹介 (プレビュー)",
+      "id": "d598f36d1903",
+      "original_title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "title": "SageMaker AI オプティマイザーの生成 AI オンライン モデル監視を使用してモデルを監視、比較、改善する",
       "summary": [
-        "12 月 1 日に、Amazon Bedrock 用の Claude 管理エージェントのプレビューを発表しました",
-        "Amazon Bedrock の顧客は、AWS がサービスを運用し、データを処理することで、長時間実行される自律エージェントを構築して実行できるようになりました",
-        "エージェントを構築するチームの書き込み"
+        "生成型 AI アシスタントは、本番環境に導入されたその日からさらに悪い答えを出し始める可能性があり、運用ダッシュボードにはそれが表示されない可能性があります",
+        "返品手順を理由に返品手数料を設定したり、配送に関する質問への回答を停止したりするサポート アシスタント"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "published": "2026-12-11 16:12"
+      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "published": "2026-12-15 19:22"
     },
     {
-      "id": "9eada0a1bf6c",
-      "original_title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
-      "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+      "id": "f87965b74a46",
+      "original_title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
+      "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
       "summary": [
-        "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した"
+        "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった",
+        "実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
-      "published": "2026-12-15 17:04"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+      "published": "2026-12-16 16:00"
     },
     {
-      "id": "e4baf4cdec88",
-      "original_title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
-      "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+      "id": "762c7305c35b",
+      "original_title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
       "summary": [
-        "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した",
-        "AI社員の“働きぶり”を監督する仕組みも開発",
-        "こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す"
+        "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した",
+        "専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ",
+        "あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
-      "published": "2026-12-15 17:00"
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "published": "2026-12-16 12:29"
     },
     {
-      "id": "8725327ef22e",
-      "original_title": "【本日みつけたお買い得品】3,696円引き！左手デバイス「TourBox NEO」がAmazonでセール",
-      "title": "【本日みつけたお買い得品】3,696円引き！左手デバイス「TourBox NEO」がAmazonでセール",
+      "id": "a427da5d2780",
+      "original_title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
+      "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
       "summary": [
-        "AmazonにてTourBoxの左手デバイス「TourBox NEO」が、直近価格から3,696円引きの2万1,284円で購入できる"
+        "Googleは15日、意思決定に特化したAIモデル「Gemini Decision 2」の提供を開始した",
+        "Google AI StudioのGemini Decisions APIや、Google Cloudの「Gemini for business」のパブリックプレビューで利用できる",
+        "料金は入力100万トークンあたり0.10ドル(約16円、1ドル=約162円換算)、出力トークンは無料"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165105.html",
-      "published": "2026-12-16 00:17"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
+      "published": "2026-12-16 17:54"
     },
     {
-      "id": "acadc4ffa2b0",
-      "original_title": "【本日みつけたお買い得品】バッファローのスティック型SSDが1,280円引き。Amazonセール",
-      "title": "【本日みつけたお買い得品】バッファローのスティック型SSDが1,280円引き。Amazonセール",
+      "id": "32b5bf117a51",
+      "original_title": "AI時代のセキュリティと半導体ニーズに応え続けるインテル",
+      "title": "AI時代のセキュリティと半導体ニーズに応え続けるインテル",
       "summary": [
-        "Amazonにてバッファローのスティック型SSD「SSD-PUT500U3-B/N」が、直近価格から1,280円引きの1万1,520円で購入できる"
+        "「今年はAIで始まり、どうやらAIで終わりそうだ」――インテルの代表取締役社長の大野誠氏は12月16日、報道関係者向けのラウンドテーブルの冒頭で、2026年をこう振り返った",
+        "インテルは今年、日本での事業開始から50年の節目を迎えたが、実は米Intelは創業当初、メモリを手掛ける企業だった",
+        "それが日本の企業をきっかけにマイクロプロセッサを作る会社へと変貌を遂げ、今や多くの日本のサプライヤーに支えられている"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165113.html",
-      "published": "2026-12-16 00:11"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2165378.html",
+      "published": "2026-12-16 16:49"
     },
     {
-      "id": "c9da573f5876",
-      "original_title": "数十万粒の砂の動きや音までブラウザで再現できる物理シミュレーター「Sand」",
-      "title": "数十万粒の砂の動きや音までブラウザで再現できる物理シミュレーター「Sand」",
+      "id": "7d243675dda1",
+      "original_title": "OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案",
+      "title": "OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案",
       "summary": [
-        "ブラウザ上で3Dグラフィックスを描画するWebGL2を使い、端末に応じて既定で最大40万粒の砂をリアルタイムに計算して質感や音の違いまで再現できるウェブアプリが「Sand」です",
-        "さらに画面を傾けるとサラサラと滑り落ち、指やマウスでなぞると溝ができるほどリアルに動くとのことなので、実際に使ってみました",
+        "OpenAIのサム・アルトマンCEOやグレッグ・ブロックマン会長が、AIが人の制御下に収まるよう制限をかけるための新たな連邦機関などを設立するよう、政府や議会に働きかけていることが明らかになりました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261215-sand/",
-      "published": "2026-12-15 23:00"
+      "link": "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/",
+      "published": "2026-12-16 18:30"
     },
     {
-      "id": "d15d27eaf42a",
-      "original_title": "中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及",
-      "title": "中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及",
+      "id": "5e1264e99118",
+      "original_title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
+      "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
       "summary": [
-        "中国・上海に本拠を置く大手半導体メーカー・中芯国際集成電路製造有限公司(SMIC)の共同創業者・謝志峰(Xie Zhifeng)氏が、騰訊科技(テンセントテクノロジーズ)の対談番組「翎听 theSignal」に登場し、SMICの企業としての歩みや半導体産業の現状などについて語りました",
-        "謝氏によると、SMICの最盛期には台湾・TSMCとの技術格差は1年ほどに詰まっていたそうですが、そこから差がつきTSMCに5～6年は後れを取っているそうです",
+        "iPhoneやiPadでアプリ同士を隔離するセキュリティ機能「サンドボックス」を突破し、他のアプリが保存しているデータを読み書きできるゼロデイ脆弱(ぜいじゃく)性「hotd0g」が公開されました",
+        "発見者はAppleに報告してから約5カ月が経過しても修正されなかったことを受け、脆弱性の詳細と実証コードを公開しています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/",
-      "published": "2026-12-15 22:30"
+      "link": "https://gigazine.net/news/20261216-hotd0g-ios/",
+      "published": "2026-12-16 18:23"
     },
     {
-      "id": "1b5cc9e1cc04",
-      "original_title": "GiteaのAIエージェントを作るまでの話",
-      "title": "GiteaのAIエージェントを作るまでの話",
+      "id": "ca105c467f80",
+      "original_title": "98%キャッシュヒットでも3倍高い？実働3,241ステップ×EOQ方程式で見つけたAI対話コストの谷底（51k〜60kトークン）",
+      "title": "98%キャッシュヒットでも3倍高い？実働3,241ステップ×EOQ方程式で見つけたAI対話コストの谷底（51k〜60kトークン）",
       "summary": [
-        "最近、GiteaでAIエージェントにIssueをアサインできるようになりました",
-        "私も開発に関わっているのですが、実はこの機能のバックエンドには、以前趣味で作っていたチャットBotが元になっている部分があります",
-        "せっかくなので、メンテナーを辞めた私がまたGitea絡みでコード..."
+        "AIでコードを書いたり長時間タスクを回したりしていると、誰もが一度は迷います",
+        "「こまめに新しいチャットを開くべきか、それとも1つのスレッドで最後まで粘るべきか",
+        "」 直感では「キャッシュ読み込みは90%オフだから、ヒット率98%まで1本で粘った方が安いはず」と思いがちです"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/yp05327/items/cd6c9a1fcb856719e31e",
-      "published": "2026-12-16 00:16"
+      "link": "https://qiita.com/hooosberg/items/25fab5b3774d4e8f0ca8",
+      "published": "2026-12-16 18:22"
     },
     {
-      "id": "65edc115a1db",
-      "original_title": "【AI×オープンデータ】山の名は？ 写真から山を特定する！（Copernicus DEM GLO-90 x OpenStreetMap）",
-      "title": "【AI×オープンデータ】山の名は？ 写真から山を特定する！（Copernicus DEM GLO-90 x OpenStreetMap）",
+      "id": "6b3bd5a1aaaf",
+      "original_title": "バイブコーディング第8回：Claude CodeでECサイト作り、開発知識が必要だったのは別の場面でした",
+      "title": "バイブコーディング第8回：Claude CodeでECサイト作り、開発知識が必要だったのは別の場面でした",
       "summary": [
-        "はじめに 毎日1本、世界のオープンデータを組み合わせた「AI×ジャンル」のアプリを作ります",
-        "この記事は AI×世界のオープンデータ Advent Calendar 2026 の 16 日目の記事です",
-        "15日目の記事：【AI×オープンデータ】港の船ガイド その船はど..."
+        "韓国語のYouTube講座「해줘코딩」第8回の内容を、AI翻訳でまとめた記事です（動画には日本語字幕があります）",
+        "何を作ったのか 今回はClaude CodeでアパレルECサイトを作りました",
+        "お客さん向けの画面には、新商品や特集、通常の商品一覧があります"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/zzzzico/items/5b018455b6355d29394a",
-      "published": "2026-12-16 00:06"
+      "link": "https://qiita.com/bgkim/items/ef8a6a3d1c1d89f5c55a",
+      "published": "2026-12-16 18:11"
     },
     {
-      "id": "2f0548a07be2",
-      "original_title": "Nvidia reportedly pauses AI chip shipments to China",
-      "title": "Nvidiaが中国へのAIチップの出荷を一時停止すると報じられている",
+      "id": "32316cdb1c35",
+      "original_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "title": "メタはインスティンクトをWhatsAppから強制排除した後、ミューズをインドに連れてくる",
       "summary": [
-        "現在の米国の輸出管理法の下では技術的にこれらのチップの販売が許可されているにもかかわらず、NVIDIA は中国へのいくつかの AI チップの出荷を一時停止している"
+        "Muse アプリは、発売時点ではインドでは iOS でのみ利用可能です"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "published": "2026-12-15 15:11"
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "published": "2026-12-16 03:42"
     },
     {
-      "id": "5113540a6e64",
-      "original_title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "title": "Freebuff が無料 AI ツールの代金を広告で支払えることに賭けて 1,500 万ドルを調達",
+      "id": "23d651015585",
+      "original_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "title": "オールステート、大規模な技術障害がAI主導のサイバー攻撃によって引き起こされたことをついに認める",
       "summary": [
-        "Y Combinator が支援するこのスタートアップは、ユーザー数が 100 万人、年間実行率が 750 万ドルであると述べています"
+        "保険大手は、事件の範囲と影響をまだ調査中だとしているが、重大な財務的影響は予想されていないと主張している"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "published": "2026-12-15 14:00"
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "published": "2026-12-15 23:48"
     }
   ]
 }
