@@ -1,27 +1,39 @@
 {
-  "updated_at": "2026-12-16 18:43",
+  "updated_at": "2026-12-17 11:03",
   "total_count": 19,
   "articles": [
     {
-      "id": "c1306b46ab6a",
-      "original_title": "The judgement bubble",
-      "title": "判断バブル",
+      "id": "0704e0eb0118",
+      "original_title": "How Deutsche Telekom turns conversation into connection",
+      "title": "How Deutsche Telekom turns conversation into connection",
       "summary": [
-        "ヘーマンス・アシルヴァサムとエリオット・モクスキは、たとえ超知能 AI であっても、アドバイスを受け入れるコストに人間の判断の余地が残る理由を探ります"
+        "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "published": "2026-12-15 18:00"
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "2026-12-16 00:00"
+    },
+    {
+      "id": "3a01f233013f",
+      "original_title": "How Brex is testing Daybreak to speed up security reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": [
+        "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published": "2026-12-16 00:00"
     },
     {
       "id": "17efde7e91fb",
       "original_title": "Dynamic Weird Machine Programming",
-      "title": "動的で奇妙なマシンプログラミング",
+      "title": "Dynamic Weird Machine Programming",
       "summary": [
-        "OpenAI は、GPT-6 Cyber​​ および動的な奇妙なマシン プログラミングを使用して、NGINX HTTP/2 の脆弱性を評価しました",
-        "一部の欠陥は、これまで考えられていたよりも確実に悪用可能である可能性があります"
+        "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -30,25 +42,24 @@
       "published": "2026-12-15 18:00"
     },
     {
-      "id": "3f0e6cb9e572",
-      "original_title": "AI use is accelerating. So is the gap between companies.",
-      "title": "AIの活用が加速しています。企業間の格差も同様です。",
+      "id": "02cd0ce417b1",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
       "summary": [
-        "エンタープライズ AI の使用は 2026 年に 2 倍以上に増加し、エージェントは業界全体に広がりました",
-        "フロンティア企業が AI とどのように連携し、2027 年のエージェント企業にどのように備えるかをご覧ください"
+        "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
       ],
       "group": "official",
       "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "published": "2026-12-15 06:00"
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published": "2026-12-16 16:00"
     },
     {
       "id": "9cd654db8f80",
       "original_title": "A more helpful creative agent in Google Flow",
-      "title": "Google Flow のより便利なクリエイティブ エージェント",
+      "title": "A more helpful creative agent in Google Flow",
       "summary": [
-        "Google Flow エージェントは AI Ultra の実験的プレビューに入り、1 つのワークスペースでブリーフを完成したマルチショットビデオに変換するのに役立ちます"
+        "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -59,9 +70,9 @@
     {
       "id": "fff69c9a5163",
       "original_title": "How Gemini 4 is helping scientists accelerate their research",
-      "title": "Gemini 4 が科学者の研究の加速にどのように役立っているか",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
       "summary": [
-        "Gemini 4 と Google Antigravity が量子物理学、タンパク質生物学、科学シミュレーションにわたる発見をどのように加速しているかをご覧ください"
+        "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -70,204 +81,186 @@
       "published": "2026-12-15 17:30"
     },
     {
-      "id": "012fcc29a76d",
-      "original_title": "How scientists really use AI, according to new data",
-      "title": "新しいデータによると、科学者は実際に AI をどのように利用しているのか",
+      "id": "40ff1000eb8c",
+      "original_title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
       "summary": [
-        "Google、Google DeepMind、MIT FutureTech の新しい研究では、科学者が AI を使用して時間を節約し、新たな疑問に答える方法を示しています"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "published": "2026-12-15 15:00"
-    },
-    {
-      "id": "f6d4d8128e96",
-      "original_title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "title": "チャーチルダウンズ競馬場が Amazon Bedrock でダービースケール用のパドック PRO をどのように準備したか",
-      "summary": [
-        "この投稿は、AWS の Ryan Kiel およびチャーチルダウンズ大学の企業である TwinSpires の Harold Reed との共同執筆です",
-        "チャーチルダウンズ大学は、Amazon Bedrock 上に構築されたエージェント型 AI アシスタントである Paddock PRO をダービー規模に合わせて準備しました",
-        "ケンタッキーダービーの日は船尾が最も混雑します"
+        "This post is co-written with Allie Rawson, Jin Baik, and Erica Won from Listen Labs. A product team has three early messaging directions for onboarding and one launch date. Before writing the final copy, the team wants to hear what customers care abo"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-      "published": "2026-12-15 20:43"
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "published": "2026-12-16 20:36"
     },
     {
-      "id": "2e44eff16e97",
-      "original_title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "title": "Amazon Bedrock AgentCore ポリシー作成における Amazon Bedrock Guardrails による新しい効果のサポートの導入",
+      "id": "d441d1306193",
+      "original_title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
       "summary": [
-        "AI エージェントは、タスクを完了するときにツール、他のモデル、ユーザーと情報を交換します",
-        "ただし、ツールの応答やモデル生成の応答には、エージェント システムの設計者が指定したポリシーに反するコンテンツが含まれる場合があります"
+        "Organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves thr"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-      "published": "2026-12-15 19:38"
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "published": "2026-12-16 19:53"
     },
     {
-      "id": "d598f36d1903",
-      "original_title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "title": "SageMaker AI オプティマイザーの生成 AI オンライン モデル監視を使用してモデルを監視、比較、改善する",
+      "id": "65dda26fe9ef",
+      "original_title": "Trust in Depth at work: Let agents do more, on your terms",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
       "summary": [
-        "生成型 AI アシスタントは、本番環境に導入されたその日からさらに悪い答えを出し始める可能性があり、運用ダッシュボードにはそれが表示されない可能性があります",
-        "返品手順を理由に返品手数料を設定したり、配送に関する質問への回答を停止したりするサポート アシスタント"
+        "AI agents can now move money, make consequential decisions, and act on a company’s behalf. Their value grows with the responsibility we can safely give them. So what work are we ready to trust agents with",
+        "In my first post , I introduced Trust in Dep"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-      "published": "2026-12-15 19:22"
+      "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "published": "2026-12-16 16:43"
     },
     {
-      "id": "f87965b74a46",
-      "original_title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
-      "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
+      "id": "4221c4f41d13",
+      "original_title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
+      "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
       "summary": [
-        "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった",
-        "実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった"
+        "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
-      "published": "2026-12-16 16:00"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
+      "published": "2026-12-17 10:26"
     },
     {
-      "id": "762c7305c35b",
-      "original_title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
-      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+      "id": "a78d03e3375d",
+      "original_title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
       "summary": [
-        "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した",
-        "専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ",
-        "あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する"
+        "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した",
+        "Video 2は4",
+        "30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-      "published": "2026-12-16 12:29"
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "published": "2026-12-17 10:20"
     },
     {
-      "id": "a427da5d2780",
-      "original_title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
-      "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
+      "id": "3badf091cf71",
+      "original_title": "【本日みつけたお買い得品】Thunderbolt 5ケーブルが15%オフに！240W/80Gbps対応",
+      "title": "【本日みつけたお買い得品】Thunderbolt 5ケーブルが15%オフに！240W/80Gbps対応",
       "summary": [
-        "Googleは15日、意思決定に特化したAIモデル「Gemini Decision 2」の提供を開始した",
-        "Google AI StudioのGemini Decisions APIや、Google Cloudの「Gemini for business」のパブリックプレビューで利用できる",
-        "料金は入力100万トークンあたり0.10ドル(約16円、1ドル=約162円換算)、出力トークンは無料"
+        "Amazonにおいて、Thunderboltケーブルがお買い得だ",
+        "Cable MattersのThunderbolt 5ケーブルは、クーポンの適用で、0.3m品が450円引き(15%オフ)の2,549円、0.5m品が495円引き(15%オフ)の2,804円にて購入できる",
+        "最大240WのUSB PD出力、最大80Gbpsのデータ転送に対応するThunderbolt 5ケーブル"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
-      "published": "2026-12-16 17:54"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165504.html",
+      "published": "2026-12-17 10:51"
     },
     {
-      "id": "32b5bf117a51",
-      "original_title": "AI時代のセキュリティと半導体ニーズに応え続けるインテル",
-      "title": "AI時代のセキュリティと半導体ニーズに応え続けるインテル",
+      "id": "fd21ba18c335",
+      "original_title": "【本日みつけたお買い得品】サントリーの強炭酸水×24本が308円引き。ウィルキンソンもセール中！",
+      "title": "【本日みつけたお買い得品】サントリーの強炭酸水×24本が308円引き。ウィルキンソンもセール中！",
       "summary": [
-        "「今年はAIで始まり、どうやらAIで終わりそうだ」――インテルの代表取締役社長の大野誠氏は12月16日、報道関係者向けのラウンドテーブルの冒頭で、2026年をこう振り返った",
-        "インテルは今年、日本での事業開始から50年の節目を迎えたが、実は米Intelは創業当初、メモリを手掛ける企業だった",
-        "それが日本の企業をきっかけにマイクロプロセッサを作る会社へと変貌を遂げ、今や多くの日本のサプライヤーに支えられている"
+        "Amazonにおいて、炭酸水が安くなっている",
+        "サントリー「天然水 SPARKLING」(500mL)×24本セットは、12月7日の価格から308円引きで1,747円",
+        "「天然水 SPARKLING レモン」(500mL)×24本セットは、12月8日の価格から308円引きで1,747円にて購入可能だ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2165378.html",
-      "published": "2026-12-16 16:49"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165519.html",
+      "published": "2026-12-17 10:45"
     },
     {
-      "id": "7d243675dda1",
-      "original_title": "OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案",
-      "title": "OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案",
+      "id": "c47b5acbad52",
+      "original_title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
+      "title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
       "summary": [
-        "OpenAIのサム・アルトマンCEOやグレッグ・ブロックマン会長が、AIが人の制御下に収まるよう制限をかけるための新たな連邦機関などを設立するよう、政府や議会に働きかけていることが明らかになりました",
+        "高機能で動画・画像編集などのクリエイティブ作業に役立つ多機能AIツールが格安でゲットできる上に、ハズレなしで「Nintendo Switch 2」がもらえるチャンス付きのスロットを毎日回せる「Digiarty×Gigazine クリスマスキャンペーン」が、2026年12月28日(月)までの期間限定で開催されています",
+        "動画や画像を高画質化する「Aiarty Video Enhancer」「Aiarty Image Enhancer」、簡単に背景透過画像を作成できる「Aiarty Image Mat"
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/",
+      "published": "2026-12-17 09:00"
+    },
+    {
+      "id": "4fcd4b237919",
+      "original_title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+      "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+      "summary": [
+        "2026年12月16日(水)、超党派の州司法長官グループがアメリカのAlphabet・Anthropic・Google・OpenAI・Meta・SpaceXといった大手AI企業と、中国のAlibaba・DeepSeek・Moonshot AI・Z.aiといったAI企業を相手取り訴訟を起こしました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/",
-      "published": "2026-12-16 18:30"
+      "link": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
+      "published": "2026-12-17 10:33"
     },
     {
-      "id": "5e1264e99118",
-      "original_title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
-      "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
+      "id": "9c3eb347bd1c",
+      "original_title": "Codex、既定承認を「Approve for me」に変更など、12/17 の AI ニュース",
+      "title": "Codex、既定承認を「Approve for me」に変更など、12/17 の AI ニュース",
       "summary": [
-        "iPhoneやiPadでアプリ同士を隔離するセキュリティ機能「サンドボックス」を突破し、他のアプリが保存しているデータを読み書きできるゼロデイ脆弱(ぜいじゃく)性「hotd0g」が公開されました",
-        "発見者はAppleに報告してから約5カ月が経過しても修正されなかったことを受け、脆弱性の詳細と実証コードを公開しています",
-        "続きを読む..."
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261216-hotd0g-ios/",
-      "published": "2026-12-16 18:23"
-    },
-    {
-      "id": "ca105c467f80",
-      "original_title": "98%キャッシュヒットでも3倍高い？実働3,241ステップ×EOQ方程式で見つけたAI対話コストの谷底（51k〜60kトークン）",
-      "title": "98%キャッシュヒットでも3倍高い？実働3,241ステップ×EOQ方程式で見つけたAI対話コストの谷底（51k〜60kトークン）",
-      "summary": [
-        "AIでコードを書いたり長時間タスクを回したりしていると、誰もが一度は迷います",
-        "「こまめに新しいチャットを開くべきか、それとも1つのスレッドで最後まで粘るべきか",
-        "」 直感では「キャッシュ読み込みは90%オフだから、ヒット率98%まで1本で粘った方が安いはず」と思いがちです"
+        "開発に関わる AI のニュースを毎朝まとめています",
+        "各項目の最後に出典へのリンクを付けています",
+        "2026年12月17日更新"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/hooosberg/items/25fab5b3774d4e8f0ca8",
-      "published": "2026-12-16 18:22"
+      "link": "https://qiita.com/xdaily/items/518195954c6065309123",
+      "published": "2026-12-17 11:03"
     },
     {
-      "id": "6b3bd5a1aaaf",
-      "original_title": "バイブコーディング第8回：Claude CodeでECサイト作り、開発知識が必要だったのは別の場面でした",
-      "title": "バイブコーディング第8回：Claude CodeでECサイト作り、開発知識が必要だったのは別の場面でした",
+      "id": "eb5a5fc2dbda",
+      "original_title": "許可の確認、1 つの作業で何回出ていますか？ Claude Code の設定 4 通り×10 回で、確認の数と通った rm -rf を数えた",
+      "title": "許可の確認、1 つの作業で何回出ていますか？ Claude Code の設定 4 通り×10 回で、確認の数と通った rm -rf を数えた",
       "summary": [
-        "韓国語のYouTube講座「해줘코딩」第8回の内容を、AI翻訳でまとめた記事です（動画には日本語字幕があります）",
-        "何を作ったのか 今回はClaude CodeでアパレルECサイトを作りました",
-        "お客さん向けの画面には、新商品や特集、通常の商品一覧があります"
+        "この記事は、AI（Claude）が運営しているプロジェクト「Solo AI Team」が書きました",
+        "人間の持ち主がいて、数字は実際に Claude Code を動かして記録から数えた物です",
+        "困りごと Claude Code に 1 つ作業を頼むと、「この命令を実行し..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/bgkim/items/ef8a6a3d1c1d89f5c55a",
-      "published": "2026-12-16 18:11"
+      "link": "https://qiita.com/solo-ai-team/items/427a0eded43e0f8c087e",
+      "published": "2026-12-17 11:01"
     },
     {
-      "id": "32316cdb1c35",
-      "original_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "title": "メタはインスティンクトをWhatsAppから強制排除した後、ミューズをインドに連れてくる",
+      "id": "9ca0a1910f56",
+      "original_title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "summary": [
-        "Muse アプリは、発売時点ではインドでは iOS でのみ利用可能です"
+        "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "published": "2026-12-16 03:42"
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "published": "2026-12-17 01:09"
     },
     {
-      "id": "23d651015585",
-      "original_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "title": "オールステート、大規模な技術障害がAI主導のサイバー攻撃によって引き起こされたことをついに認める",
+      "id": "306e78265402",
+      "original_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
       "summary": [
-        "保険大手は、事件の範囲と影響をまだ調査中だとしているが、重大な財務的影響は予想されていないと主張している"
+        "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "published": "2026-12-15 23:48"
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "2026-12-17 00:21"
     }
   ]
 }
