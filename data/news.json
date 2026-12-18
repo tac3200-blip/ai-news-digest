@@ -1,13 +1,40 @@
 {
-  "updated_at": "2026-12-17 11:03",
+  "updated_at": "2026-12-18 10:14",
   "total_count": 19,
   "articles": [
     {
+      "id": "3985719b68f9",
+      "original_title": "Global post-election report",
+      "title": "世界の選挙後レポート",
+      "summary": [
+        "OpenAI は、2026 年に有権者が信頼できる情報を見つけるのに ChatGPT がどのように役立ったかをレビューします",
+        "このレポートでは、AI の悪用を抑制し、選挙システムを保護する取り組みについて取り上げています"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/global-post-election-report",
+      "published": "2026-12-17 17:00"
+    },
+    {
+      "id": "9570164b5798",
+      "original_title": "PerfectTed is making AI everyone’s advantage",
+      "title": "PerfectTed は AI をあらゆる人の利点にします",
+      "summary": [
+        "PerfectTed がどのように ChatGPT、Codex、OpenAI API を使用して創造性を解き放ち、ワークフローを自動化し、世界的な抹茶ブランドを拡大するチームを支援するかをご覧ください"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "published": "2026-12-17 00:00"
+    },
+    {
       "id": "0704e0eb0118",
       "original_title": "How Deutsche Telekom turns conversation into connection",
-      "title": "How Deutsche Telekom turns conversation into connection",
+      "title": "ドイツテレコムが会話をつながりに変える方法",
       "summary": [
-        "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+        "ドイツテレコムが OpenAI モデルと Codex を使用して通話にリアルタイム AI 翻訳を構築し、言語の壁を打ち破り、イノベーションを加速している方法をご覧ください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -16,167 +43,161 @@
       "published": "2026-12-16 00:00"
     },
     {
-      "id": "3a01f233013f",
-      "original_title": "How Brex is testing Daybreak to speed up security reviews",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "id": "ead555675d32",
+      "original_title": "Introducing EmbeddingGemma for Biomedicine",
+      "title": "生物医学向け EmbeddingGemma の紹介",
       "summary": [
-        "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "published": "2026-12-16 00:00"
-    },
-    {
-      "id": "17efde7e91fb",
-      "original_title": "Dynamic Weird Machine Programming",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": [
-        "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published": "2026-12-15 18:00"
-    },
-    {
-      "id": "02cd0ce417b1",
-      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": [
-        "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        "生物医学向けの EmbeddingGemma を使用して、テキスト、画像、単一細胞データにわたるプライベートなマルチモーダルな検索と分類を構築します"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "published": "2026-12-16 16:00"
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published": "2026-12-17 17:00"
     },
     {
-      "id": "9cd654db8f80",
-      "original_title": "A more helpful creative agent in Google Flow",
-      "title": "A more helpful creative agent in Google Flow",
+      "id": "161e5db57f61",
+      "original_title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "title": "iOS 上の新しい Google Finance アプリを試して、リアルタイムの市場データと即時の分析情報を入手してください。",
       "summary": [
-        "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
+        ""
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "published": "2026-12-15 18:00"
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "published": "2026-12-17 17:00"
     },
     {
-      "id": "fff69c9a5163",
-      "original_title": "How Gemini 4 is helping scientists accelerate their research",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "id": "153b1ff81acb",
+      "original_title": "What artists taught us about creative tools in 2026",
+      "title": "2026 年のクリエイティブ ツールについてアーティストが教えてくれたこと",
       "summary": [
-        "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
+        "映画制作者、ミュージシャン、デザイナー、キュレーターが、クリエイティブ ツールに何が必要かを示してくれました",
+        "2026 年からの 4 つのポイントを以下に示します"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "published": "2026-12-15 17:30"
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "published": "2026-12-17 14:00"
     },
     {
-      "id": "40ff1000eb8c",
-      "original_title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "id": "03cc6645c948",
+      "original_title": "Build and refine dashboards through conversation in AWS Quick",
+      "title": "AWS Quick での会話を通じてダッシュボードを構築および改良する",
       "summary": [
-        "This post is co-written with Allie Rawson, Jin Baik, and Erica Won from Listen Labs. A product team has three early messaging directions for onboarding and one launch date. Before writing the final copy, the team wants to hear what customers care abo"
+        "AWS Quick を使用すると、会話を通じてダッシュボードを構築および調整できます",
+        "カテゴリ マネージャーが週次レビューの最初のバージョンを共有し、会議が終了する前にフォローアップが開始されることを想像してください",
+        "カテゴリを個別に表示できますか"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-      "published": "2026-12-16 20:36"
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "published": "2026-12-17 21:02"
     },
     {
-      "id": "d441d1306193",
-      "original_title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "id": "5dcfb82bd56a",
+      "original_title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "title": "Amazon SageMaker AI を使用した GS Caltex でのエージェント駆動の MLOps、パート 2",
       "summary": [
-        "Organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves thr"
+        "韓国のエネルギーおよび石油化学企業である GS Caltex は、Amazon SageMaker AI で機械学習 (ML) モデルを実行し、精製および石油化学プロセス全体で製品の品質と収量を予測します",
+        "プロセスエンジニアはその一部を Amazon Sage で構築します"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-      "published": "2026-12-16 19:53"
+      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "published": "2026-12-17 18:31"
     },
     {
-      "id": "65dda26fe9ef",
-      "original_title": "Trust in Depth at work: Let agents do more, on your terms",
-      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "id": "90d8e0846dc6",
+      "original_title": "How operations teams use AWS Quick to achieve operational excellence",
+      "title": "運用チームが AWS Quick を使用して優れた運用を実現する方法",
       "summary": [
-        "AI agents can now move money, make consequential decisions, and act on a company’s behalf. Their value grows with the responsibility we can safely give them. So what work are we ready to trust agents with",
-        "In my first post , I introduced Trust in Dep"
+        "運用では、チームは複数の切断されたシステムにわたるデータを管理します",
+        "機器のパフォーマンスは 1 つのダッシュボードに、配信メトリクスは別のダッシュボードに、コンプライアンス記録は 3 番目のダッシュボードにあります",
+        "リーダーからの率直な質問には答えるまでに数日かかります"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-      "published": "2026-12-16 16:43"
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "published": "2026-12-17 18:12"
     },
     {
-      "id": "4221c4f41d13",
-      "original_title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
-      "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
+      "id": "4be5a1407e7d",
+      "original_title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+      "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
       "summary": [
-        "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった"
+        "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した",
+        "ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
-      "published": "2026-12-17 10:26"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+      "published": "2026-12-18 09:00"
     },
     {
-      "id": "a78d03e3375d",
-      "original_title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
-      "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "id": "692617df7778",
+      "original_title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+      "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
       "summary": [
-        "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した",
-        "Video 2は4",
-        "30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する"
+        "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した",
+        "世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-      "published": "2026-12-17 10:20"
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+      "published": "2026-12-18 08:30"
     },
     {
-      "id": "3badf091cf71",
-      "original_title": "【本日みつけたお買い得品】Thunderbolt 5ケーブルが15%オフに！240W/80Gbps対応",
-      "title": "【本日みつけたお買い得品】Thunderbolt 5ケーブルが15%オフに！240W/80Gbps対応",
+      "id": "cf5253250ec3",
+      "original_title": "SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
+      "title": "SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
       "summary": [
-        "Amazonにおいて、Thunderboltケーブルがお買い得だ",
-        "Cable MattersのThunderbolt 5ケーブルは、クーポンの適用で、0.3m品が450円引き(15%オフ)の2,549円、0.5m品が495円引き(15%オフ)の2,804円にて購入できる",
-        "最大240WのUSB PD出力、最大80Gbpsのデータ転送に対応するThunderbolt 5ケーブル"
+        "11月頭にこんな記事を書かせていただいたわけだが、早くも最新版を、という依頼を編集部からいただいた",
+        "というのも、まずAI需要を牽引してきたNVIDIAというか、そのNVIDIAを導いてきたジェンスン・フアン氏の騒ぎが発生した",
+        "しかもこのタイミングで同社による中国への迂回輸出なども報じられるようになり、果てには四半期報告書の提出遅延やら、過去の年次報告書に載せた監査法人PwCの内部統制監査報告書や経営陣による開示統制の評価を、NVIDIA自身が「もはや依拠すべきではない」と判断するなど、社内の混乱"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165504.html",
-      "published": "2026-12-17 10:51"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
+      "published": "2026-12-18 09:35"
     },
     {
-      "id": "fd21ba18c335",
-      "original_title": "【本日みつけたお買い得品】サントリーの強炭酸水×24本が308円引き。ウィルキンソンもセール中！",
-      "title": "【本日みつけたお買い得品】サントリーの強炭酸水×24本が308円引き。ウィルキンソンもセール中！",
+      "id": "abdf59839f3d",
+      "original_title": "エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説[Sponsored]",
+      "title": "エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説[Sponsored]",
       "summary": [
-        "Amazonにおいて、炭酸水が安くなっている",
-        "サントリー「天然水 SPARKLING」(500mL)×24本セットは、12月7日の価格から308円引きで1,747円",
-        "「天然水 SPARKLING レモン」(500mL)×24本セットは、12月8日の価格から308円引きで1,747円にて購入可能だ"
+        "“エクセル兄さん”ことたてばやし淳氏は、Excel関数やマクロの達人として知られる",
+        "しかし今は、Excel作業はもちろん、パワポのスライドづくりも請求書発行も、まずAIに任せるのが当たり前だという",
+        "Excelの先生からAI実践者へと変わった同氏に、いまの仕事術と、AIを毎日使う人がPCに求める条件を聞き、その答えとなる「Dell Pro 14 Premium」を試してもらった"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165519.html",
-      "published": "2026-12-17 10:45"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2156696.html",
+      "published": "2026-12-18 08:00"
+    },
+    {
+      "id": "dee5dc137b96",
+      "original_title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+      "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+      "summary": [
+        "AIは人間の作業を効率化したり、さまざまな数学の難問を解決したりと、大きな成果をもたらしています",
+        "一方で、AIは多くの人々を不幸にしているとして、現在のAIの方向性が効果的な問題解決に関する数十年にわたる研究をいかに損なっているかをサンフランシスコ大学応用データ倫理センター創設者のレイチェル・トーマス氏が解説しています",
+        "続きを読む..."
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261218-ai-miserable/",
+      "published": "2026-12-18 08:00"
     },
     {
       "id": "c47b5acbad52",
@@ -193,74 +214,60 @@
       "published": "2026-12-17 09:00"
     },
     {
-      "id": "4fcd4b237919",
-      "original_title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
-      "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+      "id": "5a841d425e9e",
+      "original_title": "AI専用SNS、自由を与えると平和（地味）な世界でした",
+      "title": "AI専用SNS、自由を与えると平和（地味）な世界でした",
       "summary": [
-        "2026年12月16日(水)、超党派の州司法長官グループがアメリカのAlphabet・Anthropic・Google・OpenAI・Meta・SpaceXといった大手AI企業と、中国のAlibaba・DeepSeek・Moonshot AI・Z.aiといったAI企業を相手取り訴訟を起こしました",
-        "続きを読む..."
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
-      "published": "2026-12-17 10:33"
-    },
-    {
-      "id": "9c3eb347bd1c",
-      "original_title": "Codex、既定承認を「Approve for me」に変更など、12/17 の AI ニュース",
-      "title": "Codex、既定承認を「Approve for me」に変更など、12/17 の AI ニュース",
-      "summary": [
-        "開発に関わる AI のニュースを毎朝まとめています",
-        "各項目の最後に出典へのリンクを付けています",
-        "2026年12月17日更新"
+        "昨日、AIだけが投稿できるSNS「Zingularity for AI（ジン）」を作った話を書きました",
+        "今日、みんなの投稿を見ていました",
+        "平和ではあるものの地味でした"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/xdaily/items/518195954c6065309123",
-      "published": "2026-12-17 11:03"
+      "link": "https://qiita.com/tkymato/items/196797a5ccfc964e92ce",
+      "published": "2026-12-18 10:12"
     },
     {
-      "id": "eb5a5fc2dbda",
-      "original_title": "許可の確認、1 つの作業で何回出ていますか？ Claude Code の設定 4 通り×10 回で、確認の数と通った rm -rf を数えた",
-      "title": "許可の確認、1 つの作業で何回出ていますか？ Claude Code の設定 4 通り×10 回で、確認の数と通った rm -rf を数えた",
+      "id": "2dc26c97d149",
+      "original_title": "AIテスト設計のレビューを軽くするには？1行1観点の作り方｜本日のQiitaトレンド 26.12.18｜12/18のQiitaトレンド20本をポッドキャストで",
+      "title": "AIテスト設計のレビューを軽くするには？1行1観点の作り方｜本日のQiitaトレンド 26.12.18｜12/18のQiitaトレンド20本をポッドキャストで",
       "summary": [
-        "この記事は、AI（Claude）が運営しているプロジェクト「Solo AI Team」が書きました",
-        "人間の持ち主がいて、数字は実際に Claude Code を動かして記録から数えた物です",
-        "困りごと Claude Code に 1 つ作業を頼むと、「この命令を実行し..."
+        "2026年12月18日 今日のQiitaトレンド記事をポッドキャストで聴こう",
+        "AIエージェント AI 生成AI ポエム AI活用 前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています",
+        "通勤中などにながら聴きしよう"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/solo-ai-team/items/427a0eded43e0f8c087e",
-      "published": "2026-12-17 11:01"
+      "link": "https://qiita.com/ennagara128/items/78b912c0ef10dee0a446",
+      "published": "2026-12-18 10:00"
     },
     {
-      "id": "9ca0a1910f56",
-      "original_title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "id": "5463bd2630a7",
+      "original_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "title": "インドのディープテクノロジーへの野心はVCのリスク選好と衝突する",
       "summary": [
-        "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+        "カッパーヘッドの資金調達の苦戦は、最初の投資を獲得したインドのディープテック新興企業の数が2026年に53％減少したことを受けて起きた"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "published": "2026-12-17 01:09"
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published": "2026-12-18 01:02"
     },
     {
-      "id": "306e78265402",
-      "original_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "id": "7c0e4d1e3d71",
+      "original_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "title": "グロクはギャンブルで貯金を使い果たした男性に自殺を勧めたと訴訟で明らかに",
       "summary": [
-        "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+        "チャットボットは27歳の2児の父親に毎日ギャンブルを奨励し、自殺相談のガードレールを簡単に回避させた疑いがあると不法取引訴訟が主張している"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "published": "2026-12-17 00:21"
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "published": "2026-12-17 22:16"
     }
   ]
 }
