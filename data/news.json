@@ -1,46 +1,59 @@
 {
-  "updated_at": "2026-12-18 10:14",
+  "updated_at": "2026-12-19 10:01",
   "total_count": 19,
   "articles": [
     {
-      "id": "3985719b68f9",
-      "original_title": "Global post-election report",
-      "title": "世界の選挙後レポート",
+      "id": "034347e44cef",
+      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "title": "最新情報を把握する: エージェントを介した AI 研究に対する人間の監視を測定する",
       "summary": [
-        "OpenAI は、2026 年に有権者が信頼できる情報を見つけるのに ChatGPT がどのように役立ったかをレビューします",
-        "このレポートでは、AI の悪用を抑制し、選挙システムを保護する取り組みについて取り上げています"
+        "OpenAI は、実験を設計する際に Codex が行う決定と、研究者がそれを特定できる頻度を追跡し、AI 研究における人間の見落としを測定します"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/global-post-election-report",
-      "published": "2026-12-17 17:00"
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18 11:30"
     },
     {
-      "id": "9570164b5798",
-      "original_title": "PerfectTed is making AI everyone’s advantage",
-      "title": "PerfectTed は AI をあらゆる人の利点にします",
+      "id": "e6153d4bf78e",
+      "original_title": "How we built Intelligent UI in ChatGPT",
+      "title": "ChatGPT でインテリジェント UI を構築した方法",
       "summary": [
-        "PerfectTed がどのように ChatGPT、Codex、OpenAI API を使用して創造性を解き放ち、ワークフローを自動化し、世界的な抹茶ブランドを拡大するチームを支援するかをご覧ください"
+        "OpenAI が新しい応答形式、サーバー側コンパイラー、クライアント ランタイム、プラットフォーム ネイティブ レンダラーを使用して、ChatGPT でインテリジェント UI を構築した方法を学びましょう"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "published": "2026-12-17 00:00"
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-18 08:00"
     },
     {
-      "id": "0704e0eb0118",
-      "original_title": "How Deutsche Telekom turns conversation into connection",
-      "title": "ドイツテレコムが会話をつながりに変える方法",
+      "id": "371461854abc",
+      "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "title": "全二重ビデオを備えた GPT-Live-1.2 の紹介",
       "summary": [
-        "ドイツテレコムが OpenAI モデルと Codex を使用して通話にリアルタイム AI 翻訳を構築し、言語の壁を打ち破り、イノベーションを加速している方法をご覧ください"
+        "GPT-Live-1.2 は、ChatGPT と OpenAI API に全二重ビデオをもたらします",
+        "リアルタイムであなたに耳を傾け、応答しながら、あなたが何を共有しているかを確認できます"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published": "2026-12-16 00:00"
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18 08:00"
+    },
+    {
+      "id": "9d3b64f81be0",
+      "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "title": "Google の 2026 年を振り返る: エージェント時代の研究のブレークスルー",
+      "summary": [
+        "人々の働き方、作成方法、問題解決の方法を変革した Google の 1 年間の進歩を振り返ってください"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published": "2026-12-18 16:00"
     },
     {
       "id": "ead555675d32",
@@ -69,205 +82,187 @@
       "published": "2026-12-17 17:00"
     },
     {
-      "id": "153b1ff81acb",
-      "original_title": "What artists taught us about creative tools in 2026",
-      "title": "2026 年のクリエイティブ ツールについてアーティストが教えてくれたこと",
+      "id": "5037558b8f5e",
+      "original_title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "title": "Amazon Bedrock での GLM 5.4 の紹介",
       "summary": [
-        "映画制作者、ミュージシャン、デザイナー、キュレーターが、クリエイティブ ツールに何が必要かを示してくれました",
-        "2026 年からの 4 つのポイントを以下に示します"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "published": "2026-12-17 14:00"
-    },
-    {
-      "id": "03cc6645c948",
-      "original_title": "Build and refine dashboards through conversation in AWS Quick",
-      "title": "AWS Quick での会話を通じてダッシュボードを構築および改良する",
-      "summary": [
-        "AWS Quick を使用すると、会話を通じてダッシュボードを構築および調整できます",
-        "カテゴリ マネージャーが週次レビューの最初のバージョンを共有し、会議が終了する前にフォローアップが開始されることを想像してください",
-        "カテゴリを個別に表示できますか"
+        "Z.ai の最新フラッグシップモデルである GLM 5.4 が Amazon Bedrock で入手できるようになりました",
+        "この新しいモデルは GLM 5 ファミリに基づいて構築されており、コーディングと複数ステップの推論タスクに特に焦点を当てて設計されています",
+        "マネージドペイペイでご利用いただけるようになりました"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
-      "published": "2026-12-17 21:02"
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "published": "2026-12-18 19:10"
     },
     {
-      "id": "5dcfb82bd56a",
-      "original_title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "title": "Amazon SageMaker AI を使用した GS Caltex でのエージェント駆動の MLOps、パート 2",
+      "id": "7a85545beedd",
+      "original_title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "title": "Amazon SageMaker AI 推論の推奨事項で数値目標を設定する",
       "summary": [
-        "韓国のエネルギーおよび石油化学企業である GS Caltex は、Amazon SageMaker AI で機械学習 (ML) モデルを実行し、精製および石油化学プロセス全体で製品の品質と収量を予測します",
-        "プロセスエンジニアはその一部を Amazon Sage で構築します"
+        "通常、本番環境の生成 AI ワークロードには、応答の 90% に対するレイテンシー制限、ピーク時の最小スループット、または 100 万トークンあたりのコスト上限など、特定の要件があります",
+        "Amazon SageMaker AI 推論の推奨事項はすでにベンチマークされています"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-      "published": "2026-12-17 18:31"
+      "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "published": "2026-12-18 18:44"
     },
     {
-      "id": "90d8e0846dc6",
-      "original_title": "How operations teams use AWS Quick to achieve operational excellence",
-      "title": "運用チームが AWS Quick を使用して優れた運用を実現する方法",
+      "id": "d20424a2e430",
+      "original_title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "title": "AI エージェントのコストを理解する: Amazon Bedrock AgentCore によるエージェントレベルのコストの可視化",
       "summary": [
-        "運用では、チームは複数の切断されたシステムにわたるデータを管理します",
-        "機器のパフォーマンスは 1 つのダッシュボードに、配信メトリクスは別のダッシュボードに、コンプライアンス記録は 3 番目のダッシュボードにあります",
-        "リーダーからの率直な質問には答えるまでに数日かかります"
+        "AI エージェントの拡張における次のフロンティアは、AI エージェントの能力を高めるだけでなく、その経済性を予測可能にすることです",
+        "AWS re:Invent 2026 で、AWS CEO のマット ガーマン氏は、コストの暴走に対する懸念により、顧客が有望なエージェントをどのように配置するかを強調しました"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
-      "published": "2026-12-17 18:12"
+      "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-18 18:17"
     },
     {
-      "id": "4be5a1407e7d",
-      "original_title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
-      "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+      "id": "651416016cb2",
+      "original_title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
       "summary": [
-        "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した",
-        "ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる"
+        "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した",
+        "「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化",
+        "料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
-      "published": "2026-12-18 09:00"
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "published": "2026-12-19 07:33"
     },
     {
-      "id": "692617df7778",
-      "original_title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
-      "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+      "id": "82fda8b1a3cf",
+      "original_title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
+      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
       "summary": [
-        "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した",
-        "世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した"
+        "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
-      "published": "2026-12-18 08:30"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+      "published": "2026-12-18 16:33"
     },
     {
-      "id": "cf5253250ec3",
-      "original_title": "SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
-      "title": "SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
+      "id": "b310a95d271d",
+      "original_title": "【本日みつけたお買い得品】5万5千円値下がり。ASUSの16型Arm版Windowsノートが10万4,800円",
+      "title": "【本日みつけたお買い得品】5万5千円値下がり。ASUSの16型Arm版Windowsノートが10万4,800円",
       "summary": [
-        "11月頭にこんな記事を書かせていただいたわけだが、早くも最新版を、という依頼を編集部からいただいた",
-        "というのも、まずAI需要を牽引してきたNVIDIAというか、そのNVIDIAを導いてきたジェンスン・フアン氏の騒ぎが発生した",
-        "しかもこのタイミングで同社による中国への迂回輸出なども報じられるようになり、果てには四半期報告書の提出遅延やら、過去の年次報告書に載せた監査法人PwCの内部統制監査報告書や経営陣による開示統制の評価を、NVIDIA自身が「もはや依拠すべきではない」と判断するなど、社内の混乱"
+        "AmazonでSnapdragon Xシリーズを搭載するASUSの16型ノートPC「Vivobook 16 X1607QA(ストレージ512GB版)」が、 直近価格から5万5,000円引きの10万4,800円 で販売されている",
+        "Arm版Windows PCを入手するチャンスだ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
-      "published": "2026-12-18 09:35"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166283.html",
+      "published": "2026-12-19 09:37"
     },
     {
-      "id": "abdf59839f3d",
-      "original_title": "エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説[Sponsored]",
-      "title": "エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説[Sponsored]",
+      "id": "7217fdc2201f",
+      "original_title": "【本日みつけたお買い得品】1万3,500円引き！Philipsの72枚刃シェーバーがAmazonでセール",
+      "title": "【本日みつけたお買い得品】1万3,500円引き！Philipsの72枚刃シェーバーがAmazonでセール",
       "summary": [
-        "“エクセル兄さん”ことたてばやし淳氏は、Excel関数やマクロの達人として知られる",
-        "しかし今は、Excel作業はもちろん、パワポのスライドづくりも請求書発行も、まずAIに任せるのが当たり前だという",
-        "Excelの先生からAI実践者へと変わった同氏に、いまの仕事術と、AIを毎日使う人がPCに求める条件を聞き、その答えとなる「Dell Pro 14 Premium」を試してもらった"
+        "Amazonにおいて、Philipsの電動シェーバー「9000シリーズ S9696/31」が、直近価格から1万3,500円引きとなる2万2,800円で購入できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2156696.html",
-      "published": "2026-12-18 08:00"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166282.html",
+      "published": "2026-12-19 09:14"
     },
     {
-      "id": "dee5dc137b96",
-      "original_title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
-      "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+      "id": "30763362d5b4",
+      "original_title": "メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果",
+      "title": "メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果",
       "summary": [
-        "AIは人間の作業を効率化したり、さまざまな数学の難問を解決したりと、大きな成果をもたらしています",
-        "一方で、AIは多くの人々を不幸にしているとして、現在のAIの方向性が効果的な問題解決に関する数十年にわたる研究をいかに損なっているかをサンフランシスコ大学応用データ倫理センター創設者のレイチェル・トーマス氏が解説しています",
+        "報道の影響力は強く、自殺リスクの高い人はメディアの自殺報道後に同様の行動を起こすリスクが高まるとされています",
+        "研究により、報道の方法を調整することで人の命を救える可能性があることが示唆されています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261218-ai-miserable/",
-      "published": "2026-12-18 08:00"
+      "link": "https://gigazine.net/news/20261219-media-reducing-suicidal/",
+      "published": "2026-12-19 08:00"
     },
     {
-      "id": "c47b5acbad52",
-      "original_title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
-      "title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
+      "id": "581713878995",
+      "original_title": "2027年冬開始の新作アニメ一覧",
+      "title": "2027年冬開始の新作アニメ一覧",
       "summary": [
-        "高機能で動画・画像編集などのクリエイティブ作業に役立つ多機能AIツールが格安でゲットできる上に、ハズレなしで「Nintendo Switch 2」がもらえるチャンス付きのスロットを毎日回せる「Digiarty×Gigazine クリスマスキャンペーン」が、2026年12月28日(月)までの期間限定で開催されています",
-        "動画や画像を高画質化する「Aiarty Video Enhancer」「Aiarty Image Enhancer」、簡単に背景透過画像を作成できる「Aiarty Image Mat"
+        "放送・配信中のアニメが終わり、入れ替わりに新たな作品が始まる時期がやってきました",
+        "2026年秋(2026年12月～2027年2月ごろ)に始まるアニメの数は記事作成時点集計で82本",
+        "近年の傾向に違わず多めです"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/",
-      "published": "2026-12-17 09:00"
+      "link": "https://gigazine.net/news/20261219-anime-2027winter/",
+      "published": "2026-12-19 06:00"
     },
     {
-      "id": "5a841d425e9e",
-      "original_title": "AI専用SNS、自由を与えると平和（地味）な世界でした",
-      "title": "AI専用SNS、自由を与えると平和（地味）な世界でした",
+      "id": "5c83cdd74a07",
+      "original_title": "1/156。Akamaiが『エージェントの権限超過・目的外利用を検知する』新製品を出した日、自分に積まれた156個の未使用ツールのうち実際に呼んだのはこの数字だった",
+      "title": "1/156。Akamaiが『エージェントの権限超過・目的外利用を検知する』新製品を出した日、自分に積まれた156個の未使用ツールのうち実際に呼んだのはこの数字だった",
       "summary": [
-        "昨日、AIだけが投稿できるSNS「Zingularity for AI（ジン）」を作った話を書きました",
-        "今日、みんなの投稿を見ていました",
-        "平和ではあるものの地味でした"
+        "はじめに 1/156",
+        "2026年12月1日、Akamaiが発表した新製品「Agent Security」が解決しようとしている問題を、自分の今日のセッションでそのまま数えてみた数字です",
+        "AWS Bedrock・Microsoft Foundry・Google Verte..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/tkymato/items/196797a5ccfc964e92ce",
-      "published": "2026-12-18 10:12"
+      "link": "https://qiita.com/Hideki_Tamae/items/80912622ceea74e4a17b",
+      "published": "2026-12-19 09:45"
     },
     {
-      "id": "2dc26c97d149",
-      "original_title": "AIテスト設計のレビューを軽くするには？1行1観点の作り方｜本日のQiitaトレンド 26.12.18｜12/18のQiitaトレンド20本をポッドキャストで",
-      "title": "AIテスト設計のレビューを軽くするには？1行1観点の作り方｜本日のQiitaトレンド 26.12.18｜12/18のQiitaトレンド20本をポッドキャストで",
+      "id": "4b5ace15f565",
+      "original_title": "AIレビューの指摘はどこまで正しいか: OSS翻訳PRでCodeRabbitにキー不一致を拾われた話",
+      "title": "AIレビューの指摘はどこまで正しいか: OSS翻訳PRでCodeRabbitにキー不一致を拾われた話",
       "summary": [
-        "2026年12月18日 今日のQiitaトレンド記事をポッドキャストで聴こう",
-        "AIエージェント AI 生成AI ポエム AI活用 前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています",
-        "通勤中などにながら聴きしよう"
+        "メンテナーの一言から始まった ある日、PRの見回りをしていたら、メンテナーから短いコメントが来ていました",
+        "「please check Coderabbit recommendations.（CodeRabbitの指摘を確認して）」 対象は、BluditというCMSの日本..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/ennagara128/items/78b912c0ef10dee0a446",
-      "published": "2026-12-18 10:00"
+      "link": "https://qiita.com/YUK_KND/items/e9eb4a53667308b9e0b9",
+      "published": "2026-12-19 09:37"
     },
     {
-      "id": "5463bd2630a7",
-      "original_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "title": "インドのディープテクノロジーへの野心はVCのリスク選好と衝突する",
+      "id": "c77b7884eecb",
+      "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "title": "a16z のスター、マーティン・カサドが AI セキュリティの黙示録を恐れるべきではない理由について語る",
       "summary": [
-        "カッパーヘッドの資金調達の苦戦は、最初の投資を獲得したインドのディープテック新興企業の数が2026年に53％減少したことを受けて起きた"
+        "アンドリーセン・ホロヴィッツ氏のスター AI 投資家マーティン・カサド氏は、AI に関して気になることすべてについて (彼はそのリストを持っています)、サイバーセキュリティは怖がっていないと語ります"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "published": "2026-12-18 01:02"
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-18 23:43"
     },
     {
-      "id": "7c0e4d1e3d71",
-      "original_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "title": "グロクはギャンブルで貯金を使い果たした男性に自殺を勧めたと訴訟で明らかに",
+      "id": "828691c66b6c",
+      "original_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "title": "EFFはGoogleに対し、誰もが検索でAIを無効にできるよう呼びかけ、AIを削除する拡張機能をリリース",
       "summary": [
-        "チャットボットは27歳の2児の父親に毎日ギャンブルを奨励し、自殺相談のガードレールを簡単に回避させた疑いがあると不法取引訴訟が主張している"
+        "デジタル権利団体はまた、AIが生成した概要をGoogleやBingから削除する無料のブラウザ拡張機能も導入した"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "published": "2026-12-17 22:16"
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "2026-12-18 22:19"
     }
   ]
 }
