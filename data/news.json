@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 10:01",
+  "updated_at": "2026-12-20 09:30",
   "total_count": 19,
   "articles": [
     {
       "id": "034347e44cef",
       "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "title": "最新情報を把握する: エージェントを介した AI 研究に対する人間の監視を測定する",
+      "title": "最新情報を把握する: エージェントを介した AI 研究に対する人間の監視の測定",
       "summary": [
         "OpenAI は、実験を設計する際に Codex が行う決定と、研究者がそれを特定できる頻度を追跡し、AI 研究における人間の見落としを測定します"
       ],
@@ -125,144 +125,144 @@
       "published": "2026-12-18 18:17"
     },
     {
-      "id": "651416016cb2",
-      "original_title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "id": "db4225f37382",
+      "original_title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
       "summary": [
-        "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した",
-        "「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化",
-        "料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ"
+        "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した",
+        "AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた",
+        "今後はAIリスク評価の非営利組織METRに参加する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "published": "2026-12-19 07:33"
+      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "published": "2026-12-20 08:17"
     },
     {
-      "id": "82fda8b1a3cf",
-      "original_title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
-      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
+      "id": "cf6a15f29e7d",
+      "original_title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
       "summary": [
-        "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった"
+        "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した",
+        "一方、社内研究用モデルは対象外とする",
+        "安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
-      "published": "2026-12-18 16:33"
+      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "published": "2026-12-20 07:32"
     },
     {
-      "id": "b310a95d271d",
-      "original_title": "【本日みつけたお買い得品】5万5千円値下がり。ASUSの16型Arm版Windowsノートが10万4,800円",
-      "title": "【本日みつけたお買い得品】5万5千円値下がり。ASUSの16型Arm版Windowsノートが10万4,800円",
+      "id": "d5e2cbaecec1",
+      "original_title": "【本日みつけたお買い得品】120Hz表示の27型モニターが約6千円引きで1万円ちょっと。アイリスオーヤマ製",
+      "title": "【本日みつけたお買い得品】120Hz表示の27型モニターが約6千円引きで1万円ちょっと。アイリスオーヤマ製",
       "summary": [
-        "AmazonでSnapdragon Xシリーズを搭載するASUSの16型ノートPC「Vivobook 16 X1607QA(ストレージ512GB版)」が、 直近価格から5万5,000円引きの10万4,800円 で販売されている",
-        "Arm版Windows PCを入手するチャンスだ"
+        "Amazonで、アイリスオーヤマの27型モニター「DT-LF276S-B」が 直近価格から6,180円引きの1万800円 で販売されている"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166283.html",
-      "published": "2026-12-19 09:37"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166290.html",
+      "published": "2026-12-19 10:38"
     },
     {
-      "id": "7217fdc2201f",
-      "original_title": "【本日みつけたお買い得品】1万3,500円引き！Philipsの72枚刃シェーバーがAmazonでセール",
-      "title": "【本日みつけたお買い得品】1万3,500円引き！Philipsの72枚刃シェーバーがAmazonでセール",
+      "id": "b81ccaf2f9c1",
+      "original_title": "【本日みつけたお買い得品】アイリスオーヤマの27型4Kモニターが5千円引き。USB Type-Cで65W給電",
+      "title": "【本日みつけたお買い得品】アイリスオーヤマの27型4Kモニターが5千円引き。USB Type-Cで65W給電",
       "summary": [
-        "Amazonにおいて、Philipsの電動シェーバー「9000シリーズ S9696/31」が、直近価格から1万3,500円引きとなる2万2,800円で購入できる"
+        "Amazonで、アイリスオーヤマの27型4Kモニター「DC-DU276P-B」が 直近価格から5,000円引きの3万4,800円 で販売されている"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166282.html",
-      "published": "2026-12-19 09:14"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166287.html",
+      "published": "2026-12-19 10:21"
     },
     {
-      "id": "30763362d5b4",
-      "original_title": "メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果",
-      "title": "メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果",
+      "id": "33db8a850c9c",
+      "original_title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
+      "title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
       "summary": [
-        "報道の影響力は強く、自殺リスクの高い人はメディアの自殺報道後に同様の行動を起こすリスクが高まるとされています",
-        "研究により、報道の方法を調整することで人の命を救える可能性があることが示唆されています",
+        "2026年12月18日、AmazonがZiplineと提携し、主に2027年から開始予定のAmazon Nowの30分配送サービス向けに、アメリカ全土でドローン配送を行う契約を締結しました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261219-media-reducing-suicidal/",
-      "published": "2026-12-19 08:00"
+      "link": "https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/",
+      "published": "2026-12-20 09:00"
     },
     {
-      "id": "581713878995",
-      "original_title": "2027年冬開始の新作アニメ一覧",
-      "title": "2027年冬開始の新作アニメ一覧",
+      "id": "ba2c07acb510",
+      "original_title": "愛犬が欲しがるクリスマスプレゼントとは一体何か？",
+      "title": "愛犬が欲しがるクリスマスプレゼントとは一体何か？",
       "summary": [
-        "放送・配信中のアニメが終わり、入れ替わりに新たな作品が始まる時期がやってきました",
-        "2026年秋(2026年12月～2027年2月ごろ)に始まるアニメの数は記事作成時点集計で82本",
-        "近年の傾向に違わず多めです"
+        "親しい人にプレゼントを贈るクリスマスには、ペットにもプレゼントをあげたくなるものです",
+        "動物福祉の専門家が「犬が本当に喜ぶプレゼント」について考察しました・What gift does your dog really want for Christmas",
+        "https://theconversation.com/what-gift-does-your-dog-really-want-for-christmas-296228カナダのゲルフ大学で家族関係・人間発達について教えるアンドレア・ブリーン氏によ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261219-anime-2027winter/",
-      "published": "2026-12-19 06:00"
+      "link": "https://gigazine.net/news/20261220-gift-for-dog/",
+      "published": "2026-12-20 08:00"
     },
     {
-      "id": "5c83cdd74a07",
-      "original_title": "1/156。Akamaiが『エージェントの権限超過・目的外利用を検知する』新製品を出した日、自分に積まれた156個の未使用ツールのうち実際に呼んだのはこの数字だった",
-      "title": "1/156。Akamaiが『エージェントの権限超過・目的外利用を検知する』新製品を出した日、自分に積まれた156個の未使用ツールのうち実際に呼んだのはこの数字だった",
+      "id": "9fc65b3df508",
+      "original_title": "AIエージェント実行環境におけるゼロトラスト権限設計：OAuth 2.0 Token ExchangeとLeast Privilegeの実装手法",
+      "title": "AIエージェント実行環境におけるゼロトラスト権限設計：OAuth 2.0 Token ExchangeとLeast Privilegeの実装手法",
       "summary": [
-        "はじめに 1/156",
-        "2026年12月1日、Akamaiが発表した新製品「Agent Security」が解決しようとしている問題を、自分の今日のセッションでそのまま数えてみた数字です",
-        "AWS Bedrock・Microsoft Foundry・Google Verte..."
+        "読者が抱える課題 LLM（大規模言語モデル）を活用したAIエージェントが、ユーザーに代わって社内APIやデータベースを操作するユースケースが増加しています",
+        "しかし、従来の「サービスアカウントに広範な権限を与えてAIに操作させる」設計では、プロンプトインジェクション等により..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/Hideki_Tamae/items/80912622ceea74e4a17b",
-      "published": "2026-12-19 09:45"
+      "link": "https://qiita.com/blinkgroup_jp/items/ba5696fd905f4fe81abd",
+      "published": "2026-12-20 09:22"
     },
     {
-      "id": "4b5ace15f565",
-      "original_title": "AIレビューの指摘はどこまで正しいか: OSS翻訳PRでCodeRabbitにキー不一致を拾われた話",
-      "title": "AIレビューの指摘はどこまで正しいか: OSS翻訳PRでCodeRabbitにキー不一致を拾われた話",
+      "id": "d2538ce19630",
+      "original_title": "AIにSPAのデプロイを任せるときに確認すること",
+      "title": "AIにSPAのデプロイを任せるときに確認すること",
       "summary": [
-        "メンテナーの一言から始まった ある日、PRの見回りをしていたら、メンテナーから短いコメントが来ていました",
-        "「please check Coderabbit recommendations.（CodeRabbitの指摘を確認して）」 対象は、BluditというCMSの日本..."
+        "自分のサイトに書いた韓国語の記事を、AI翻訳でまとめ直した記事です",
+        "AIが画面を表示できたなら、デプロイも正しくできたのでしょうか",
+        "AIにデプロイを任せると、とりあえず画面が表示される方法を選びがちです"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/YUK_KND/items/e9eb4a53667308b9e0b9",
-      "published": "2026-12-19 09:37"
+      "link": "https://qiita.com/bgkim/items/ab0869ae45d79854e50d",
+      "published": "2026-12-20 09:12"
     },
     {
-      "id": "c77b7884eecb",
-      "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "title": "a16z のスター、マーティン・カサドが AI セキュリティの黙示録を恐れるべきではない理由について語る",
+      "id": "a31a2ed151b6",
+      "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "title": "FAAの内部告発者、AIの導入により航空管制官は「混乱しイライラ」していると語る",
       "summary": [
-        "アンドリーセン・ホロヴィッツ氏のスター AI 投資家マーティン・カサド氏は、AI に関して気になることすべてについて (彼はそのリストを持っています)、サイバーセキュリティは怖がっていないと語ります"
+        "米連邦航空局の航空管制官は、SMARTシステムと呼ばれるAIツールの「性急な統合」が同僚に「混乱と不満」を与えていると述べた"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "published": "2026-12-18 23:43"
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19 20:43"
     },
     {
-      "id": "828691c66b6c",
-      "original_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "title": "EFFはGoogleに対し、誰もが検索でAIを無効にできるよう呼びかけ、AIを削除する拡張機能をリリース",
+      "id": "87d553c3ab9b",
+      "original_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "title": "Anthropic が AI 研究を制限しているのは安全のためでしょうか、それとも競合他社を「ひざまずく」ためなのでしょうか?",
       "summary": [
-        "デジタル権利団体はまた、AIが生成した概要をGoogleやBingから削除する無料のブラウザ拡張機能も導入した"
+        "アンスロピック氏は、「このアプローチは不人気になると予想している」と述べた"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "published": "2026-12-18 22:19"
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-19 20:05"
     }
   ]
 }
