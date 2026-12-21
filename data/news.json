@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 09:30",
+  "updated_at": "2026-12-21 09:55",
   "total_count": 19,
   "articles": [
     {
@@ -125,144 +125,144 @@
       "published": "2026-12-18 18:17"
     },
     {
-      "id": "db4225f37382",
-      "original_title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
-      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "id": "eec4a240ba3e",
+      "original_title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
+      "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
       "summary": [
-        "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した",
-        "AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた",
-        "今後はAIリスク評価の非営利組織METRに参加する"
+        "Metaは、ローカルで動作するオープンウェイトのAIモデル「Muse Glimmer 1.5」を公開した",
+        "300億パラメータで動画入力や約105万トークンのコンテキストに対応し、400億未満の同種モデルで性能首位を獲得",
+        "4ビット量子化版や推論エンジンも用意し、Apache 2.0で商用利用もできる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-      "published": "2026-12-20 08:17"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+      "published": "2026-12-21 08:29"
     },
     {
-      "id": "cf6a15f29e7d",
-      "original_title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+      "id": "a2b103c1f02c",
+      "original_title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
+      "title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
       "summary": [
-        "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した",
-        "一方、社内研究用モデルは対象外とする",
-        "安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている"
+        "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか",
+        "30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-      "published": "2026-12-20 07:32"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+      "published": "2026-12-21 08:00"
     },
     {
-      "id": "d5e2cbaecec1",
-      "original_title": "【本日みつけたお買い得品】120Hz表示の27型モニターが約6千円引きで1万円ちょっと。アイリスオーヤマ製",
-      "title": "【本日みつけたお買い得品】120Hz表示の27型モニターが約6千円引きで1万円ちょっと。アイリスオーヤマ製",
+      "id": "2bc363fb0df0",
+      "original_title": "【本日みつけたお買い得品】RAID対応の4ベイHDDケースがAmazonで6,603円引きに",
+      "title": "【本日みつけたお買い得品】RAID対応の4ベイHDDケースがAmazonで6,603円引きに",
       "summary": [
-        "Amazonで、アイリスオーヤマの27型モニター「DT-LF276S-B」が 直近価格から6,180円引きの1万800円 で販売されている"
+        "Amazonにおいて、外付けHDDケースのORICO「9848RU3」が 直近価格から6,603円引きで、1万7,996円 にて購入可能だ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166290.html",
-      "published": "2026-12-19 10:38"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166374.html",
+      "published": "2026-12-21 09:45"
     },
     {
-      "id": "b81ccaf2f9c1",
-      "original_title": "【本日みつけたお買い得品】アイリスオーヤマの27型4Kモニターが5千円引き。USB Type-Cで65W給電",
-      "title": "【本日みつけたお買い得品】アイリスオーヤマの27型4Kモニターが5千円引き。USB Type-Cで65W給電",
+      "id": "9565d7fcd6b7",
+      "original_title": "【本日みつけたお買い得品】約5万円オフ！990gのスナドラX2搭載ノートが特大セール",
+      "title": "【本日みつけたお買い得品】約5万円オフ！990gのスナドラX2搭載ノートが特大セール",
       "summary": [
-        "Amazonで、アイリスオーヤマの27型4Kモニター「DC-DU276P-B」が 直近価格から5,000円引きの3万4,800円 で販売されている"
+        "Amazonにおいて、14型ノートPCのASUS「Zenbook SORA 14」が 直近価格から5万100円引きで、29万9,700円 にて購入できる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166287.html",
-      "published": "2026-12-19 10:21"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166368.html",
+      "published": "2026-12-21 09:35"
     },
     {
-      "id": "33db8a850c9c",
-      "original_title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
-      "title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
+      "id": "2b1bd33499e2",
+      "original_title": "AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性",
+      "title": "AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性",
       "summary": [
-        "2026年12月18日、AmazonがZiplineと提携し、主に2027年から開始予定のAmazon Nowの30分配送サービス向けに、アメリカ全土でドローン配送を行う契約を締結しました",
+        "AIは与えられた問題を素早く解決する能力に優れていますが、多くの問題において最も難しいのは「何を解決すべきか」を見極めることです",
+        "AIの教育や研究に取り組むfast.aiの共同創設者であるレイチェル・トーマス氏が、50年以上にわたる問題解決の研究成果とAIの開発方針が矛盾していると指摘しています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/",
-      "published": "2026-12-20 09:00"
+      "link": "https://gigazine.net/news/20261221-problem-finding/",
+      "published": "2026-12-21 08:00"
     },
     {
-      "id": "ba2c07acb510",
-      "original_title": "愛犬が欲しがるクリスマスプレゼントとは一体何か？",
-      "title": "愛犬が欲しがるクリスマスプレゼントとは一体何か？",
+      "id": "eb798bf59302",
+      "original_title": "Matrixにおける暗号化の仕組み",
+      "title": "Matrixにおける暗号化の仕組み",
       "summary": [
-        "親しい人にプレゼントを贈るクリスマスには、ペットにもプレゼントをあげたくなるものです",
-        "動物福祉の専門家が「犬が本当に喜ぶプレゼント」について考察しました・What gift does your dog really want for Christmas",
-        "https://theconversation.com/what-gift-does-your-dog-really-want-for-christmas-296228カナダのゲルフ大学で家族関係・人間発達について教えるアンドレア・ブリーン氏によ"
+        "Matrix Conference 2026においてElementの暗号チームが、Matrixにおけるエンドツーエンド暗号化の根幹をなす「Megolm」アルゴリズムおよび「Olm」チャネルの仕組みについて解説を行いました",
+        "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261220-gift-for-dog/",
-      "published": "2026-12-20 08:00"
+      "link": "https://gigazine.net/news/20261221-encryption-in-matrix/",
+      "published": "2026-12-21 07:00"
     },
     {
-      "id": "9fc65b3df508",
-      "original_title": "AIエージェント実行環境におけるゼロトラスト権限設計：OAuth 2.0 Token ExchangeとLeast Privilegeの実装手法",
-      "title": "AIエージェント実行環境におけるゼロトラスト権限設計：OAuth 2.0 Token ExchangeとLeast Privilegeの実装手法",
+      "id": "357dbe2e5b76",
+      "original_title": "plunkerで liquidfun その17",
+      "title": "plunkerで liquidfun その17",
       "summary": [
-        "読者が抱える課題 LLM（大規模言語モデル）を活用したAIエージェントが、ユーザーに代わって社内APIやデータベースを操作するユースケースが増加しています",
-        "しかし、従来の「サービスアカウントに広範な権限を与えてAIに操作させる」設計では、プロンプトインジェクション等により..."
+        "概要 plunkerで liquidfunやってみた",
+        "AIに、聞いてみた",
+        "空気清浄機 写真 サンプルコード var world = null; var FPS = 1000 / 60; var GRAVITY = 1.5; // 空気の浮遊感を出すため重力を弱..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/blinkgroup_jp/items/ba5696fd905f4fe81abd",
-      "published": "2026-12-20 09:22"
+      "link": "https://qiita.com/ohisama@github/items/b07a445218acdd2e74bb",
+      "published": "2026-12-21 09:54"
     },
     {
-      "id": "d2538ce19630",
-      "original_title": "AIにSPAのデプロイを任せるときに確認すること",
-      "title": "AIにSPAのデプロイを任せるときに確認すること",
+      "id": "b6e9249e1cf1",
+      "original_title": "AIエージェントを「操作する道具」ではなく「育てるパートナー」として使ったら、開発がちょっと楽になった",
+      "title": "AIエージェントを「操作する道具」ではなく「育てるパートナー」として使ったら、開発がちょっと楽になった",
       "summary": [
-        "自分のサイトに書いた韓国語の記事を、AI翻訳でまとめ直した記事です",
-        "AIが画面を表示できたなら、デプロイも正しくできたのでしょうか",
-        "AIにデプロイを任せると、とりあえず画面が表示される方法を選びがちです"
+        "最近、AIエージェントの使い方で一番効いたのは、プロンプトを上手くすることではありませんでした",
+        "「操作するソフトウェア」ではなく「一緒に生活リズムを整えるパートナー」として扱う、という設計の切り替えでした",
+        "iPhoneが「電話」と言い切って売られたように、AIエージェン..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/bgkim/items/ab0869ae45d79854e50d",
-      "published": "2026-12-20 09:12"
+      "link": "https://qiita.com/hyskhppp/items/bb4b9a844a2fb819ccae",
+      "published": "2026-12-21 09:52"
     },
     {
-      "id": "a31a2ed151b6",
-      "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "title": "FAAの内部告発者、AIの導入により航空管制官は「混乱しイライラ」していると語る",
+      "id": "a262c87ed167",
+      "original_title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "title": "『デューン』監督「この映画にはAIは登場しない」",
       "summary": [
-        "米連邦航空局の航空管制官は、SMARTシステムと呼ばれるAIツールの「性急な統合」が同僚に「混乱と不満」を与えていると述べた"
+        "「それが人間の創造性を置き換えるなら、問題が生じます"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "published": "2026-12-19 20:43"
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published": "2026-12-20 21:48"
     },
     {
-      "id": "87d553c3ab9b",
-      "original_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "title": "Anthropic が AI 研究を制限しているのは安全のためでしょうか、それとも競合他社を「ひざまずく」ためなのでしょうか?",
+      "id": "bd93874b04fb",
+      "original_title": "US Senate passes new chip export controls",
+      "title": "米国上院、新たなチップ輸出規制を可決",
       "summary": [
-        "アンスロピック氏は、「このアプローチは不人気になると予想している」と述べた"
+        "下院は月曜日にこの法案を審議する可能性がある"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "published": "2026-12-19 20:05"
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published": "2026-12-20 21:05"
     }
   ]
 }
