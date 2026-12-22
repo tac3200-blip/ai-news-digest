@@ -1,53 +1,66 @@
 {
-  "updated_at": "2026-12-21 09:55",
+  "updated_at": "2026-12-22 12:01",
   "total_count": 19,
   "articles": [
     {
-      "id": "034347e44cef",
-      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "title": "最新情報を把握する: エージェントを介した AI 研究に対する人間の監視の測定",
+      "id": "1c2f47c21af7",
+      "original_title": "Introducing OpenAI Voyager",
+      "title": "OpenAI Voyager の紹介",
       "summary": [
-        "OpenAI は、実験を設計する際に Codex が行う決定と、研究者がそれを特定できる頻度を追跡し、AI 研究における人間の見落としを測定します"
+        "OpenAI Voyager は、企業や研究者が AI 機能の次の大きな飛躍にアクセスして、長年の問題を解決し、以前は不可能だった成果を達成できるようにする新しいプログラムです"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "published": "2026-12-18 11:30"
+      "link": "https://openai.com/index/voyager",
+      "published": "2026-12-21 14:00"
     },
     {
-      "id": "e6153d4bf78e",
-      "original_title": "How we built Intelligent UI in ChatGPT",
-      "title": "ChatGPT でインテリジェント UI を構築した方法",
+      "id": "ea5ee59ea61f",
+      "original_title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "title": "GPT-Ada は物理学者が数十年来の問題を解決するのに役立ちます",
       "summary": [
-        "OpenAI が新しい応答形式、サーバー側コンパイラー、クライアント ランタイム、プラットフォーム ネイティブ レンダラーを使用して、ChatGPT でインテリジェント UI を構築した方法を学びましょう"
+        "2 つのプレプリントで、物理学者は GPT-Ada がどのようにして加速する宇宙をモデル化し、リアルタイムでの標準モデルのシミュレーションに近づくのに役立ったかについて説明しています"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published": "2026-12-18 08:00"
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "published": "2026-12-21 06:00"
     },
     {
-      "id": "371461854abc",
-      "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "title": "全二重ビデオを備えた GPT-Live-1.2 の紹介",
+      "id": "d7fe8e5c449a",
+      "original_title": "The next generation of game development",
+      "title": "次世代のゲーム開発",
       "summary": [
-        "GPT-Live-1.2 は、ChatGPT と OpenAI API に全二重ビデオをもたらします",
-        "リアルタイムであなたに耳を傾け、応答しながら、あなたが何を共有しているかを確認できます"
+        "OpenAI は GPT-Ada を使用して、2 週間で 2 つのゲームを構築しました",
+        "私たちは映画製作者たちと CRITTERZ を適応させ、Bite Size Town をゼロから構築しました"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published": "2026-12-18 08:00"
+      "link": "https://openai.com/index/next-generation-game-development",
+      "published": "2026-12-21 05:44"
+    },
+    {
+      "id": "daa1f07ce2fa",
+      "original_title": "70 of our most helpful tips and prompts of 2026",
+      "title": "2026 年に最も役立つ 70 のヒントとヒント",
+      "summary": [
+        "ここでは、Gemini、Gemini Notebook、検索の AI モード、Google フォトなどに関する 2026 年の Google の最も役立つ AI ヒントとプロンプト 70 を紹介します"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "published": "2026-12-21 16:00"
     },
     {
       "id": "9d3b64f81be0",
       "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "title": "Google の 2026 年を振り返る: エージェント時代の研究のブレークスルー",
       "summary": [
-        "人々の働き方、作成方法、問題解決の方法を変革した Google の 1 年間の進歩を振り返ってください"
+        "人々の働き方、創造方法、問題解決の方法を変革した Google の 1 年間の進歩を振り返ってください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -69,200 +82,186 @@
       "published": "2026-12-17 17:00"
     },
     {
-      "id": "161e5db57f61",
-      "original_title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "title": "iOS 上の新しい Google Finance アプリを試して、リアルタイムの市場データと即時の分析情報を入手してください。",
+      "id": "d391db98aacc",
+      "original_title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "title": "Amazon Bedrock AgentCore 評価でのデータセット生成を使用して人間の専門家と LLM 審査員を調整する",
       "summary": [
-        ""
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "published": "2026-12-17 17:00"
-    },
-    {
-      "id": "5037558b8f5e",
-      "original_title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "title": "Amazon Bedrock での GLM 5.4 の紹介",
-      "summary": [
-        "Z.ai の最新フラッグシップモデルである GLM 5.4 が Amazon Bedrock で入手できるようになりました",
-        "この新しいモデルは GLM 5 ファミリに基づいて構築されており、コーディングと複数ステップの推論タスクに特に焦点を当てて設計されています",
-        "マネージドペイペイでご利用いただけるようになりました"
+        "LLM-as-a-judge (LLMaaJ) は、大規模言語モデル (LLM) を使用して、非決定論的システムによって行われた応答またはアクションをレビューし、採点します",
+        "LLMaaJ では、純粋に決定論的ではなく、理解などの推論が必要な評価が可能になります"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-      "published": "2026-12-18 19:10"
+      "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "published": "2026-12-21 21:20"
     },
     {
-      "id": "7a85545beedd",
-      "original_title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-      "title": "Amazon SageMaker AI 推論の推奨事項で数値目標を設定する",
+      "id": "189e26ddaf5d",
+      "original_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "title": "AWS での Claude Opus 5.6 および Claude Sonnet 5.6 の導入",
       "summary": [
-        "通常、本番環境の生成 AI ワークロードには、応答の 90% に対するレイテンシー制限、ピーク時の最小スループット、または 100 万トークンあたりのコスト上限など、特定の要件があります",
-        "Amazon SageMaker AI 推論の推奨事項はすでにベンチマークされています"
+        "本日、Amazon Bedrock 上の Claude Opus 5.6 と Claude Sonnet 5.6 および AWS 上の Claude Platform を発表します",
+        "Claude Opus 5.6 は、複雑なコーディングや専門的な作業向けの最もインテリジェントな Opus モデルです",
+        "Claude Sonnet 5.6 はコーディングのステップアップです"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-      "published": "2026-12-18 18:44"
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "published": "2026-12-21 19:58"
     },
     {
-      "id": "d20424a2e430",
-      "original_title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "title": "AI エージェントのコストを理解する: Amazon Bedrock AgentCore によるエージェントレベルのコストの可視化",
+      "id": "53da73103ce1",
+      "original_title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "title": "SnapLogic と Amazon Bedrock AgentCore を使用したレガシー ETL の移行",
       "summary": [
-        "AI エージェントの拡張における次のフロンティアは、AI エージェントの能力を高めるだけでなく、その経済性を予測可能にすることです",
-        "AWS re:Invent 2026 で、AWS CEO のマット ガーマン氏は、コストの暴走に対する懸念により、顧客が有望なエージェントをどのように配置するかを強調しました"
+        "多くの企業は今でも、Informatica PowerCenter や IBM DataStage などのプラットフォーム上で何千もの統合ワークフローを実行しています",
+        "これらのプラットフォームは、クラウドネイティブ アーキテクチャや AI-d 向けではなく、オンプレミス データ センターとスケジュールされたバッチ ジョブ向けに構築されました"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-      "published": "2026-12-18 18:17"
+      "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "published": "2026-12-21 19:48"
     },
     {
-      "id": "eec4a240ba3e",
-      "original_title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
-      "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
+      "id": "8aea16dbb14c",
+      "original_title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
+      "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
       "summary": [
-        "Metaは、ローカルで動作するオープンウェイトのAIモデル「Muse Glimmer 1.5」を公開した",
-        "300億パラメータで動画入力や約105万トークンのコンテキストに対応し、400億未満の同種モデルで性能首位を獲得",
-        "4ビット量子化版や推論エンジンも用意し、Apache 2.0で商用利用もできる"
+        "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
-      "published": "2026-12-21 08:29"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+      "published": "2026-12-22 11:28"
     },
     {
-      "id": "a2b103c1f02c",
-      "original_title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
-      "title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
+      "id": "aa1a3677b425",
+      "original_title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+      "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
       "summary": [
-        "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか",
-        "30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する"
+        "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした",
+        "推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
-      "published": "2026-12-21 08:00"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+      "published": "2026-12-22 11:28"
     },
     {
-      "id": "2bc363fb0df0",
-      "original_title": "【本日みつけたお買い得品】RAID対応の4ベイHDDケースがAmazonで6,603円引きに",
-      "title": "【本日みつけたお買い得品】RAID対応の4ベイHDDケースがAmazonで6,603円引きに",
+      "id": "5300e656b804",
+      "original_title": "SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化",
+      "title": "SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化",
       "summary": [
-        "Amazonにおいて、外付けHDDケースのORICO「9848RU3」が 直近価格から6,603円引きで、1万7,996円 にて購入可能だ"
+        "東芝は12月18日、東芝情報機器フィリピン社(TIP)のSSD生産事業をキオクシアに譲渡すると発表した",
+        "事業を引き継ぐ新会社を設立し、その全株式を譲渡する",
+        "譲渡完了は2027年11月を予定する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166374.html",
-      "published": "2026-12-21 09:45"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2166799.html",
+      "published": "2026-12-22 11:50"
     },
     {
-      "id": "9565d7fcd6b7",
-      "original_title": "【本日みつけたお買い得品】約5万円オフ！990gのスナドラX2搭載ノートが特大セール",
-      "title": "【本日みつけたお買い得品】約5万円オフ！990gのスナドラX2搭載ノートが特大セール",
+      "id": "0e4a2431627c",
+      "original_title": "【本日みつけたお買い得品】松屋の全部盛り30食セットが約7千円引きの半額以下でオトク！AmazonクリスマスSale",
+      "title": "【本日みつけたお買い得品】松屋の全部盛り30食セットが約7千円引きの半額以下でオトク！AmazonクリスマスSale",
       "summary": [
-        "Amazonにおいて、14型ノートPCのASUS「Zenbook SORA 14」が 直近価格から5万100円引きで、29万9,700円 にて購入できる"
+        "Amazonでは12月17日から23日までクリスマスSaleを開催中だ",
+        "セールでは、松屋の冷凍食品の詰め合わせ「松屋の定番 全部盛りセット 牛豚カレーセット 3種30食」が、 直近価格から7,480円引きの6,280円 で販売中だ",
+        "1食あたりの価格は約209円となる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166368.html",
-      "published": "2026-12-21 09:35"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166796.html",
+      "published": "2026-12-22 11:37"
     },
     {
-      "id": "2b1bd33499e2",
-      "original_title": "AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性",
-      "title": "AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性",
+      "id": "921878f6d85f",
+      "original_title": "AIエージェントプラットフォーム「Google Antigravity」のスマホアプリがAndroidとiOS向けに登場",
+      "title": "AIエージェントプラットフォーム「Google Antigravity」のスマホアプリがAndroidとiOS向けに登場",
       "summary": [
-        "AIは与えられた問題を素早く解決する能力に優れていますが、多くの問題において最も難しいのは「何を解決すべきか」を見極めることです",
-        "AIの教育や研究に取り組むfast.aiの共同創設者であるレイチェル・トーマス氏が、50年以上にわたる問題解決の研究成果とAIの開発方針が矛盾していると指摘しています",
+        "AIでソフトウェアの開発を行うためのプラットフォーム「Google Antigravity」のモバイル向けアプリが登場しました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261221-problem-finding/",
-      "published": "2026-12-21 08:00"
+      "link": "https://gigazine.net/news/20261222-google-anticravity-mobile/",
+      "published": "2026-12-22 11:31"
     },
     {
-      "id": "eb798bf59302",
-      "original_title": "Matrixにおける暗号化の仕組み",
-      "title": "Matrixにおける暗号化の仕組み",
+      "id": "789732773494",
+      "original_title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
+      "title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
       "summary": [
-        "Matrix Conference 2026においてElementの暗号チームが、Matrixにおけるエンドツーエンド暗号化の根幹をなす「Megolm」アルゴリズムおよび「Olm」チャネルの仕組みについて解説を行いました",
-        "続きを読む..."
+        "ChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成できますが、文書を作るたびにデザインが変わってしまったり、ちょっとした修正のためにAIに何度も指示を出す必要があったりします",
+        "有限会社テクノスタイルが開発したWindows向けの文書作成ソフト「StyleDocx(スタイルドックス)」を使えば、普段使っている生成AIで作成する文書の体裁を統一できるだけでなく、HTMLやCSSの知識がなくても文書の編集やデザインの変更が可能です",
+        "117種類のデザインパーツと168通りのテ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261221-encryption-in-matrix/",
-      "published": "2026-12-21 07:00"
+      "link": "https://gigazine.net/news/20261222-styledocx/",
+      "published": "2026-12-22 09:00"
     },
     {
-      "id": "357dbe2e5b76",
-      "original_title": "plunkerで liquidfun その17",
-      "title": "plunkerで liquidfun その17",
+      "id": "98d38d837a5d",
+      "original_title": "AI時代のオブザーバビリティのトレンドを把握しよう - 2026年調査レポートを読む",
+      "title": "AI時代のオブザーバビリティのトレンドを把握しよう - 2026年調査レポートを読む",
       "summary": [
-        "概要 plunkerで liquidfunやってみた",
-        "AIに、聞いてみた",
-        "空気清浄機 写真 サンプルコード var world = null; var FPS = 1000 / 60; var GRAVITY = 1.5; // 空気の浮遊感を出すため重力を弱..."
+        "New Relicが公開した2026年オブザーバビリティ予測レポートから、導入動機の傾向、AIによるインシデント対応、ROIに関する調査結果について紹介します",
+        "はじめに オブザーバビリティ予測レポートとは、New Relicが調査機関（Enterprise Techno..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/ohisama@github/items/b07a445218acdd2e74bb",
-      "published": "2026-12-21 09:54"
+      "link": "https://qiita.com/kobadain/items/67bb5826c4438cfbd4af",
+      "published": "2026-12-22 11:53"
     },
     {
-      "id": "b6e9249e1cf1",
-      "original_title": "AIエージェントを「操作する道具」ではなく「育てるパートナー」として使ったら、開発がちょっと楽になった",
-      "title": "AIエージェントを「操作する道具」ではなく「育てるパートナー」として使ったら、開発がちょっと楽になった",
+      "id": "07eccc1e1d09",
+      "original_title": "How AI statistical process control (SPC) catches viscosity and salt-level drift in industrial food kettles",
+      "title": "AI 統計的プロセス制御 (SPC) が業務用食品ケトルの粘度と塩分レベルのドリフトをどのように捉えるか",
       "summary": [
-        "最近、AIエージェントの使い方で一番効いたのは、プロンプトを上手くすることではありませんでした",
-        "「操作するソフトウェア」ではなく「一緒に生活リズムを整えるパートナー」として扱う、という設計の切り替えでした",
-        "iPhoneが「電話」と言い切って売られたように、AIエージェン..."
+        "AI 統計的プロセス制御 (SPC) は、スチームジャケット内の見掛け粘度と塩化ナトリウムの段階的なマルチバッチドリフトを捕捉します"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/hyskhppp/items/bb4b9a844a2fb819ccae",
-      "published": "2026-12-21 09:52"
+      "link": "https://qiita.com/wanshanqiu/items/bcab38386efc3999e5f7",
+      "published": "2026-12-22 11:51"
     },
     {
-      "id": "a262c87ed167",
-      "original_title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "title": "『デューン』監督「この映画にはAIは登場しない」",
+      "id": "be7e7d3b7e84",
+      "original_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "title": "Microsoft CEO、AI研究所がサイバーセキュリティ危機を引き起こし、それを利用して金儲けしていると非難",
       "summary": [
-        "「それが人間の創造性を置き換えるなら、問題が生じます"
+        "サティア・ナデラ氏は日曜の個人ブログのエッセイで、AI研究所に対し、この状況を作り出しただけでなく、自らが招いた危機を利用して利益を得ていると戒めた"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "published": "2026-12-20 21:48"
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "published": "2026-12-21 21:55"
     },
     {
-      "id": "bd93874b04fb",
-      "original_title": "US Senate passes new chip export controls",
-      "title": "米国上院、新たなチップ輸出規制を可決",
+      "id": "47926d7cf2c8",
+      "original_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "title": "OpenAI、サイバーセキュリティ専門家向けモデルの制限を緩和",
       "summary": [
-        "下院は月曜日にこの法案を審議する可能性がある"
+        "企業からの苦情に直面して、OpenAI は、防御側がシステムに迅速にパッチを適用できるように設計された新しいサイバーセキュリティ モデルをリリースしました"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "published": "2026-12-20 21:05"
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "published": "2026-12-21 21:35"
     }
   ]
 }
