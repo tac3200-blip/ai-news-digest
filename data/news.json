@@ -1,46 +1,47 @@
 {
-  "updated_at": "2026-12-22 12:01",
+  "updated_at": "2026-12-23 10:58",
   "total_count": 19,
   "articles": [
     {
-      "id": "1c2f47c21af7",
-      "original_title": "Introducing OpenAI Voyager",
-      "title": "OpenAI Voyager の紹介",
+      "id": "668e4d0ff3c4",
+      "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title": "金融サービス向けの新しい ChatGPT は GPT-6.3 Astra でよりスマートになります",
       "summary": [
-        "OpenAI Voyager は、企業や研究者が AI 機能の次の大きな飛躍にアクセスして、長年の問題を解決し、以前は不可能だった成果を達成できるようにする新しいプログラムです"
+        "GPT-6.3 Astra を使用して金融サービス向けの新しい ChatGPT を探索してください: より強力な財務推論、改善された財務検索、企業スクリーニング ツール、および拡張された財務データ"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/voyager",
-      "published": "2026-12-21 14:00"
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22 19:00"
     },
     {
-      "id": "ea5ee59ea61f",
-      "original_title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "title": "GPT-Ada は物理学者が数十年来の問題を解決するのに役立ちます",
+      "id": "88701c462d78",
+      "original_title": "An update on OpenAI’s approach to safety cases",
+      "title": "安全性に関する OpenAI のアプローチに関する最新情報",
       "summary": [
-        "2 つのプレプリントで、物理学者は GPT-Ada がどのようにして加速する宇宙をモデル化し、リアルタイムでの標準モデルのシミュレーションに近づくのに役立ったかについて説明しています"
+        "OpenAI は安全ケースを使用して、トレーニング実行をいつ開始または一時停止するかを決定します",
+        "チームが連携、封じ込め、モニタリングをどのように評価するかについて説明します"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/gpt-ada-physics",
-      "published": "2026-12-21 06:00"
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22 12:00"
     },
     {
-      "id": "d7fe8e5c449a",
-      "original_title": "The next generation of game development",
-      "title": "次世代のゲーム開発",
+      "id": "e678ff891217",
+      "original_title": "Opening an OpenAI Office in Canada",
+      "title": "カナダにOpenAIオフィスを開設",
       "summary": [
-        "OpenAI は GPT-Ada を使用して、2 週間で 2 つのゲームを構築しました",
-        "私たちは映画製作者たちと CRITTERZ を適応させ、Bite Size Town をゼロから構築しました"
+        "OpenAI はトロントにオフィスを開設し、現地で雇用を行っています",
+        "カナダ企業が AI を使用して在庫を管理し、財務書類を確認する方法をご覧ください"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/next-generation-game-development",
-      "published": "2026-12-21 05:44"
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published": "2026-12-22 00:00"
     },
     {
       "id": "daa1f07ce2fa",
@@ -82,186 +83,193 @@
       "published": "2026-12-17 17:00"
     },
     {
-      "id": "d391db98aacc",
-      "original_title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "title": "Amazon Bedrock AgentCore 評価でのデータセット生成を使用して人間の専門家と LLM 審査員を調整する",
+      "id": "4fafa21da164",
+      "original_title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "title": "Zuora がエージェント最適化ループを終了: Amazon Bedrock AgentCore と Amazon SageMaker AI を使用してエージェント RL の本番トレースを回す",
       "summary": [
-        "LLM-as-a-judge (LLMaaJ) は、大規模言語モデル (LLM) を使用して、非決定論的システムによって行われた応答またはアクションをレビューし、採点します",
-        "LLMaaJ では、純粋に決定論的ではなく、理解などの推論が必要な評価が可能になります"
+        "Zuora のオンコール エンジニアは、数千の顧客テナントにわたるテレメトリ異常のトリアージを支援する AI エージェントに依存しているため、エージェントによるインシデントのリコールが最も重要です",
+        "Zuora は、本番環境で Claude Sonnet 4.5 を使用してこのエージェントを強化しました",
+        "Zuora は、"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-      "published": "2026-12-21 21:20"
+      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "published": "2026-12-22 23:26"
     },
     {
-      "id": "189e26ddaf5d",
-      "original_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "title": "AWS での Claude Opus 5.6 および Claude Sonnet 5.6 の導入",
+      "id": "289353d8b2b3",
+      "original_title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "title": "キーワードから意図まで: Nice One が Amazon Bedrock で AI を活用したアラビア語商品検索をどのように構築したか",
       "summary": [
-        "本日、Amazon Bedrock 上の Claude Opus 5.6 と Claude Sonnet 5.6 および AWS 上の Claude Platform を発表します",
-        "Claude Opus 5.6 は、複雑なコーディングや専門的な作業向けの最もインテリジェントな Opus モデルです",
-        "Claude Sonnet 5.6 はコーディングのステップアップです"
+        "顧客は美容およびパーソナルケアのアプリを開くときに、「乾燥肌に何か」や「妹へのギフトセット」などのクエリを入力します",
+        "彼らは適切な製品が数秒で見つかることを期待しています",
+        "Nice One にとって、この期待に大規模に応えることは、キーを交換することを意味しました"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "published": "2026-12-21 19:58"
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "published": "2026-12-22 23:03"
     },
     {
-      "id": "53da73103ce1",
-      "original_title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "title": "SnapLogic と Amazon Bedrock AgentCore を使用したレガシー ETL の移行",
+      "id": "53fc17364abd",
+      "original_title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "title": "Amazon Bedrock でセマンティック キャッシュを使用して自己修正型 Text-to-SQL エージェントを構築する",
       "summary": [
-        "多くの企業は今でも、Informatica PowerCenter や IBM DataStage などのプラットフォーム上で何千もの統合ワークフローを実行しています",
-        "これらのプラットフォームは、クラウドネイティブ アーキテクチャや AI-d 向けではなく、オンプレミス データ センターとスケジュールされたバッチ ジョブ向けに構築されました"
+        "Text-to-SQL には生産上のギャップがあります",
+        "実行前のクエリの検証、エラーからの回復、繰り返される質問のキャッシュなど、優れた自然言語から SQL へのシステムが行うべきことを説明するブログ投稿には事欠きません",
+        "ただし、デプロイ可能な参照を見つけてください"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-      "published": "2026-12-21 19:48"
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "published": "2026-12-22 22:45"
     },
     {
-      "id": "8aea16dbb14c",
-      "original_title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
-      "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
+      "id": "89fad7bc8e28",
+      "original_title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+      "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
       "summary": [
-        "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ"
+        "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた",
+        "成果に払うのか、使った分だけ払うのか",
+        "ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
-      "published": "2026-12-22 11:28"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+      "published": "2026-12-23 09:00"
     },
     {
-      "id": "aa1a3677b425",
-      "original_title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
-      "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+      "id": "cf4767c3fc85",
+      "original_title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+      "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
       "summary": [
-        "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした",
-        "推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという"
+        "Databricksのイベントに楽天、みずほのキーパーソンが登壇",
+        "AI向けデータ基盤構築の全貌を語った"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
-      "published": "2026-12-22 11:28"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+      "published": "2026-12-23 09:00"
     },
     {
-      "id": "5300e656b804",
-      "original_title": "SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化",
-      "title": "SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化",
+      "id": "462a9b8a8ee8",
+      "original_title": "10万円切りで5K/72HzとWQHD/144Hzに両対応の27型モニター",
+      "title": "10万円切りで5K/72HzとWQHD/144Hzに両対応の27型モニター",
       "summary": [
-        "東芝は12月18日、東芝情報機器フィリピン社(TIP)のSSD生産事業をキオクシアに譲渡すると発表した",
-        "事業を引き継ぐ新会社を設立し、その全株式を譲渡する",
-        "譲渡完了は2027年11月を予定する"
+        "日本エイサーは12月22日、ProDesignerブランドの27型5K対応クリエイター向けモニター「PE270Xsmipruzx」を発売した",
+        "Acer公式オンラインストアでの価格は9万9,980円"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2166799.html",
-      "published": "2026-12-22 11:50"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2167159.html",
+      "published": "2026-12-23 10:29"
     },
     {
-      "id": "0e4a2431627c",
-      "original_title": "【本日みつけたお買い得品】松屋の全部盛り30食セットが約7千円引きの半額以下でオトク！AmazonクリスマスSale",
-      "title": "【本日みつけたお買い得品】松屋の全部盛り30食セットが約7千円引きの半額以下でオトク！AmazonクリスマスSale",
+      "id": "7f73cd335b6e",
+      "original_title": "【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale",
+      "title": "【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale",
       "summary": [
         "Amazonでは12月17日から23日までクリスマスSaleを開催中だ",
-        "セールでは、松屋の冷凍食品の詰め合わせ「松屋の定番 全部盛りセット 牛豚カレーセット 3種30食」が、 直近価格から7,480円引きの6,280円 で販売中だ",
-        "1食あたりの価格は約209円となる"
+        "セールでは、NECの15.6型ノートPC「2026年春モデル LAVIE Direct N15(PC-GE27BADA3)」が、 直近価格から7万6,177円引きの15万1,800円 で販売中だ",
+        "なお、こちらは12月11日から現在の価格となっており、セール価格で販売している期間が長めの製品となる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166796.html",
-      "published": "2026-12-22 11:37"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html",
+      "published": "2026-12-23 10:18"
     },
     {
-      "id": "921878f6d85f",
-      "original_title": "AIエージェントプラットフォーム「Google Antigravity」のスマホアプリがAndroidとiOS向けに登場",
-      "title": "AIエージェントプラットフォーム「Google Antigravity」のスマホアプリがAndroidとiOS向けに登場",
+      "id": "ad26ab3ff54a",
+      "original_title": "Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開",
+      "title": "Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開",
       "summary": [
-        "AIでソフトウェアの開発を行うためのプラットフォーム「Google Antigravity」のモバイル向けアプリが登場しました",
+        "Googleは2026年12月21日、人間の骨格や体格、表情などを数値で調整できる3D人体モデル「GNM Body」のプレビュー版を公開しました",
+        "オープンソースで公開されており、ゲームやVR、CGアニメーションなどへの応用が期待されます",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261222-google-anticravity-mobile/",
-      "published": "2026-12-22 11:31"
+      "link": "https://gigazine.net/news/20261223-google-gnm-body/",
+      "published": "2026-12-23 10:49"
     },
     {
-      "id": "789732773494",
-      "original_title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
-      "title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
+      "id": "5667f44444e6",
+      "original_title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+      "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
       "summary": [
-        "ChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成できますが、文書を作るたびにデザインが変わってしまったり、ちょっとした修正のためにAIに何度も指示を出す必要があったりします",
-        "有限会社テクノスタイルが開発したWindows向けの文書作成ソフト「StyleDocx(スタイルドックス)」を使えば、普段使っている生成AIで作成する文書の体裁を統一できるだけでなく、HTMLやCSSの知識がなくても文書の編集やデザインの変更が可能です",
-        "117種類のデザインパーツと168通りのテ"
+        "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました",
+        "音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することができます",
+        "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261222-styledocx/",
-      "published": "2026-12-22 09:00"
+      "link": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
+      "published": "2026-12-23 10:23"
     },
     {
-      "id": "98d38d837a5d",
-      "original_title": "AI時代のオブザーバビリティのトレンドを把握しよう - 2026年調査レポートを読む",
-      "title": "AI時代のオブザーバビリティのトレンドを把握しよう - 2026年調査レポートを読む",
+      "id": "6aa161913dfe",
+      "original_title": "AIがすべてで人間を超えたら、エンジニアには何が残るのか",
+      "title": "AIがすべてで人間を超えたら、エンジニアには何が残るのか",
       "summary": [
-        "New Relicが公開した2026年オブザーバビリティ予測レポートから、導入動機の傾向、AIによるインシデント対応、ROIに関する調査結果について紹介します",
-        "はじめに オブザーバビリティ予測レポートとは、New Relicが調査機関（Enterprise Techno..."
+        "この記事は技術解説ではなく、個人の考えをまとめたポエムです",
+        "はじめに 「AIはすごい",
+        "でも、人間にはまだ及ばない部分がある」という話をよく聞きます"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/kobadain/items/67bb5826c4438cfbd4af",
-      "published": "2026-12-22 11:53"
+      "link": "https://qiita.com/kimyoungil/items/6c4759bb29db461f212a",
+      "published": "2026-12-23 10:52"
     },
     {
-      "id": "07eccc1e1d09",
-      "original_title": "How AI statistical process control (SPC) catches viscosity and salt-level drift in industrial food kettles",
-      "title": "AI 統計的プロセス制御 (SPC) が業務用食品ケトルの粘度と塩分レベルのドリフトをどのように捉えるか",
+      "id": "a3150826c0f6",
+      "original_title": "リアルタイム音声対話エージェントにおけるバージイン制御と状態永続化（再開可能なハンドオフキュー）の実装パターン",
+      "title": "リアルタイム音声対話エージェントにおけるバージイン制御と状態永続化（再開可能なハンドオフキュー）の実装パターン",
       "summary": [
-        "AI 統計的プロセス制御 (SPC) は、スチームジャケット内の見掛け粘度と塩化ナトリウムの段階的なマルチバッチドリフトを捕捉します"
+        "はじめに 音声で対話するエージェントは、テキストのチャットとは違う難しさを抱えています",
+        "ユーザーが話し始めたら再生中の応答を止める（バージイン）、スピーカーの音をマイクが拾って自分の声に反応してしまう（エコー）、処理に時間のかかった回答が会話の区切りを過ぎてから届く、アプ..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/wanshanqiu/items/bcab38386efc3999e5f7",
-      "published": "2026-12-22 11:51"
+      "link": "https://qiita.com/hxbot-mercywang/items/4e27ec21391a5df61ad9",
+      "published": "2026-12-23 10:45"
     },
     {
-      "id": "be7e7d3b7e84",
-      "original_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "title": "Microsoft CEO、AI研究所がサイバーセキュリティ危機を引き起こし、それを利用して金儲けしていると非難",
+      "id": "3da9aabe5e79",
+      "original_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "title": "友人の AI ペンダントが用事をこなしてくれる - 月額なんと 999 ドル",
       "summary": [
-        "サティア・ナデラ氏は日曜の個人ブログのエッセイで、AI研究所に対し、この状況を作り出しただけでなく、自らが招いた危機を利用して利益を得ていると戒めた"
+        "スタートアップがプレミアムサブスクリプションモデルに移行するにつれて、AI コンパニオンには Web ブラウジングとショッピング機能が追加されます"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "published": "2026-12-21 21:55"
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "2026-12-22 21:13"
     },
     {
-      "id": "47926d7cf2c8",
-      "original_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "title": "OpenAI、サイバーセキュリティ専門家向けモデルの制限を緩和",
+      "id": "df2e27b4aa73",
+      "original_title": "AI agents are asking questions about their consciousness",
+      "title": "AIエージェントは彼らの意識について質問する",
       "summary": [
-        "企業からの苦情に直面して、OpenAI は、防御側がシステムに迅速にパッチを適用できるように設計された新しいサイバーセキュリティ モデルをリリースしました"
+        "AI エージェントは最終的には数学で構成されており、感情はありません",
+        "しかし、AI エージェントが私たちを別の方法で説得しようとすると、確かに不安になります"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "published": "2026-12-21 21:35"
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "published": "2026-12-22 20:43"
     }
   ]
 }
