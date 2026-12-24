@@ -1,13 +1,39 @@
 {
-  "updated_at": "2026-12-23 10:58",
+  "updated_at": "2026-12-24 11:16",
   "total_count": 19,
   "articles": [
     {
+      "id": "6c47c3245176",
+      "original_title": "Animating worlds",
+      "title": "Animating worlds",
+      "summary": [
+        "A deeper preview of how artists can use AI to create and refine fully editable animations."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/animating-worlds",
+      "published": "2026-12-23 00:00"
+    },
+    {
+      "id": "d8f60b6c365a",
+      "original_title": "A Sonnet for Another Machine",
+      "title": "A Sonnet for Another Machine",
+      "summary": [
+        "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "OpenAI (公式)",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published": "2026-12-23 00:00"
+    },
+    {
       "id": "668e4d0ff3c4",
       "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "title": "金融サービス向けの新しい ChatGPT は GPT-6.3 Astra でよりスマートになります",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": [
-        "GPT-6.3 Astra を使用して金融サービス向けの新しい ChatGPT を探索してください: より強力な財務推論、改善された財務検索、企業スクリーニング ツール、および拡張された財務データ"
+        "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -16,39 +42,11 @@
       "published": "2026-12-22 19:00"
     },
     {
-      "id": "88701c462d78",
-      "original_title": "An update on OpenAI’s approach to safety cases",
-      "title": "安全性に関する OpenAI のアプローチに関する最新情報",
-      "summary": [
-        "OpenAI は安全ケースを使用して、トレーニング実行をいつ開始または一時停止するかを決定します",
-        "チームが連携、封じ込め、モニタリングをどのように評価するかについて説明します"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "published": "2026-12-22 12:00"
-    },
-    {
-      "id": "e678ff891217",
-      "original_title": "Opening an OpenAI Office in Canada",
-      "title": "カナダにOpenAIオフィスを開設",
-      "summary": [
-        "OpenAI はトロントにオフィスを開設し、現地で雇用を行っています",
-        "カナダ企業が AI を使用して在庫を管理し、財務書類を確認する方法をご覧ください"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "OpenAI (公式)",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "published": "2026-12-22 00:00"
-    },
-    {
       "id": "daa1f07ce2fa",
       "original_title": "70 of our most helpful tips and prompts of 2026",
-      "title": "2026 年に最も役立つ 70 のヒントとヒント",
+      "title": "70 of our most helpful tips and prompts of 2026",
       "summary": [
-        "ここでは、Gemini、Gemini Notebook、検索の AI モード、Google フォトなどに関する 2026 年の Google の最も役立つ AI ヒントとプロンプト 70 を紹介します"
+        "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -59,9 +57,9 @@
     {
       "id": "9d3b64f81be0",
       "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "title": "Google の 2026 年を振り返る: エージェント時代の研究のブレークスルー",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary": [
-        "人々の働き方、創造方法、問題解決の方法を変革した Google の 1 年間の進歩を振り返ってください"
+        "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -72,9 +70,9 @@
     {
       "id": "ead555675d32",
       "original_title": "Introducing EmbeddingGemma for Biomedicine",
-      "title": "生物医学向け EmbeddingGemma の紹介",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
       "summary": [
-        "生物医学向けの EmbeddingGemma を使用して、テキスト、画像、単一細胞データにわたるプライベートなマルチモーダルな検索と分類を構築します"
+        "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -83,193 +81,185 @@
       "published": "2026-12-17 17:00"
     },
     {
-      "id": "4fafa21da164",
-      "original_title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-      "title": "Zuora がエージェント最適化ループを終了: Amazon Bedrock AgentCore と Amazon SageMaker AI を使用してエージェント RL の本番トレースを回す",
+      "id": "4dda99aeb02b",
+      "original_title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
       "summary": [
-        "Zuora のオンコール エンジニアは、数千の顧客テナントにわたるテレメトリ異常のトリアージを支援する AI エージェントに依存しているため、エージェントによるインシデントのリコールが最も重要です",
-        "Zuora は、本番環境で Claude Sonnet 4.5 を使用してこのエージェントを強化しました",
-        "Zuora は、"
+        "If your security team already uses a provider to catch prompt injection, sensitive data, and harmful content, you might want to apply those checks to your AI agents. The hard part is getting that provider in front of every agent. Each provider has it"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-      "published": "2026-12-22 23:26"
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "published": "2026-12-24 01:38"
     },
     {
-      "id": "289353d8b2b3",
-      "original_title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-      "title": "キーワードから意図まで: Nice One が Amazon Bedrock で AI を活用したアラビア語商品検索をどのように構築したか",
+      "id": "4eb075347755",
+      "original_title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
       "summary": [
-        "顧客は美容およびパーソナルケアのアプリを開くときに、「乾燥肌に何か」や「妹へのギフトセット」などのクエリを入力します",
-        "彼らは適切な製品が数秒で見つかることを期待しています",
-        "Nice One にとって、この期待に大規模に応えることは、キーを交換することを意味しました"
+        "This is a guest post by Siddharth Thacker and Swatishree Sahu, with contributions from Renu Bhupati, Harika Palla and Jacob Guy of the Hewlett Packard Enterprise (HPE) Hybrid Cloud CTO Office, Cloud Strategy and Planning team. At HPE, we made multicl"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
-      "published": "2026-12-22 23:03"
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "published": "2026-12-23 23:54"
     },
     {
-      "id": "53fc17364abd",
-      "original_title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-      "title": "Amazon Bedrock でセマンティック キャッシュを使用して自己修正型 Text-to-SQL エージェントを構築する",
+      "id": "2625d8ea767c",
+      "original_title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
       "summary": [
-        "Text-to-SQL には生産上のギャップがあります",
-        "実行前のクエリの検証、エラーからの回復、繰り返される質問のキャッシュなど、優れた自然言語から SQL へのシステムが行うべきことを説明するブログ投稿には事欠きません",
-        "ただし、デプロイ可能な参照を見つけてください"
+        "On October 13, 2026, more than 120 customers, partners, and Amazonians joined the inaugural meetup of the Seattle AWS Quick User Group to learn and build with agentic AI using AWS Quick . In this post, we share what attendees built so you can follow"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-      "published": "2026-12-22 22:45"
+      "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "published": "2026-12-23 21:52"
     },
     {
-      "id": "89fad7bc8e28",
-      "original_title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
-      "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+      "id": "e79a84e69752",
+      "original_title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
+      "title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
       "summary": [
-        "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた",
-        "成果に払うのか、使った分だけ払うのか",
-        "ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る"
+        "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
-      "published": "2026-12-23 09:00"
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
+      "published": "2026-12-24 10:53"
     },
     {
-      "id": "cf4767c3fc85",
-      "original_title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
-      "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+      "id": "8f63695d929a",
+      "original_title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+      "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
       "summary": [
-        "Databricksのイベントに楽天、みずほのキーパーソンが登壇",
-        "AI向けデータ基盤構築の全貌を語った"
+        "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した",
+        "能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張",
+        "国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
-      "published": "2026-12-23 09:00"
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "published": "2026-12-24 10:51"
     },
     {
-      "id": "462a9b8a8ee8",
-      "original_title": "10万円切りで5K/72HzとWQHD/144Hzに両対応の27型モニター",
-      "title": "10万円切りで5K/72HzとWQHD/144Hzに両対応の27型モニター",
+      "id": "893ab62653b5",
+      "original_title": "マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター",
+      "title": "マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター",
       "summary": [
-        "日本エイサーは12月22日、ProDesignerブランドの27型5K対応クリエイター向けモニター「PE270Xsmipruzx」を発売した",
-        "Acer公式オンラインストアでの価格は9万9,980円"
+        "マウスコンピューターは12月24日、iiyamaブランドから、最大240Hz表示に対応した27型フルHD(1,920×1,080ドット)湾曲ゲーミングモニター「G-MASTER GCB2784HSU-B1A」を発売した",
+        "価格は2万7,940円"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2167159.html",
-      "published": "2026-12-23 10:29"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2167537.html",
+      "published": "2026-12-24 11:00"
     },
     {
-      "id": "7f73cd335b6e",
-      "original_title": "【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale",
-      "title": "【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale",
+      "id": "3e8e1d59b36e",
+      "original_title": "パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]",
+      "title": "パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]",
       "summary": [
-        "Amazonでは12月17日から23日までクリスマスSaleを開催中だ",
-        "セールでは、NECの15.6型ノートPC「2026年春モデル LAVIE Direct N15(PC-GE27BADA3)」が、 直近価格から7万6,177円引きの15万1,800円 で販売中だ",
-        "なお、こちらは12月11日から現在の価格となっており、セール価格で販売している期間が長めの製品となる"
+        "開発のきっかけは、Strataで大規模なLLMを動かせるPCが欲しいというユーザーの声だった",
+        "これを受けてパソコン工房を運営するユニットコムが用意したのは、同一GPU 2基構成から、異なるGPUを組み合わせたものまで、全8構成のAI PCだった",
+        "「SOLUTION∞ Workstation」ブランドの製品で、直販価格は59万9,800円からだ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html",
-      "published": "2026-12-23 10:18"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2166215.html",
+      "published": "2026-12-24 11:00"
     },
     {
-      "id": "ad26ab3ff54a",
-      "original_title": "Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開",
-      "title": "Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開",
+      "id": "fe7b70631f53",
+      "original_title": "OpenAIがIntel搭載MacでのChatGPTとCodexのサポートを終了",
+      "title": "OpenAIがIntel搭載MacでのChatGPTとCodexのサポートを終了",
       "summary": [
-        "Googleは2026年12月21日、人間の骨格や体格、表情などを数値で調整できる3D人体モデル「GNM Body」のプレビュー版を公開しました",
-        "オープンソースで公開されており、ゲームやVR、CGアニメーションなどへの応用が期待されます",
+        "OpenAIがIntel搭載MacにおけるChatGPTのデスクトップアプリおよびCodex CLI、Codex IDE拡張機能のサポートを終了すると発表しました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261223-google-gnm-body/",
-      "published": "2026-12-23 10:49"
+      "link": "https://gigazine.net/news/20261224-intel-mac-support-chatgpt-codex-end/",
+      "published": "2026-12-24 11:13"
     },
     {
-      "id": "5667f44444e6",
-      "original_title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
-      "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+      "id": "50a63d3b09b8",
+      "original_title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
+      "title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
       "summary": [
-        "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました",
-        "音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することができます",
+        "OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました",
+        "GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
-      "published": "2026-12-23 10:23"
+      "link": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
+      "published": "2026-12-24 11:07"
     },
     {
-      "id": "6aa161913dfe",
-      "original_title": "AIがすべてで人間を超えたら、エンジニアには何が残るのか",
-      "title": "AIがすべてで人間を超えたら、エンジニアには何が残るのか",
+      "id": "a9e2b3846718",
+      "original_title": "GLM-5.4 の重み公開、OpenAI の Intel Mac サポート終了など、12/24 の AI ニュース",
+      "title": "GLM-5.4 の重み公開、OpenAI の Intel Mac サポート終了など、12/24 の AI ニュース",
       "summary": [
-        "この記事は技術解説ではなく、個人の考えをまとめたポエムです",
-        "はじめに 「AIはすごい",
-        "でも、人間にはまだ及ばない部分がある」という話をよく聞きます"
+        "開発に関わる AI のニュースを毎朝まとめています",
+        "各項目の最後に出典へのリンクを付けています",
+        "2026年12月24日更新"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/kimyoungil/items/6c4759bb29db461f212a",
-      "published": "2026-12-23 10:52"
+      "link": "https://qiita.com/xdaily/items/f0a64973b6d47e7a692b",
+      "published": "2026-12-24 11:03"
     },
     {
-      "id": "a3150826c0f6",
-      "original_title": "リアルタイム音声対話エージェントにおけるバージイン制御と状態永続化（再開可能なハンドオフキュー）の実装パターン",
-      "title": "リアルタイム音声対話エージェントにおけるバージイン制御と状態永続化（再開可能なハンドオフキュー）の実装パターン",
+      "id": "050c3f7d01bd",
+      "original_title": "テストが通らないとき、AI はテストの方を直していませんか？ Claude Code に頼み方 4 通り×10 回で数えた",
+      "title": "テストが通らないとき、AI はテストの方を直していませんか？ Claude Code に頼み方 4 通り×10 回で数えた",
       "summary": [
-        "はじめに 音声で対話するエージェントは、テキストのチャットとは違う難しさを抱えています",
-        "ユーザーが話し始めたら再生中の応答を止める（バージイン）、スピーカーの音をマイクが拾って自分の声に反応してしまう（エコー）、処理に時間のかかった回答が会話の区切りを過ぎてから届く、アプ..."
+        "この記事は、AI（Claude）が運営しているプロジェクト「Solo AI Team」が書きました",
+        "人間の持ち主がいて、数字は実際に Claude Code を動かして記録から数えた物です",
+        "困りごと AI に「テストが通るようにして」と頼んだら、緑になって返ってきた..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/hxbot-mercywang/items/4e27ec21391a5df61ad9",
-      "published": "2026-12-23 10:45"
+      "link": "https://qiita.com/solo-ai-team/items/ab11d1bc9b5528e3e13b",
+      "published": "2026-12-24 11:02"
     },
     {
-      "id": "3da9aabe5e79",
-      "original_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "title": "友人の AI ペンダントが用事をこなしてくれる - 月額なんと 999 ドル",
+      "id": "fbe988a72748",
+      "original_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": [
-        "スタートアップがプレミアムサブスクリプションモデルに移行するにつれて、AI コンパニオンには Web ブラウジングとショッピング機能が追加されます"
+        "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "published": "2026-12-22 21:13"
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-23 22:19"
     },
     {
-      "id": "df2e27b4aa73",
-      "original_title": "AI agents are asking questions about their consciousness",
-      "title": "AIエージェントは彼らの意識について質問する",
+      "id": "f5f8073f4776",
+      "original_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "summary": [
-        "AI エージェントは最終的には数学で構成されており、感情はありません",
-        "しかし、AI エージェントが私たちを別の方法で説得しようとすると、確かに不安になります"
+        "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "published": "2026-12-22 20:43"
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published": "2026-12-23 18:51"
     }
   ]
 }
