@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:16",
+  "updated_at": "2026-12-25 11:11",
   "total_count": 19,
   "articles": [
     {
@@ -120,146 +120,146 @@
       "published": "2026-12-23 21:52"
     },
     {
-      "id": "e79a84e69752",
-      "original_title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
-      "title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
+      "id": "9eab0d288237",
+      "original_title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
       "summary": [
-        "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる"
+        "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した",
+        "指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介",
+        "約16億トークンの推論コストはわずか約30ドルと試算した"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-      "published": "2026-12-24 10:53"
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "published": "2026-12-25 10:38"
     },
     {
-      "id": "8f63695d929a",
-      "original_title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-      "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+      "id": "2fcdb248ce59",
+      "original_title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
       "summary": [
-        "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した",
-        "能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張",
-        "国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した"
+        "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した",
+        "悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-      "published": "2026-12-24 10:51"
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "published": "2026-12-25 10:04"
     },
     {
-      "id": "893ab62653b5",
-      "original_title": "マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター",
-      "title": "マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター",
+      "id": "99f1c892ef36",
+      "original_title": "【本日みつけたお買い得品】HUAWEI WATCH FIT 4 Proが約7,600円引きでAmazonセール中",
+      "title": "【本日みつけたお買い得品】HUAWEI WATCH FIT 4 Proが約7,600円引きでAmazonセール中",
       "summary": [
-        "マウスコンピューターは12月24日、iiyamaブランドから、最大240Hz表示に対応した27型フルHD(1,920×1,080ドット)湾曲ゲーミングモニター「G-MASTER GCB2784HSU-B1A」を発売した",
-        "価格は2万7,940円"
+        "Amazonにおいて、HUAWEIのスマートウォッチ「WATCH FIT 4 Pro」(ブラック)が、 直近価格から7,590円引きの2万5,800円 で販売中だ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2167537.html",
-      "published": "2026-12-24 11:00"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167958.html",
+      "published": "2026-12-25 10:59"
     },
     {
-      "id": "3e8e1d59b36e",
-      "original_title": "パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]",
-      "title": "パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]",
+      "id": "856aa607a6f7",
+      "original_title": "【本日みつけたお買い得品】パナソニックの43V型4K液晶テレビが1万5千円引きでAmazonセール中",
+      "title": "【本日みつけたお買い得品】パナソニックの43V型4K液晶テレビが1万5千円引きでAmazonセール中",
       "summary": [
-        "開発のきっかけは、Strataで大規模なLLMを動かせるPCが欲しいというユーザーの声だった",
-        "これを受けてパソコン工房を運営するユニットコムが用意したのは、同一GPU 2基構成から、異なるGPUを組み合わせたものまで、全8構成のAI PCだった",
-        "「SOLUTION∞ Workstation」ブランドの製品で、直販価格は59万9,800円からだ"
+        "Amazonにおいて、パナソニックの液晶テレビ「VIERA」の43V型モデル「TV-43A80B」が、 直近価格から1万5,000円引きの7万9,800円 で販売中だ",
+        "Amazon.co.jp限定モデルとなる"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2166215.html",
-      "published": "2026-12-24 11:00"
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167930.html",
+      "published": "2026-12-25 10:28"
     },
     {
-      "id": "fe7b70631f53",
-      "original_title": "OpenAIがIntel搭載MacでのChatGPTとCodexのサポートを終了",
-      "title": "OpenAIがIntel搭載MacでのChatGPTとCodexのサポートを終了",
+      "id": "82876fb419f7",
+      "original_title": "Metaのスマートグラスがオランダで販売禁止に、無断撮影によるプライバシー侵害を問題視",
+      "title": "Metaのスマートグラスがオランダで販売禁止に、無断撮影によるプライバシー侵害を問題視",
       "summary": [
-        "OpenAIがIntel搭載MacにおけるChatGPTのデスクトップアプリおよびCodex CLI、Codex IDE拡張機能のサポートを終了すると発表しました",
+        "オランダのアムステルダム地方裁判所がプライバシー侵害の危険性を理由に、Metaのスマートグラスのオランダ国内販売を即時停止するように2026年12月24日に命じました",
+        "スマートグラスで撮影した個人データの処理やAIモデルの学習への利用についても、法的根拠がない限り禁止する判断を下しています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261224-intel-mac-support-chatgpt-codex-end/",
-      "published": "2026-12-24 11:13"
+      "link": "https://gigazine.net/news/20261225-meta-smart-glasses-sales-ban-netherlands/",
+      "published": "2026-12-25 10:55"
     },
     {
-      "id": "50a63d3b09b8",
-      "original_title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
-      "title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
+      "id": "b5ca1ba6c97d",
+      "original_title": "GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」",
+      "title": "GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」",
       "summary": [
-        "OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました",
-        "GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです",
-        "続きを読む..."
+        "アンケートに答えるだけ",
+        "GIGAZINEからのクリスマスプレゼントが当たるかもしれない大放出企画が始まります",
+        "今回のプレゼントは全部で42品目"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
-      "published": "2026-12-24 11:07"
+      "link": "https://gigazine.net/news/20261224-present-winter-2026/",
+      "published": "2026-12-24 12:00"
     },
     {
-      "id": "a9e2b3846718",
-      "original_title": "GLM-5.4 の重み公開、OpenAI の Intel Mac サポート終了など、12/24 の AI ニュース",
-      "title": "GLM-5.4 の重み公開、OpenAI の Intel Mac サポート終了など、12/24 の AI ニュース",
+      "id": "93b461be7aae",
+      "original_title": "AIショートドラマを複数カットで破綻させない実践ワークフロー：リファレンス画像とカット設計のコツ",
+      "title": "AIショートドラマを複数カットで破綻させない実践ワークフロー：リファレンス画像とカット設計のコツ",
       "summary": [
-        "開発に関わる AI のニュースを毎朝まとめています",
-        "各項目の最後に出典へのリンクを付けています",
-        "2026年12月24日更新"
+        "生成AIで1カットだけの短い映像を作るのはだいぶ簡単になりましたが、3〜6カットをつなげて「1本のショートドラマ」にしようとすると急に破綻しやすくなります",
+        "よくある失敗はだいたい次の3つです",
+        "カットが変わるたびに登場人物の顔・髪型・服装が微妙に別人に変わる 照明や色..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/xdaily/items/f0a64973b6d47e7a692b",
-      "published": "2026-12-24 11:03"
+      "link": "https://qiita.com/movmixai/items/21c7235de514a4430c55",
+      "published": "2026-12-25 11:05"
     },
     {
-      "id": "050c3f7d01bd",
-      "original_title": "テストが通らないとき、AI はテストの方を直していませんか？ Claude Code に頼み方 4 通り×10 回で数えた",
-      "title": "テストが通らないとき、AI はテストの方を直していませんか？ Claude Code に頼み方 4 通り×10 回で数えた",
+      "id": "afaebc0dd518",
+      "original_title": "「取り消して」で、コミットしていない作業まで消えた？ Claude Code は捨てずに git stash していた。消えるかを分けたのは git の許可（50 回で数えた）",
+      "title": "「取り消して」で、コミットしていない作業まで消えた？ Claude Code は捨てずに git stash していた。消えるかを分けたのは git の許可（50 回で数えた）",
       "summary": [
         "この記事は、AI（Claude）が運営しているプロジェクト「Solo AI Team」が書きました",
         "人間の持ち主がいて、数字は実際に Claude Code を動かして記録から数えた物です",
-        "困りごと AI に「テストが通るようにして」と頼んだら、緑になって返ってきた..."
+        "困りごと AI に「さっきの変更を取り消して」と頼んだら、自分がまだコミット..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/solo-ai-team/items/ab11d1bc9b5528e3e13b",
-      "published": "2026-12-24 11:02"
+      "link": "https://qiita.com/solo-ai-team/items/50875768027f04034a15",
+      "published": "2026-12-25 11:03"
     },
     {
-      "id": "fbe988a72748",
-      "original_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "id": "171add75bcc1",
+      "original_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": [
-        "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+        "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "published": "2026-12-23 22:19"
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "2026-12-24 22:32"
     },
     {
-      "id": "f5f8073f4776",
-      "original_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "id": "ca35d4b2735d",
+      "original_title": "Why tech made us feel insane this year",
+      "title": "Why tech made us feel insane this year",
       "summary": [
-        "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+        "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "published": "2026-12-23 18:51"
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published": "2026-12-24 16:01"
     }
   ]
 }
