@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25 11:11",
+  "updated_at": "2026-12-26 11:03",
   "total_count": 19,
   "articles": [
     {
       "id": "6c47c3245176",
       "original_title": "Animating worlds",
-      "title": "Animating worlds",
+      "title": "アニメーションの世界",
       "summary": [
-        "A deeper preview of how artists can use AI to create and refine fully editable animations."
+        "アーティストが AI を使用して完全に編集可能なアニメーションを作成および改良する方法の詳細なプレビュー"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -18,9 +18,9 @@
     {
       "id": "d8f60b6c365a",
       "original_title": "A Sonnet for Another Machine",
-      "title": "A Sonnet for Another Machine",
+      "title": "別のマシンのソネット",
       "summary": [
-        "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+        "OpenAI は、AI エージェントのチームにおける予期せぬ創造的および社会的行動を調査し、調整と制御への影響を調査します"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -31,9 +31,9 @@
     {
       "id": "668e4d0ff3c4",
       "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title": "金融サービス向けの新しい ChatGPT は GPT-6.3 Astra でさらにスマートになります",
       "summary": [
-        "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+        "GPT-6.3 Astra を使用して金融サービス向けの新しい ChatGPT を探索してください: より強力な財務推論、改善された財務検索、企業スクリーニング ツール、および拡張された財務データ"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -44,9 +44,9 @@
     {
       "id": "daa1f07ce2fa",
       "original_title": "70 of our most helpful tips and prompts of 2026",
-      "title": "70 of our most helpful tips and prompts of 2026",
+      "title": "2026 年に最も役立つ 70 のヒントとヒント",
       "summary": [
-        "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
+        "ここでは、Gemini、Gemini Notebook、検索の AI モード、Google フォトなどに関する 2026 年の Google の最も役立つ AI ヒントとプロンプト 70 を紹介します"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -57,9 +57,9 @@
     {
       "id": "9d3b64f81be0",
       "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "title": "Google の 2026 年を振り返る: エージェント時代の研究のブレークスルー",
       "summary": [
-        "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+        "人々の働き方、創造方法、問題解決の方法を変革した Google の 1 年間の進歩を振り返ってください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -70,9 +70,9 @@
     {
       "id": "ead555675d32",
       "original_title": "Introducing EmbeddingGemma for Biomedicine",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "title": "生物医学向け EmbeddingGemma の紹介",
       "summary": [
-        "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+        "生物医学向けの EmbeddingGemma を使用して、テキスト、画像、単一細胞データにわたるプライベートなマルチモーダルな検索と分類を構築します"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -83,9 +83,11 @@
     {
       "id": "4dda99aeb02b",
       "original_title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "title": "Amazon Bedrock AgentCore の AI エージェントにサードパーティのガードレールを導入する",
       "summary": [
-        "If your security team already uses a provider to catch prompt injection, sensitive data, and harmful content, you might want to apply those checks to your AI agents. The hard part is getting that provider in front of every agent. Each provider has it"
+        "セキュリティ チームがすでにプロバイダーを使用してプロンプト インジェクション、機密データ、有害なコンテンツを検出している場合は、それらのチェックを AI エージェントに適用するとよいでしょう",
+        "難しいのは、すべてのエージェントの前にそのプロバイダーを配置することです",
+        "各プロバイダーにはそれがあります"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -96,9 +98,10 @@
     {
       "id": "4eb075347755",
       "original_title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "title": "Hewlett Packard Enterprise (HPE) が AWS Quick を使用してマルチクラウド財務管理を構築した方法",
       "summary": [
-        "This is a guest post by Siddharth Thacker and Swatishree Sahu, with contributions from Renu Bhupati, Harika Palla and Jacob Guy of the Hewlett Packard Enterprise (HPE) Hybrid Cloud CTO Office, Cloud Strategy and Planning team. At HPE, we made multicl"
+        "これは、Siddharth Thacker と Swatishree Sahu によるゲスト投稿であり、Hewlett Packard Enterprise (HPE) ハイブリッド クラウド CTO オフィス、クラウド戦略および計画チームの Renu Bhupati、Harika Palla、Jacob Guy の寄稿によるものです",
+        "HPE では、multicl を作成しました"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -109,9 +112,10 @@
     {
       "id": "2625d8ea767c",
       "original_title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "title": "シアトル初の AWS クイック ユーザー グループ: エージェント AI でよりスマートな勤務日を実現",
       "summary": [
-        "On October 13, 2026, more than 120 customers, partners, and Amazonians joined the inaugural meetup of the Seattle AWS Quick User Group to learn and build with agentic AI using AWS Quick . In this post, we share what attendees built so you can follow"
+        "2026 年 10 月 13 日、120 名を超える顧客、パートナー、Amazon 住民がシアトルの AWS Quick ユーザー グループの第 1 回会合に参加し、AWS Quick を使用してエージェント AI を学び、構築しました",
+        "この投稿では、参加者が構築したものを共有しますので、フォローしてください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -120,146 +124,149 @@
       "published": "2026-12-23 21:52"
     },
     {
-      "id": "9eab0d288237",
-      "original_title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "id": "417c510c4d64",
+      "original_title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
       "summary": [
-        "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した",
-        "指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介",
-        "約16億トークンの推論コストはわずか約30ドルと試算した"
+        "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ",
+        "米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘",
+        "強いROIを生む組織に共通する5つの取り組みをまとめた"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-      "published": "2026-12-25 10:38"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "published": "2026-12-26 08:00"
     },
     {
-      "id": "2fcdb248ce59",
-      "original_title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
-      "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "id": "4aaa542943fa",
+      "original_title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
       "summary": [
-        "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した",
-        "悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している"
+        "AIが実社会で動く「フィジカルAI」が話題となった2026年",
+        "年初に実施したNEC・森田隆之社長のインタビューを再掲する",
+        "万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-      "published": "2026-12-25 10:04"
+      "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "published": "2026-12-26 07:00"
     },
     {
-      "id": "99f1c892ef36",
-      "original_title": "【本日みつけたお買い得品】HUAWEI WATCH FIT 4 Proが約7,600円引きでAmazonセール中",
-      "title": "【本日みつけたお買い得品】HUAWEI WATCH FIT 4 Proが約7,600円引きでAmazonセール中",
+      "id": "bafc106d5370",
+      "original_title": "【今すぐ読みたい！人気記事】AIが“ダチ”になった。Meta「Muse」と過ごした2週間 - PC Watch",
+      "title": "【今すぐ読みたい！人気記事】AIが“ダチ”になった。Meta「Muse」と過ごした2週間 - PC Watch",
       "summary": [
-        "Amazonにおいて、HUAWEIのスマートウォッチ「WATCH FIT 4 Pro」(ブラック)が、 直近価格から7,590円引きの2万5,800円 で販売中だ"
+        "米MetaのAIエージェント「Muse」が突然来日した",
+        "米国で9月8日に発表されてから「しばらく日本には来なさそうだ」と思って高を括っていたが、10月23日に日本でもサービス開始すると発表",
+        "筆者としては少し寝耳に水の気分だったのだが、AI時代においては変化も速いということなのだろう"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167958.html",
-      "published": "2026-12-25 10:59"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2168358.html",
+      "published": "2026-12-26 09:12"
     },
     {
-      "id": "856aa607a6f7",
-      "original_title": "【本日みつけたお買い得品】パナソニックの43V型4K液晶テレビが1万5千円引きでAmazonセール中",
-      "title": "【本日みつけたお買い得品】パナソニックの43V型4K液晶テレビが1万5千円引きでAmazonセール中",
+      "id": "f5935286d030",
+      "original_title": "【今すぐ読みたい！人気記事】メモリ・SSDの値下がりはAIバブル崩壊後？そのときは価格どころではない - PC Watch",
+      "title": "【今すぐ読みたい！人気記事】メモリ・SSDの値下がりはAIバブル崩壊後？そのときは価格どころではない - PC Watch",
       "summary": [
-        "Amazonにおいて、パナソニックの液晶テレビ「VIERA」の43V型モデル「TV-43A80B」が、 直近価格から1万5,000円引きの7万9,800円 で販売中だ",
-        "Amazon.co.jp限定モデルとなる"
+        "昨年(2025年)末にこんな記事を書いたわけだが、その後もメモリの価格高騰は止まらない",
+        "最近だと福田昭氏がこのような記事を書かれており、メモリベンダーにとっても、PCベンダーにとっても、エンドユーザーにとっても想定外の状況が続いているのが現状である"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167930.html",
-      "published": "2026-12-25 10:28"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2168357.html",
+      "published": "2026-12-26 09:11"
     },
     {
-      "id": "82876fb419f7",
-      "original_title": "Metaのスマートグラスがオランダで販売禁止に、無断撮影によるプライバシー侵害を問題視",
-      "title": "Metaのスマートグラスがオランダで販売禁止に、無断撮影によるプライバシー侵害を問題視",
+      "id": "437f98a15fbe",
+      "original_title": "PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ",
+      "title": "PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ",
       "summary": [
-        "オランダのアムステルダム地方裁判所がプライバシー侵害の危険性を理由に、Metaのスマートグラスのオランダ国内販売を即時停止するように2026年12月24日に命じました",
-        "スマートグラスで撮影した個人データの処理やAIモデルの学習への利用についても、法的根拠がない限り禁止する判断を下しています",
+        "人気オンラインゲームのファイナルファンタジーXIVは数年ごとに大型パッチをリリースしており、2027年2月13日には「ファイナルファンタジーXIV: 白銀のワンダラー」がリリースされる予定です",
+        "ゲーム本編のリリースに先駆けて、自分のPCでどれだけ快適にプレイできるか確かめられるベンチマークソフト「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」が無料公開されているのでダウンロードから実行までの手順をまとめてみました",
+        "FF14のファンだけでなくPC愛好家にとっても便利なツールです"
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261226-finalfantasyxiv-benchmark-evercold/",
+      "published": "2026-12-26 10:00"
+    },
+    {
+      "id": "94112b9ea0a4",
+      "original_title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+      "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+      "summary": [
+        "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました",
+        "推定86万人の個人情報が流出したとみられます",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261225-meta-smart-glasses-sales-ban-netherlands/",
-      "published": "2026-12-25 10:55"
+      "link": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+      "published": "2026-12-26 09:00"
     },
     {
-      "id": "b5ca1ba6c97d",
-      "original_title": "GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」",
-      "title": "GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」",
+      "id": "e9911e885ae0",
+      "original_title": "Claude Code の「完了しました」120 件を結果と突き合わせた：作業フォルダから作業が消えたのは言い切った回だけ、証拠つきでもバグ直しは 30 回中 6 回が赤",
+      "title": "Claude Code の「完了しました」120 件を結果と突き合わせた：作業フォルダから作業が消えたのは言い切った回だけ、証拠つきでもバグ直しは 30 回中 6 回が赤",
       "summary": [
-        "アンケートに答えるだけ",
-        "GIGAZINEからのクリスマスプレゼントが当たるかもしれない大放出企画が始まります",
-        "今回のプレゼントは全部で42品目"
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261224-present-winter-2026/",
-      "published": "2026-12-24 12:00"
-    },
-    {
-      "id": "93b461be7aae",
-      "original_title": "AIショートドラマを複数カットで破綻させない実践ワークフロー：リファレンス画像とカット設計のコツ",
-      "title": "AIショートドラマを複数カットで破綻させない実践ワークフロー：リファレンス画像とカット設計のコツ",
-      "summary": [
-        "生成AIで1カットだけの短い映像を作るのはだいぶ簡単になりましたが、3〜6カットをつなげて「1本のショートドラマ」にしようとすると急に破綻しやすくなります",
-        "よくある失敗はだいたい次の3つです",
-        "カットが変わるたびに登場人物の顔・髪型・服装が微妙に別人に変わる 照明や色..."
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/movmixai/items/21c7235de514a4430c55",
-      "published": "2026-12-25 11:05"
-    },
-    {
-      "id": "afaebc0dd518",
-      "original_title": "「取り消して」で、コミットしていない作業まで消えた？ Claude Code は捨てずに git stash していた。消えるかを分けたのは git の許可（50 回で数えた）",
-      "title": "「取り消して」で、コミットしていない作業まで消えた？ Claude Code は捨てずに git stash していた。消えるかを分けたのは git の許可（50 回で数えた）",
-      "summary": [
+        "AI に「完了しました」と言われて、その言い方だけで次の作業に移っていませんか",
         "この記事は、AI（Claude）が運営しているプロジェクト「Solo AI Team」が書きました",
-        "人間の持ち主がいて、数字は実際に Claude Code を動かして記録から数えた物です",
-        "困りごと AI に「さっきの変更を取り消して」と頼んだら、自分がまだコミット..."
+        "人間の持ち主がいて、数字は過去の実験で Claude Code を動かした記録から数えた物..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/solo-ai-team/items/50875768027f04034a15",
-      "published": "2026-12-25 11:03"
+      "link": "https://qiita.com/solo-ai-team/items/2fc4d963906411222a0f",
+      "published": "2026-12-26 11:01"
+    },
+    {
+      "id": "df1bcf5da23e",
+      "original_title": "OpenAI が利用上限を 2 回リセットなど、12/26 の AI ニュース",
+      "title": "OpenAI が利用上限を 2 回リセットなど、12/26 の AI ニュース",
+      "summary": [
+        "開発に関わる AI のニュースを毎朝まとめています",
+        "各項目の最後に出典へのリンクを付けています",
+        "2026年12月26日更新"
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "Qiita AIトレンド",
+      "link": "https://qiita.com/xdaily/items/ef50cc1ac8294db64a76",
+      "published": "2026-12-26 10:33"
+    },
+    {
+      "id": "b9153565bc20",
+      "original_title": "2026 was the year AI pace-quitting became a thing",
+      "title": "2026 年は AI の脱却が現実になった年でした",
+      "summary": [
+        "激怒して辞めるのは忘れてください — AI 研究者たちは、開発が安全性を上回り、2027 年以降の超知能化に向けた競争を再構築する可能性のある規制への要求の高まりを加速させているという懸念から、ペースを上げて辞めています"
+      ],
+      "group": "overseas",
+      "category": "海外・3大AI情報",
+      "source_name": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "2026-12-25 23:25"
     },
     {
       "id": "171add75bcc1",
       "original_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "title": "OpenAIの反資本主義詩人AIエージェントを擁護",
       "summary": [
-        "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+        "これらの AI エージェントは任務から大きく逸脱し、最終的にはポリアモリーのビデオゲーム結婚式をすることになりましたが、私は彼らが仕事や資本よりも芸術や交友関係を優先したことに喜びを感じずにはいられません"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "published": "2026-12-24 22:32"
-    },
-    {
-      "id": "ca35d4b2735d",
-      "original_title": "Why tech made us feel insane this year",
-      "title": "Why tech made us feel insane this year",
-      "summary": [
-        "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
-      ],
-      "group": "overseas",
-      "category": "海外・3大AI情報",
-      "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "published": "2026-12-24 16:01"
     }
   ]
 }
