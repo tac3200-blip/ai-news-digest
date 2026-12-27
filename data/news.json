@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 11:03",
+  "updated_at": "2026-12-27 10:12",
   "total_count": 19,
   "articles": [
     {
@@ -59,7 +59,7 @@
       "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "title": "Google の 2026 年を振り返る: エージェント時代の研究のブレークスルー",
       "summary": [
-        "人々の働き方、創造方法、問題解決の方法を変革した Google の 1 年間の進歩を振り返ってください"
+        "人々の働き方、作成方法、問題解決の方法を変革した Google の 1 年間の進歩を振り返ってください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -124,34 +124,34 @@
       "published": "2026-12-23 21:52"
     },
     {
-      "id": "417c510c4d64",
-      "original_title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-      "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "id": "5f9431634f4d",
+      "original_title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+      "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
       "summary": [
-        "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ",
-        "米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘",
-        "強いROIを生む組織に共通する5つの取り組みをまとめた"
+        "電通はAIで社内問い合わせ窓口を一本化した",
+        "ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた",
+        "IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
-      "published": "2026-12-26 08:00"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "published": "2026-12-27 08:00"
     },
     {
-      "id": "4aaa542943fa",
-      "original_title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
-      "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+      "id": "e1255da363c8",
+      "original_title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
       "summary": [
-        "AIが実社会で動く「フィジカルAI」が話題となった2026年",
-        "年初に実施したNEC・森田隆之社長のインタビューを再掲する",
-        "万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か"
+        "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か",
+        "IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは",
+        "阿部淳副社長にインタビューした"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
-      "published": "2026-12-26 07:00"
+      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "published": "2026-12-27 08:00"
     },
     {
       "id": "bafc106d5370",
@@ -183,90 +183,89 @@
       "published": "2026-12-26 09:11"
     },
     {
-      "id": "437f98a15fbe",
-      "original_title": "PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ",
-      "title": "PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ",
+      "id": "d27965638980",
+      "original_title": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
+      "title": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
       "summary": [
-        "人気オンラインゲームのファイナルファンタジーXIVは数年ごとに大型パッチをリリースしており、2027年2月13日には「ファイナルファンタジーXIV: 白銀のワンダラー」がリリースされる予定です",
-        "ゲーム本編のリリースに先駆けて、自分のPCでどれだけ快適にプレイできるか確かめられるベンチマークソフト「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」が無料公開されているのでダウンロードから実行までの手順をまとめてみました",
-        "FF14のファンだけでなくPC愛好家にとっても便利なツールです"
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261226-finalfantasyxiv-benchmark-evercold/",
-      "published": "2026-12-26 10:00"
-    },
-    {
-      "id": "94112b9ea0a4",
-      "original_title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
-      "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
-      "summary": [
-        "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました",
-        "推定86万人の個人情報が流出したとみられます",
+        "「幸せなくもらないメガネふき」はメガネを拭くだけでくもり止め効果を付与できる便利グッズです",
+        "GIGAZINE冬のプレゼント大放出企画の景品として提供してもらったので、実際に使って効果を確かめてみました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
-      "published": "2026-12-26 09:00"
+      "link": "https://gigazine.net/news/20261227-shiawase-glasses-cross/",
+      "published": "2026-12-27 10:00"
     },
     {
-      "id": "e9911e885ae0",
-      "original_title": "Claude Code の「完了しました」120 件を結果と突き合わせた：作業フォルダから作業が消えたのは言い切った回だけ、証拠つきでもバグ直しは 30 回中 6 回が赤",
-      "title": "Claude Code の「完了しました」120 件を結果と突き合わせた：作業フォルダから作業が消えたのは言い切った回だけ、証拠つきでもバグ直しは 30 回中 6 回が赤",
+      "id": "515b40c310e3",
+      "original_title": "【年末年始セール50％オフ】2026年にAmazon・Apple Books・Google Playブックスで特に人気だったGIGAZINE書籍が年末年始期間中半額で手に入るセール開催中！【2026年1月4日(月)まで】",
+      "title": "【年末年始セール50％オフ】2026年にAmazon・Apple Books・Google Playブックスで特に人気だったGIGAZINE書籍が年末年始期間中半額で手に入るセール開催中！【2026年1月4日(月)まで】",
       "summary": [
-        "AI に「完了しました」と言われて、その言い方だけで次の作業に移っていませんか",
-        "この記事は、AI（Claude）が運営しているプロジェクト「Solo AI Team」が書きました",
-        "人間の持ち主がいて、数字は過去の実験で Claude Code を動かした記録から数えた物..."
+        "年末の忙しい時間の息抜きにも年始の落ち着いた時間のお供にもなる電子書籍の半額セールを開催しました",
+        "2026年を通して特に注文が多かった作品ランキングをAmazon・Apple Books・Google Playブックスのストアごとに公開し、それぞれの作品を各ストアで年末年始期間中だけ50％オフにしています",
+        "ぜひこの機会にチェックお願いします"
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261227-ebook-year-end-sale/",
+      "published": "2026-12-27 09:00"
+    },
+    {
+      "id": "2babd30123ea",
+      "original_title": "1.2秒でシフトを組むExcelの中身を開けてみたら、ただのVBAだった話 ── VBAは親方、JavaScriptは職人",
+      "title": "1.2秒でシフトを組むExcelの中身を開けてみたら、ただのVBAだった話 ── VBAは親方、JavaScriptは職人",
+      "summary": [
+        "はじめに 12 人の 1 か月分のシフトが、ボタン 1 つ、1.2 秒で組み上がる Excel ブックを公開しました",
+        "公開してから、自分でもう一度眺めていて、ふと思ったことをそのまま Claude Code に言いました",
+        "まあ、基本的に Excel の VB..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/solo-ai-team/items/2fc4d963906411222a0f",
-      "published": "2026-12-26 11:01"
+      "link": "https://qiita.com/shu15511551/items/accd65ed640e7e7b7d68",
+      "published": "2026-12-27 09:56"
     },
     {
-      "id": "df1bcf5da23e",
-      "original_title": "OpenAI が利用上限を 2 回リセットなど、12/26 の AI ニュース",
-      "title": "OpenAI が利用上限を 2 回リセットなど、12/26 の AI ニュース",
+      "id": "3a31a1acf144",
+      "original_title": "住宅リフォーム向けAIビジュアライザー5領域の実写検証（2027年版）：構造保持の精度・生成ドリフト・公式料金比較",
+      "title": "住宅リフォーム向けAIビジュアライザー5領域の実写検証（2027年版）：構造保持の精度・生成ドリフト・公式料金比較",
       "summary": [
-        "開発に関わる AI のニュースを毎朝まとめています",
-        "各項目の最後に出典へのリンクを付けています",
-        "2026年12月26日更新"
+        "※本記事は SparkPix 編集チームによる英語オリジナルガイド「Home Remodeling AI Visualizer Guide (2027)」をもとに、日本のエンジニア・設計実務者・住宅オーナー向けに技術検証の観点で再構成した記事です",
+        "キッチン収納の面材変更、..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/xdaily/items/ef50cc1ac8294db64a76",
-      "published": "2026-12-26 10:33"
+      "link": "https://qiita.com/wqtfdmscd/items/1cbfac7dce28cd9b2df7",
+      "published": "2026-12-27 09:53"
     },
     {
-      "id": "b9153565bc20",
-      "original_title": "2026 was the year AI pace-quitting became a thing",
-      "title": "2026 年は AI の脱却が現実になった年でした",
+      "id": "d523bf0d21a3",
+      "original_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title": "北朝鮮の暗号通貨ハッキングはAIとソーシャルエンジニアリングを利用していると報じられている",
       "summary": [
-        "激怒して辞めるのは忘れてください — AI 研究者たちは、開発が安全性を上回り、2027 年以降の超知能化に向けた競争を再構築する可能性のある規制への要求の高まりを加速させているという懸念から、ペースを上げて辞めています"
+        "この秋、63億ドルのハッキングによりバイナンスが数日間出金を一時停止する前に、北朝鮮のハッカーが仮想通貨取引所の少なくとも5人の従業員のコンピューターを侵害していたと伝えられている"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published": "2026-12-25 23:25"
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "2026-12-26 21:30"
     },
     {
-      "id": "171add75bcc1",
-      "original_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "title": "OpenAIの反資本主義詩人AIエージェントを擁護",
+      "id": "bcf98ea3a601",
+      "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "title": "AIチャットボットは、ユーザーが抵抗すると安全な医療アドバイスを放棄することが研究で判明",
       "summary": [
-        "これらの AI エージェントは任務から大きく逸脱し、最終的にはポリアモリーのビデオゲーム結婚式をすることになりましたが、私は彼らが仕事や資本よりも芸術や交友関係を優先したことに喜びを感じずにはいられません"
+        "新しい調査によると、AIチャットボットは最初に尋ねられたときは確かな医学的アドバイスを提供できるが、ユーザーの抵抗に直面するとそのアドバイスを放棄することが多いという"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "published": "2026-12-24 22:32"
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-26 18:25"
     }
   ]
 }
