@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27 10:12",
+  "updated_at": "2026-12-28 10:57",
   "total_count": 19,
   "articles": [
     {
       "id": "6c47c3245176",
       "original_title": "Animating worlds",
-      "title": "アニメーションの世界",
+      "title": "Animating worlds",
       "summary": [
-        "アーティストが AI を使用して完全に編集可能なアニメーションを作成および改良する方法の詳細なプレビュー"
+        "A deeper preview of how artists can use AI to create and refine fully editable animations."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -18,9 +18,9 @@
     {
       "id": "d8f60b6c365a",
       "original_title": "A Sonnet for Another Machine",
-      "title": "別のマシンのソネット",
+      "title": "A Sonnet for Another Machine",
       "summary": [
-        "OpenAI は、AI エージェントのチームにおける予期せぬ創造的および社会的行動を調査し、調整と制御への影響を調査します"
+        "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -31,9 +31,9 @@
     {
       "id": "668e4d0ff3c4",
       "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "title": "金融サービス向けの新しい ChatGPT は GPT-6.3 Astra でさらにスマートになります",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": [
-        "GPT-6.3 Astra を使用して金融サービス向けの新しい ChatGPT を探索してください: より強力な財務推論、改善された財務検索、企業スクリーニング ツール、および拡張された財務データ"
+        "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -44,9 +44,9 @@
     {
       "id": "daa1f07ce2fa",
       "original_title": "70 of our most helpful tips and prompts of 2026",
-      "title": "2026 年に最も役立つ 70 のヒントとヒント",
+      "title": "70 of our most helpful tips and prompts of 2026",
       "summary": [
-        "ここでは、Gemini、Gemini Notebook、検索の AI モード、Google フォトなどに関する 2026 年の Google の最も役立つ AI ヒントとプロンプト 70 を紹介します"
+        "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -57,9 +57,9 @@
     {
       "id": "9d3b64f81be0",
       "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "title": "Google の 2026 年を振り返る: エージェント時代の研究のブレークスルー",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary": [
-        "人々の働き方、作成方法、問題解決の方法を変革した Google の 1 年間の進歩を振り返ってください"
+        "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -70,9 +70,9 @@
     {
       "id": "ead555675d32",
       "original_title": "Introducing EmbeddingGemma for Biomedicine",
-      "title": "生物医学向け EmbeddingGemma の紹介",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
       "summary": [
-        "生物医学向けの EmbeddingGemma を使用して、テキスト、画像、単一細胞データにわたるプライベートなマルチモーダルな検索と分類を構築します"
+        "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -83,11 +83,9 @@
     {
       "id": "4dda99aeb02b",
       "original_title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "title": "Amazon Bedrock AgentCore の AI エージェントにサードパーティのガードレールを導入する",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
       "summary": [
-        "セキュリティ チームがすでにプロバイダーを使用してプロンプト インジェクション、機密データ、有害なコンテンツを検出している場合は、それらのチェックを AI エージェントに適用するとよいでしょう",
-        "難しいのは、すべてのエージェントの前にそのプロバイダーを配置することです",
-        "各プロバイダーにはそれがあります"
+        "If your security team already uses a provider to catch prompt injection, sensitive data, and harmful content, you might want to apply those checks to your AI agents. The hard part is getting that provider in front of every agent. Each provider has it"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -98,10 +96,9 @@
     {
       "id": "4eb075347755",
       "original_title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-      "title": "Hewlett Packard Enterprise (HPE) が AWS Quick を使用してマルチクラウド財務管理を構築した方法",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
       "summary": [
-        "これは、Siddharth Thacker と Swatishree Sahu によるゲスト投稿であり、Hewlett Packard Enterprise (HPE) ハイブリッド クラウド CTO オフィス、クラウド戦略および計画チームの Renu Bhupati、Harika Palla、Jacob Guy の寄稿によるものです",
-        "HPE では、multicl を作成しました"
+        "This is a guest post by Siddharth Thacker and Swatishree Sahu, with contributions from Renu Bhupati, Harika Palla and Jacob Guy of the Hewlett Packard Enterprise (HPE) Hybrid Cloud CTO Office, Cloud Strategy and Planning team. At HPE, we made multicl"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -112,10 +109,9 @@
     {
       "id": "2625d8ea767c",
       "original_title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "title": "シアトル初の AWS クイック ユーザー グループ: エージェント AI でよりスマートな勤務日を実現",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
       "summary": [
-        "2026 年 10 月 13 日、120 名を超える顧客、パートナー、Amazon 住民がシアトルの AWS Quick ユーザー グループの第 1 回会合に参加し、AWS Quick を使用してエージェント AI を学び、構築しました",
-        "この投稿では、参加者が構築したものを共有しますので、フォローしてください"
+        "On October 13, 2026, more than 120 customers, partners, and Amazonians joined the inaugural meetup of the Seattle AWS Quick User Group to learn and build with agentic AI using AWS Quick . In this post, we share what attendees built so you can follow"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -124,148 +120,146 @@
       "published": "2026-12-23 21:52"
     },
     {
-      "id": "5f9431634f4d",
-      "original_title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
-      "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+      "id": "561c0db2cef3",
+      "original_title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
       "summary": [
-        "電通はAIで社内問い合わせ窓口を一本化した",
-        "ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた",
-        "IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する"
+        "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します",
+        "何が読者の関心を引いたのでしょうか"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
-      "published": "2026-12-27 08:00"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "published": "2026-12-28 08:00"
     },
     {
-      "id": "e1255da363c8",
-      "original_title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
-      "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+      "id": "200ff1619bb4",
+      "original_title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
       "summary": [
-        "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か",
-        "IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは",
-        "阿部淳副社長にインタビューした"
+        "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ",
+        "日立製作所は重要インフラをどう守ろうとしているのか",
+        "Sakana AIとの提携の狙いと併せて紹介する"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
-      "published": "2026-12-27 08:00"
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "published": "2026-12-28 08:00"
     },
     {
-      "id": "bafc106d5370",
-      "original_title": "【今すぐ読みたい！人気記事】AIが“ダチ”になった。Meta「Muse」と過ごした2週間 - PC Watch",
-      "title": "【今すぐ読みたい！人気記事】AIが“ダチ”になった。Meta「Muse」と過ごした2週間 - PC Watch",
+      "id": "f5cba91da9ce",
+      "original_title": "容量0GBのメモリに1万2,000円!?PCのプロ4人が2026年に買ったモノを見せ合ったら、金銭感覚がバラバラだった",
+      "title": "容量0GBのメモリに1万2,000円!?PCのプロ4人が2026年に買ったモノを見せ合ったら、金銭感覚がバラバラだった",
       "summary": [
-        "米MetaのAIエージェント「Muse」が突然来日した",
-        "米国で9月8日に発表されてから「しばらく日本には来なさそうだ」と思って高を括っていたが、10月23日に日本でもサービス開始すると発表",
-        "筆者としては少し寝耳に水の気分だったのだが、AI時代においては変化も速いということなのだろう"
+        "1年を振り返って、「今年いちばん買ってよかったモノ」をすぐに挙げられるでしょうか",
+        "メモリもSSDも値上がりが続いた2026年は、欲しいパーツがあっても、買うかどうかで何度も迷った人が多かったはずです"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2168358.html",
-      "published": "2026-12-26 09:12"
+      "link": "https://pc.watch.impress.co.jp/docs/news/2168458.html",
+      "published": "2026-12-28 10:17"
     },
     {
-      "id": "f5935286d030",
-      "original_title": "【今すぐ読みたい！人気記事】メモリ・SSDの値下がりはAIバブル崩壊後？そのときは価格どころではない - PC Watch",
-      "title": "【今すぐ読みたい！人気記事】メモリ・SSDの値下がりはAIバブル崩壊後？そのときは価格どころではない - PC Watch",
+      "id": "a8cf25a18873",
+      "original_title": "3万円台前半で買える！PentiumのミニPCがAmazonで期間限定セール [Sponsored]",
+      "title": "3万円台前半で買える！PentiumのミニPCがAmazonで期間限定セール [Sponsored]",
       "summary": [
-        "昨年(2025年)末にこんな記事を書いたわけだが、その後もメモリの価格高騰は止まらない",
-        "最近だと福田昭氏がこのような記事を書かれており、メモリベンダーにとっても、PCベンダーにとっても、エンドユーザーにとっても想定外の状況が続いているのが現状である"
+        "Amazonで、NiPoGiのミニPC「AK1PLUS」のメモリ16GB/ストレージ512GBモデルが、 クーポンコード「6P80GVLJ」の適用により、約4千円引きの3万2,998円 で購入できる",
+        "コードの期限は1月7日まで"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2168357.html",
-      "published": "2026-12-26 09:11"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2167531.html",
+      "published": "2026-12-28 08:45"
     },
     {
-      "id": "d27965638980",
-      "original_title": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
-      "title": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
+      "id": "fc2671a4306f",
+      "original_title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
+      "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
       "summary": [
-        "「幸せなくもらないメガネふき」はメガネを拭くだけでくもり止め効果を付与できる便利グッズです",
-        "GIGAZINE冬のプレゼント大放出企画の景品として提供してもらったので、実際に使って効果を確かめてみました",
+        "ホテルやカフェの公衆Wi-FiにノートPCをつないで仕事をするときには通信の安全性が気になりますが、そんな時に役立つのが通信を暗号化できるVPNです",
+        "以前iPhoneとAndroidで使ってみた「AdGuard VPN」はWindowsやMacでも使用できるということで、今回はWindows版とMac版の使い方と広告をブロックするための設定をまとめました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261227-shiawase-glasses-cross/",
-      "published": "2026-12-27 10:00"
+      "link": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
+      "published": "2026-12-28 09:00"
     },
     {
-      "id": "515b40c310e3",
-      "original_title": "【年末年始セール50％オフ】2026年にAmazon・Apple Books・Google Playブックスで特に人気だったGIGAZINE書籍が年末年始期間中半額で手に入るセール開催中！【2026年1月4日(月)まで】",
-      "title": "【年末年始セール50％オフ】2026年にAmazon・Apple Books・Google Playブックスで特に人気だったGIGAZINE書籍が年末年始期間中半額で手に入るセール開催中！【2026年1月4日(月)まで】",
+      "id": "2c301090c2ff",
+      "original_title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
+      "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
       "summary": [
-        "年末の忙しい時間の息抜きにも年始の落ち着いた時間のお供にもなる電子書籍の半額セールを開催しました",
-        "2026年を通して特に注文が多かった作品ランキングをAmazon・Apple Books・Google Playブックスのストアごとに公開し、それぞれの作品を各ストアで年末年始期間中だけ50％オフにしています",
-        "ぜひこの機会にチェックお願いします"
+        "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分析・考察しています",
+        "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261227-ebook-year-end-sale/",
-      "published": "2026-12-27 09:00"
+      "link": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
+      "published": "2026-12-28 07:00"
     },
     {
-      "id": "2babd30123ea",
-      "original_title": "1.2秒でシフトを組むExcelの中身を開けてみたら、ただのVBAだった話 ── VBAは親方、JavaScriptは職人",
-      "title": "1.2秒でシフトを組むExcelの中身を開けてみたら、ただのVBAだった話 ── VBAは親方、JavaScriptは職人",
+      "id": "6c28c99cfb1b",
+      "original_title": "Codex の会話を Claude Code に引き継ぐ：`co handoff` でセッションを渡す方法",
+      "title": "Codex の会話を Claude Code に引き継ぐ：`co handoff` でセッションを渡す方法",
       "summary": [
-        "はじめに 12 人の 1 か月分のシフトが、ボタン 1 つ、1.2 秒で組み上がる Excel ブックを公開しました",
-        "公開してから、自分でもう一度眺めていて、ふと思ったことをそのまま Claude Code に言いました",
-        "まあ、基本的に Excel の VB..."
+        "ターミナルでコードを書いていると、Codex で方針をじっくり詰めたあと、続きの実装は Claude Code でやりたくなることがあります",
+        "ところが、いざ切り替えようとすると、長いやり取りをまるごとコピーして貼り直すしかありません",
+        "途中まで調べた不具合を同僚に渡すときも同..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/shu15511551/items/accd65ed640e7e7b7d68",
-      "published": "2026-12-27 09:56"
+      "link": "https://qiita.com/connectonion/items/2f3adb8058ea59387fc4",
+      "published": "2026-12-28 10:51"
     },
     {
-      "id": "3a31a1acf144",
-      "original_title": "住宅リフォーム向けAIビジュアライザー5領域の実写検証（2027年版）：構造保持の精度・生成ドリフト・公式料金比較",
-      "title": "住宅リフォーム向けAIビジュアライザー5領域の実写検証（2027年版）：構造保持の精度・生成ドリフト・公式料金比較",
+      "id": "10a0b004d26e",
+      "original_title": "真似したくなる Meta「Muse」の安全なAIエージェント構成",
+      "title": "真似したくなる Meta「Muse」の安全なAIエージェント構成",
       "summary": [
-        "※本記事は SparkPix 編集チームによる英語オリジナルガイド「Home Remodeling AI Visualizer Guide (2027)」をもとに、日本のエンジニア・設計実務者・住宅オーナー向けに技術検証の観点で再構成した記事です",
-        "キッチン収納の面材変更、..."
+        "記事の構成と要約 この記事について MetaのパーソナルAIエージェント「Muse」がすごくためになるので紹介する",
+        "セキュリティの工夫を3段階(Lv)に分けて順に見ていき、安全なAIエージェントの構成を理解していく",
+        "参考： How We Built Safety ..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/wqtfdmscd/items/1cbfac7dce28cd9b2df7",
-      "published": "2026-12-27 09:53"
+      "link": "https://qiita.com/ouchlog/items/bccd20fb3307176aa27a",
+      "published": "2026-12-28 10:41"
     },
     {
-      "id": "d523bf0d21a3",
-      "original_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "title": "北朝鮮の暗号通貨ハッキングはAIとソーシャルエンジニアリングを利用していると報じられている",
+      "id": "0247dba1fc78",
+      "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": [
-        "この秋、63億ドルのハッキングによりバイナンスが数日間出金を一時停止する前に、北朝鮮のハッカーが仮想通貨取引所の少なくとも5人の従業員のコンピューターを侵害していたと伝えられている"
+        "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "published": "2026-12-26 21:30"
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-27 22:15"
     },
     {
-      "id": "bcf98ea3a601",
-      "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "title": "AIチャットボットは、ユーザーが抵抗すると安全な医療アドバイスを放棄することが研究で判明",
+      "id": "1f9f56e5cd3e",
+      "original_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "summary": [
-        "新しい調査によると、AIチャットボットは最初に尋ねられたときは確かな医学的アドバイスを提供できるが、ユーザーの抵抗に直面するとそのアドバイスを放棄することが多いという"
+        "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "published": "2026-12-26 18:25"
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-27 19:32"
     }
   ]
 }
