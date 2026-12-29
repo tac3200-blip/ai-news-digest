@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28 10:57",
+  "updated_at": "2026-12-29 13:08",
   "total_count": 19,
   "articles": [
     {
       "id": "6c47c3245176",
       "original_title": "Animating worlds",
-      "title": "Animating worlds",
+      "title": "アニメーションの世界",
       "summary": [
-        "A deeper preview of how artists can use AI to create and refine fully editable animations."
+        "アーティストが AI を使用して完全に編集可能なアニメーションを作成および改良する方法の詳細なプレビュー"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -18,9 +18,9 @@
     {
       "id": "d8f60b6c365a",
       "original_title": "A Sonnet for Another Machine",
-      "title": "A Sonnet for Another Machine",
+      "title": "別のマシンのソネット",
       "summary": [
-        "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+        "OpenAI は、AI エージェントのチームにおける予期せぬ創造的および社会的行動を調査し、調整と制御への影響を調査します"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -31,9 +31,9 @@
     {
       "id": "668e4d0ff3c4",
       "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title": "金融サービス向けの新しい ChatGPT は GPT-6.3 Astra でよりスマートになります",
       "summary": [
-        "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+        "GPT-6.3 Astra を使用して金融サービス向けの新しい ChatGPT を探索してください: より強力な財務推論、改善された財務検索、企業スクリーニング ツール、および拡張された財務データ"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -42,11 +42,24 @@
       "published": "2026-12-22 19:00"
     },
     {
+      "id": "25cb01d7677d",
+      "original_title": "6 ways to stick to your 2027 resolutions with Search",
+      "title": "検索を使用して 2027 年の抱負を堅持する 6 つの方法",
+      "summary": [
+        "AI モード、検索ライブ、パーソナル インテリジェンス、Google フライトが 2027 年の新年の抱負に取り組むのにどのように役立つかをご覧ください"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "Google AI (公式)",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published": "2026-12-28 16:00"
+    },
+    {
       "id": "daa1f07ce2fa",
       "original_title": "70 of our most helpful tips and prompts of 2026",
-      "title": "70 of our most helpful tips and prompts of 2026",
+      "title": "2026 年に最も役立つ 70 のヒントとヒント",
       "summary": [
-        "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
+        "ここでは、Gemini、Gemini Notebook、検索の AI モード、Google フォトなどに関する 2026 年の Google の最も役立つ AI ヒントとプロンプト 70 を紹介します"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -57,9 +70,9 @@
     {
       "id": "9d3b64f81be0",
       "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "title": "Google の 2026 年を振り返る: エージェント時代の研究のブレークスルー",
       "summary": [
-        "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+        "人々の働き方、作成方法、問題解決の方法を変革した Google の 1 年間の進歩を振り返ってください"
       ],
       "group": "official",
       "category": "AI各社公式",
@@ -68,198 +81,184 @@
       "published": "2026-12-18 16:00"
     },
     {
-      "id": "ead555675d32",
-      "original_title": "Introducing EmbeddingGemma for Biomedicine",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "id": "94ff0c632ecf",
+      "original_title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "title": "WEX が Amazon Bedrock AgentCore を使用して個人とエージェント向けにアイデンティティ認識型の共有 MCP ゲートウェイを構築した方法",
       "summary": [
-        "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "Google AI (公式)",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "published": "2026-12-17 17:00"
-    },
-    {
-      "id": "4dda99aeb02b",
-      "original_title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "summary": [
-        "If your security team already uses a provider to catch prompt injection, sensitive data, and harmful content, you might want to apply those checks to your AI agents. The hard part is getting that provider in front of every agent. Each provider has it"
+        "この投稿は、WEX の Dan DeLauro との共同執筆です",
+        "AI エージェントが Jira チケットを開いたり、共有ドライブを検索したり、Splunk クエリを実行したりするとき、セキュリティ チームは、誰の ID がその呼び出しを行ったのか、またそれがどのように証明されたのかを知る必要があります",
+        "規制された金融テック向け"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "published": "2026-12-24 01:38"
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-28 18:05"
     },
     {
-      "id": "4eb075347755",
-      "original_title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "id": "b59870a7fb18",
+      "original_title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "title": "OpenAI 用 Amazon Bedrock マネージド エージェントの紹介 (プレビュー)",
       "summary": [
-        "This is a guest post by Siddharth Thacker and Swatishree Sahu, with contributions from Renu Bhupati, Harika Palla and Jacob Guy of the Hewlett Packard Enterprise (HPE) Hybrid Cloud CTO Office, Cloud Strategy and Planning team. At HPE, we made multicl"
+        "Amazon Bedrock Managed Agents for OpenAI (BMA) を使用すると、OpenAI モデルを使用してステートフルで長時間実行されるエージェントを構築して実行できます",
+        "推論とセッション状態は Amazon Bedrock に残り、ツールの実行は制御するコンピューティングに残り、既存の ID は"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
-      "published": "2026-12-23 23:54"
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "published": "2026-12-28 17:08"
     },
     {
-      "id": "2625d8ea767c",
-      "original_title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "id": "8d4580833373",
+      "original_title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "title": "急速に変化するモデルの設計: Amazon Bedrock での基盤モデルのサポート終了の管理",
       "summary": [
-        "On October 13, 2026, more than 120 customers, partners, and Amazonians joined the inaugural meetup of the Seattle AWS Quick User Group to learn and build with agentic AI using AWS Quick . In this post, we share what attendees built so you can follow"
+        "Amazon Bedrock で顧客対応の会話型 AI ワークロードを実行しているチームを想像してください",
+        "20 以上の AWS リージョンにデプロイされ、何百万ものエンドユーザーにサービスを提供し、稼働開始以来同じ基盤モデル (FM) に固定されています"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-      "published": "2026-12-23 21:52"
+      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "published": "2026-12-28 16:30"
     },
     {
-      "id": "561c0db2cef3",
-      "original_title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "id": "5baf78c94d82",
+      "original_title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
       "summary": [
-        "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します",
-        "何が読者の関心を引いたのでしょうか"
+        "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
-      "published": "2026-12-28 08:00"
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "published": "2026-12-29 12:00"
     },
     {
-      "id": "200ff1619bb4",
-      "original_title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
-      "title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "id": "3f7f8bf9c39e",
+      "original_title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
       "summary": [
-        "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ",
-        "日立製作所は重要インフラをどう守ろうとしているのか",
-        "Sakana AIとの提携の狙いと併せて紹介する"
+        "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した",
+        "外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった",
+        "同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
-      "published": "2026-12-28 08:00"
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "published": "2026-12-29 11:54"
     },
     {
-      "id": "f5cba91da9ce",
-      "original_title": "容量0GBのメモリに1万2,000円!?PCのプロ4人が2026年に買ったモノを見せ合ったら、金銭感覚がバラバラだった",
-      "title": "容量0GBのメモリに1万2,000円!?PCのプロ4人が2026年に買ったモノを見せ合ったら、金銭感覚がバラバラだった",
+      "id": "0412747971cb",
+      "original_title": "【簡単なのにすごい! Photoshop 1分講座】「トーンカーブ」と「ワープ」で紙がめくれた表現を簡単に作成！",
+      "title": "【簡単なのにすごい! Photoshop 1分講座】「トーンカーブ」と「ワープ」で紙がめくれた表現を簡単に作成！",
       "summary": [
-        "1年を振り返って、「今年いちばん買ってよかったモノ」をすぐに挙げられるでしょうか",
-        "メモリもSSDも値上がりが続いた2026年は、欲しいパーツがあっても、買うかどうかで何度も迷った人が多かったはずです"
+        ""
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2168458.html",
-      "published": "2026-12-28 10:17"
+      "link": "https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2168539.html",
+      "published": "2026-12-29 06:38"
     },
     {
-      "id": "a8cf25a18873",
-      "original_title": "3万円台前半で買える！PentiumのミニPCがAmazonで期間限定セール [Sponsored]",
-      "title": "3万円台前半で買える！PentiumのミニPCがAmazonで期間限定セール [Sponsored]",
+      "id": "fcdaab4f1070",
+      "original_title": "【西川和久の不定期コラム】コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年",
+      "title": "【西川和久の不定期コラム】コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年",
       "summary": [
-        "Amazonで、NiPoGiのミニPC「AK1PLUS」のメモリ16GB/ストレージ512GBモデルが、 クーポンコード「6P80GVLJ」の適用により、約4千円引きの3万2,998円 で購入できる",
-        "コードの期限は1月7日まで"
+        ""
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2167531.html",
-      "published": "2026-12-28 08:45"
+      "link": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html",
+      "published": "2026-12-29 06:06"
     },
     {
-      "id": "fc2671a4306f",
-      "original_title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
-      "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
+      "id": "913142183484",
+      "original_title": "氷はなぜあんなに滑りやすいのか？",
+      "title": "氷はなぜあんなに滑りやすいのか？",
       "summary": [
-        "ホテルやカフェの公衆Wi-FiにノートPCをつないで仕事をするときには通信の安全性が気になりますが、そんな時に役立つのが通信を暗号化できるVPNです",
-        "以前iPhoneとAndroidで使ってみた「AdGuard VPN」はWindowsやMacでも使用できるということで、今回はWindows版とMac版の使い方と広告をブロックするための設定をまとめました",
+        "氷の上で足を滑らせると、踏ん張ろうとしてもなかなか止まれずに転んでしまうことがあります",
+        "ノルウェーのオスロ大学などの研究チームが氷の表面で起こる現象を分子レベルでシミュレーションした結果、氷の上をわずか1mmほど滑るだけで摩擦熱によって摩擦が大幅に減少し、さらに滑りやすくなることがわかりました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
-      "published": "2026-12-28 09:00"
+      "link": "https://gigazine.net/news/20261229-why-ice-is-so-slippery/",
+      "published": "2026-12-29 10:00"
     },
     {
-      "id": "2c301090c2ff",
-      "original_title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
-      "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
+      "id": "64c16dcd6818",
+      "original_title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
+      "title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
       "summary": [
-        "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分析・考察しています",
+        "GIGAZINEで年に3回実施しているプレゼントアンケートで、GIGAZINE読者がPCやスマートフォンでどんなメールクライアントやアプリを利用しているのか調査してみました",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
-      "published": "2026-12-28 07:00"
+      "link": "https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/",
+      "published": "2026-12-29 09:00"
     },
     {
-      "id": "6c28c99cfb1b",
-      "original_title": "Codex の会話を Claude Code に引き継ぐ：`co handoff` でセッションを渡す方法",
-      "title": "Codex の会話を Claude Code に引き継ぐ：`co handoff` でセッションを渡す方法",
+      "id": "f4eb29b45e27",
+      "original_title": "Meta「Muse」12月のアップデートまとめ——日本でボイスモード開始、Muse Network、Glimmer 1.5公開",
+      "title": "Meta「Muse」12月のアップデートまとめ——日本でボイスモード開始、Muse Network、Glimmer 1.5公開",
       "summary": [
-        "ターミナルでコードを書いていると、Codex で方針をじっくり詰めたあと、続きの実装は Claude Code でやりたくなることがあります",
-        "ところが、いざ切り替えようとすると、長いやり取りをまるごとコピーして貼り直すしかありません",
-        "途中まで調べた不具合を同僚に渡すときも同..."
+        "3 行まとめ 12月の Muse は、日本のユーザーに関係する動きが多かった",
+        "12月18日から日本でもボイスモード（音声会話）が使える",
+        "11月の時点では米国のみだった機能だ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/connectonion/items/2f3adb8058ea59387fc4",
-      "published": "2026-12-28 10:51"
+      "link": "https://qiita.com/sakutto-panda/items/a9e5a4dc0d18c4ba1273",
+      "published": "2026-12-29 13:02"
     },
     {
-      "id": "10a0b004d26e",
-      "original_title": "真似したくなる Meta「Muse」の安全なAIエージェント構成",
-      "title": "真似したくなる Meta「Muse」の安全なAIエージェント構成",
+      "id": "04cbf114d276",
+      "original_title": "Practical Ways New Software Tools Change Everyday Development",
+      "title": "新しいソフトウェアツールが日常の開発を変える実践的な方法",
       "summary": [
-        "記事の構成と要約 この記事について MetaのパーソナルAIエージェント「Muse」がすごくためになるので紹介する",
-        "セキュリティの工夫を3段階(Lv)に分けて順に見ていき、安全なAIエージェントの構成を理解していく",
-        "参考： How We Built Safety ..."
+        "ワークフローの問題から始める 新しいツールは、繰り返される遅延を解消し、隠れたリスクを明らかにし、リリースを容易にするときにその地位を確立します"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/ouchlog/items/bccd20fb3307176aa27a",
-      "published": "2026-12-28 10:41"
+      "link": "https://qiita.com/theseostrategist/items/3d91af0d00b61e9314ff",
+      "published": "2026-12-29 12:51"
     },
     {
-      "id": "0247dba1fc78",
-      "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "id": "daf39d9ad704",
+      "original_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "title": "2027 年の労働者への AI の贈り物は、さらに多くのセキュリティ ホールを修正する必要がある可能性がある",
       "summary": [
-        "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+        "AI はまだ雇用の壊滅をもたらしていないが、建設工事を生み出しながら若手プログラマーを圧迫しており、潜在的にはサイバー脅威から身を守る人々への需要が高まっている"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "published": "2026-12-27 22:15"
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28 22:30"
     },
     {
-      "id": "1f9f56e5cd3e",
-      "original_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "id": "8a82f21c4c0c",
+      "original_title": "Can a word-guessing game keep AI under control?",
+      "title": "単語推測ゲームで AI を制御できるでしょうか?",
       "summary": [
-        "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+        "Perplexity は、フロンティア AI モデルの機能を正確に測定する方法を提供しますが、それは思っているほど簡単ではありません"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "published": "2026-12-27 19:32"
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-28 21:27"
     }
   ]
 }
