@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 11:27",
+  "updated_at": "2026-12-31 11:11",
   "total_count": 19,
   "articles": [
     {
@@ -81,165 +81,175 @@
       "published": "2026-12-28 16:00"
     },
     {
-      "id": "cdc39dbac7f1",
-      "original_title": "Reuse Layer: What compounds when AI engineers leave the room",
-      "title": "レイヤーの再利用: AI エンジニアが部屋を離れると何が悪化するか",
+      "id": "322d512d8603",
+      "original_title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "title": "Amazon SageMaker 最適化された生成 AI 推論の推奨事項が Amazon SageMaker HyperPod クラスターで利用できるようになりました",
       "summary": [
-        "前方展開された AI エンジニアリングでは、エンジニアと AI エージェントが顧客に直接組み込まれ、数日で実稼働システムを出荷します",
-        "魅力は単純です",
-        "知識はチーム全体で複合化し、それぞれの取り組みにより、全員が次の取り組みをより迅速に行えるようになるはずです"
+        "自動化されたデプロイメントと負荷テストを使用して、独自のトラフィックと比較して、独自の HyperPod クラスター上で大規模言語モデル (LLM) を提供する最適な方法を見つけることができるようになりました",
+        "Amazon SageMaker HyperPod クラスターで LLM を提供する場合、料金を支払います"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-      "published": "2026-12-29 16:52"
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "published": "2026-12-30 23:30"
     },
     {
-      "id": "23d27fc03e68",
-      "original_title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-      "title": "人間もブラウザも不要で問題なし: Amazon Bedrock AgentCore による管理されたモデルへのアクセス",
+      "id": "c3fcd8326501",
+      "original_title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "title": "Senpex が Amazon Bedrock AgentCore 上に物流 MCP サーバーを構築した方法",
       "summary": [
-        "コーディング エージェントは開発者のラップトップを超えて活躍しています",
-        "現在では、自律型エージェント ソフトウェア ファクトリ内、継続的インテグレーション (CI) パイプライン内、またはチケットや失敗したテストへの応答など、リモート環境でも無人で実行されています"
+        "米国とカナダで事業を展開するラストマイル配送プラットフォームである Senpex は、Amazon Bedrock AgentCore 上にセルフサービスの物流エージェントを構築しました",
+        "ディスパッチャは現在、ライブ運用データから平易な言葉で回答を得ることができ、多くの場合 60 秒以内に回答が得られます"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-      "published": "2026-12-29 16:50"
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "published": "2026-12-30 19:26"
     },
     {
-      "id": "94ff0c632ecf",
-      "original_title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "title": "WEX が Amazon Bedrock AgentCore を使用して個人とエージェント向けにアイデンティティ認識型の共有 MCP ゲートウェイを構築した方法",
+      "id": "53238172b8f3",
+      "original_title": "Dropbox transforms product launch process with AWS Quick",
+      "title": "Dropbox が AWS Quick で製品発売プロセスを変革",
       "summary": [
-        "この投稿は、WEX の Dan DeLauro との共同執筆です",
-        "AI エージェントが Jira チケットを開いたり、共有ドライブを検索したり、Splunk クエリを実行したりするとき、セキュリティ チームは、誰の ID がその呼び出しを行ったのか、またそれがどのように証明されたのかを知る必要があります",
-        "規制された金融テック向け"
+        "7 億人を超える登録ユーザーにサービスを提供するファイル共有およびコラボレーション企業である Dropbox は、AWS Quick を使用して製品チームの製品発売プロセスを変革しました",
+        "各起動のコンテンツは、JIRA、Confluenc を含む 20 以上のシステムに及びました"
       ],
       "group": "official",
       "category": "AI各社公式",
       "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-      "published": "2026-12-28 18:05"
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "published": "2026-12-30 16:32"
     },
     {
-      "id": "68d958928f97",
-      "original_title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
-      "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
+      "id": "1c17e9bac34f",
+      "original_title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
       "summary": [
-        "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した",
-        "独立したクラウドテスト環境への不正侵入が原因だという"
+        "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない",
+        "そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ",
+        "声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
-      "published": "2026-12-30 09:00"
+      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "published": "2026-12-31 10:00"
     },
     {
-      "id": "5fe64ca60d27",
-      "original_title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
-      "title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "id": "16a970f28255",
+      "original_title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
+      "title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
       "summary": [
-        "AIブームを商機と捉える半導体企業たち",
-        "一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている",
-        "東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか"
+        "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった",
+        "SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
-      "published": "2026-12-30 08:00"
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "published": "2026-12-31 09:23"
     },
     {
-      "id": "7e726d9ac2dd",
-      "original_title": "2万円以上の割引で3万円台！RyzenとN150のミニPC、Amazonでセール中 [Sponsored]",
-      "title": "2万円以上の割引で3万円台！RyzenとN150のミニPC、Amazonでセール中 [Sponsored]",
+      "id": "bde1acf9ed60",
+      "original_title": "スズキ「e SKY」を買ったMT派の筆者、初EVに約1カ月乗って分かった電費と走り",
+      "title": "スズキ「e SKY」を買ったMT派の筆者、初EVに約1カ月乗って分かった電費と走り",
       "summary": [
-        "Amazonにおいて、NiPoGiのミニPC 2機種が大きな値引きとなっている",
-        "Intel N150を搭載するNiPoGi「E2」は、 直近価格からの値引きとクーポンコード「2FCKWK60」の適用で、計2万6,000円引きの3万2,998円 にて購入できる",
-        "コードは決済時に使用可能"
+        "スズキ初の軽乗用EV「e SKY」を約322万円で購入し、11月23日に納車されました",
+        "筆者がここ10年ぐらいで所有してきたクルマはすべてスズキ車で、いずれもマニュアルトランスミッション(MT)車です",
+        "アルトワークスからスイフトスポーツへと乗り換え、その後、安全装備がより充実したスイフトスポーツに買い替えました"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2167938.html",
-      "published": "2026-12-30 08:30"
+      "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2168688.html",
+      "published": "2026-12-31 06:31"
     },
     {
-      "id": "f192734d801e",
-      "original_title": "iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点",
-      "title": "iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点",
+      "id": "a532b5a299eb",
+      "original_title": "【大河原克行の「パソコン業界、東奔西走」】顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
+      "title": "【大河原克行の「パソコン業界、東奔西走」】顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
       "summary": [
-        "さまざまな意味でAIが社会に大きな影響を与え、話題を振りまいた2026年だが、そうした中で注目されたものの1つに、AIが自律的に行動してユーザーが指示した目的を達成してくれる、「AIエージェント」がある",
-        "以前より注目が高まっていたAIエージェントだが、その注目と人気を一気に高めたのは、やはりMetaの「Muse」ではないだろうか"
+        ""
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "PC Watch (AI)",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2168735.html",
-      "published": "2026-12-30 06:30"
+      "link": "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
+      "published": "2026-12-31 06:07"
     },
     {
-      "id": "3ba4ea9a0f7c",
-      "original_title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
-      "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+      "id": "7535a12ae399",
+      "original_title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
+      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
       "summary": [
-        "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました",
-        "AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています",
+        "AIを使って数学の未解決問題を解いたという報告が相次いでいます",
+        "コロンビア大学の構造生物学者であるモハメド・アルクライシ氏は、タンパク質の立体構造を予測するAI「AlphaFold」の登場で自身の研究テーマが大きく変わったとして、科学系メディアのQuanta Magazineで数学者にアドバイスを送っています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
-      "published": "2026-12-30 10:00"
+      "link": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
+      "published": "2026-12-31 11:00"
     },
     {
-      "id": "9eb9afc6e39d",
-      "original_title": "「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ",
-      "title": "「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ",
+      "id": "ccdf02399447",
+      "original_title": "史上最高の小説100選・宇宙戦艦ヤマト制作陣インタビュー・「投資の神様」の必読書などAmazonで売上トップ100のGIGAZINE記事ランキング2026年版まとめ",
+      "title": "史上最高の小説100選・宇宙戦艦ヤマト制作陣インタビュー・「投資の神様」の必読書などAmazonで売上トップ100のGIGAZINE記事ランキング2026年版まとめ",
       "summary": [
-        "毎年年末に映画評論サイトのTC Candlerが発表する「世界で最も美しい顔トップ100」の2026年版が発表されました",
-        "2025年版では日本からTWICEのサナ(湊崎紗夏)、ミナ(名井南)、モデルの池田穂乃花、女優の大和田南那、MEOVVのアンナ(田中杏奈)、LE SSERAFIMのカズハが選出されていましたが、2026年版ではミナ、池田穂乃花、大和田南那が選外となり、新たにBABYMONSTERのASA(榎並杏紗)、セクシー女優の瀬戸環奈、XGのJURIA(上田純利亜)が選出されています"
+        "GIGAZINEの記事を電子化した書籍を対象に、「2026年で最もたくさん読まれた記事トップ100」がわかるランキングを作ってみました",
+        "Google検索の影響が大きい普段のアクセス解析記事と違い、Amazonならではのランキングとなっています",
+        "なお、集計期間は2026年1月1日～12月25日となっています"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261230-most-beautiful-faces-2026/",
-      "published": "2026-12-30 09:00"
+      "link": "https://gigazine.net/news/20261231-gigazine-kindle-ranking-2026/",
+      "published": "2026-12-31 10:00"
     },
     {
-      "id": "776715aa5268",
-      "original_title": "最近使ってみたAI画像生成サイト",
-      "title": "最近使ってみたAI画像生成サイト",
+      "id": "baaceba98d96",
+      "original_title": "「Claude Code、もう追えない…」人へ。2026年の進化まとめ【解説動画付き】",
+      "title": "「Claude Code、もう追えない…」人へ。2026年の進化まとめ【解説動画付き】",
       "summary": [
-        "最近、画像を作る用事があって、GazouyaというAI画像生成サイトを使ってみました",
-        "プロンプトを入力するだけで画像を作れるので、最初は思っていたより簡単でした",
-        "猫のイラストや食べ物の写真、少しファンタジーっぽい風景など、いくつか試してみました"
+        "🎬 【解説動画付き】この記事の内容は、約3分の動画でも見られます 👇 はじめに 「Claude Codeの更新が早すぎて、もう追えない…」😰 そんな人のために、2026年の変化を1本にまとめました",
+        "更新履歴に載った2026年の版は、2.1.0（1月7日）から2.1...."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/cao1900863627/items/b698155605225e9ccd4c",
-      "published": "2026-12-30 11:16"
+      "link": "https://qiita.com/NaokiIshimura/items/c371b2964447518f01e5",
+      "published": "2026-12-31 11:05"
     },
     {
-      "id": "d678f1e756cf",
-      "original_title": "Claude Codeに本物のスマホを渡す：Manina CLI / MCPとlocate・act API",
-      "title": "Claude Codeに本物のスマホを渡す：Manina CLI / MCPとlocate・act API",
+      "id": "ae26afc0eda5",
+      "original_title": "安全性の確認と、検索や運用の確認を、同じ「問題ない」で閉じない",
+      "title": "安全性の確認と、検索や運用の確認を、同じ「問題ない」で閉じない",
       "summary": [
-        "Claude Code はコードを書き、テストを回し、ログを読めます",
-        "ただ、確認したいのが「実機の iPhone や Android で、この画面が本当にこう動くか」になると、最後は人が手で触ることになります",
-        "Manina CLI（manina）を入れると、Claude ..."
+        "AI の回答がもっともらしく見えると、確認は一度で済んだように感じます",
+        "しかし、「責任を持って使えるか」という確認と、「検索や配信、監視が成り立っているか」という確認は、見ている対象が違います",
+        "片方を見て問題がなさそうでも、もう片方は残っていることがあります"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/manina_ai/items/90bbaca802615eebf869",
-      "published": "2026-12-30 11:11"
+      "link": "https://qiita.com/zhe_Joce/items/f4f3a68e5010602dc205",
+      "published": "2026-12-31 10:40"
+    },
+    {
+      "id": "ad7aceeadce9",
+      "original_title": "How to get the AI pop-ups in your Google Docs to go away",
+      "title": "Google ドキュメントの AI ポップアップを非表示にする方法",
+      "summary": [
+        "厄介な「Gemini で書く」ポップアップを非表示にするために何をする必要があるかは次のとおりです"
+      ],
+      "group": "overseas",
+      "category": "海外・3大AI情報",
+      "source_name": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published": "2026-12-30 15:27"
     },
     {
       "id": "bad7206bbe53",
@@ -253,19 +263,6 @@
       "source_name": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "published": "2026-12-30 00:02"
-    },
-    {
-      "id": "73958f9bacd8",
-      "original_title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "title": "私たちは掘り起こし、せがみ、出版しました: 2026 年のお気に入りのスクープ",
-      "summary": [
-        "以下は、サイバーセキュリティと防衛、AI、EV と自動運転車、ベンチャー キャピタル、気候技術をカバーする、私たちのお気に入りのリストです"
-      ],
-      "group": "overseas",
-      "category": "海外・3大AI情報",
-      "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "published": "2026-12-29 23:23"
     }
   ]
 }
