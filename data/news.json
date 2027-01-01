@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31 11:11",
+  "updated_at": "2027-01-01 11:28",
   "total_count": 19,
   "articles": [
     {
       "id": "6c47c3245176",
       "original_title": "Animating worlds",
-      "title": "アニメーションの世界",
+      "title": "世界をアニメーション化する",
       "summary": [
         "アーティストが AI を使用して完全に編集可能なアニメーションを作成および改良する方法の詳細なプレビュー"
       ],
@@ -81,6 +81,20 @@
       "published": "2026-12-28 16:00"
     },
     {
+      "id": "ef5aca71fc43",
+      "original_title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "title": "Amazon EBS Adaptive Volumes と AWS Transform でブロックストレージのコストを削減",
+      "summary": [
+        "企業が AWS に移行すると、ブロック ストレージ ボリュームは通常、オンプレミスでプロビジョニングされたサイズになります",
+        "オンプレミスでは、チームはワークロードのライフサイクル全体にわたって必要となる容量に合わせてボリュームのサイズを設定し、それを事前にプロビジョニングします"
+      ],
+      "group": "official",
+      "category": "AI各社公式",
+      "source_name": "AWS AI (公式)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "published": "2026-12-31 17:56"
+    },
+    {
       "id": "322d512d8603",
       "original_title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
       "title": "Amazon SageMaker 最適化された生成 AI 推論の推奨事項が Amazon SageMaker HyperPod クラスターで利用できるようになりました",
@@ -109,47 +123,33 @@
       "published": "2026-12-30 19:26"
     },
     {
-      "id": "53238172b8f3",
-      "original_title": "Dropbox transforms product launch process with AWS Quick",
-      "title": "Dropbox が AWS Quick で製品発売プロセスを変革",
+      "id": "db5e0d2be199",
+      "original_title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
       "summary": [
-        "7 億人を超える登録ユーザーにサービスを提供するファイル共有およびコラボレーション企業である Dropbox は、AWS Quick を使用して製品チームの製品発売プロセスを変革しました",
-        "各起動のコンテンツは、JIRA、Confluenc を含む 20 以上のシステムに及びました"
-      ],
-      "group": "official",
-      "category": "AI各社公式",
-      "source_name": "AWS AI (公式)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
-      "published": "2026-12-30 16:32"
-    },
-    {
-      "id": "1c17e9bac34f",
-      "original_title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
-      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
-      "summary": [
-        "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない",
-        "そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ",
-        "声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする"
+        "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか",
+        "情シスに頼らないAI推進体制をどう作ればよいのでしょうか",
+        "「AX」のギモンを解説します"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
-      "published": "2026-12-31 10:00"
+      "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "published": "2027-01-01 08:00"
     },
     {
-      "id": "16a970f28255",
-      "original_title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
-      "title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
+      "id": "bf558bab0e9b",
+      "original_title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
       "summary": [
-        "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった",
-        "SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという"
+        "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting",
+        "Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
-      "published": "2026-12-31 09:23"
+      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "published": "2026-12-31 12:00"
     },
     {
       "id": "bde1acf9ed60",
@@ -180,89 +180,90 @@
       "published": "2026-12-31 06:07"
     },
     {
-      "id": "7535a12ae399",
-      "original_title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
-      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
+      "id": "3e8ec68611a6",
+      "original_title": "2026年発売のプレイすべきゲーム10選",
+      "title": "2026年発売のプレイすべきゲーム10選",
       "summary": [
-        "AIを使って数学の未解決問題を解いたという報告が相次いでいます",
-        "コロンビア大学の構造生物学者であるモハメド・アルクライシ氏は、タンパク質の立体構造を予測するAI「AlphaFold」の登場で自身の研究テーマが大きく変わったとして、科学系メディアのQuanta Magazineで数学者にアドバイスを送っています",
+        "年末年始は大掃除をしたり、親戚や知り合いのあいさつ回りに出かけたりと、忙しく過ごしている人も少なくないはず",
+        "そんな忙しい時間が終わって、お家でのんびりタイムを過ごしている際にプレイしたい「2026年発売のゲーム」を、海外ゲームメディアのGame Informerが10個選出しています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
-      "published": "2026-12-31 11:00"
+      "link": "https://gigazine.net/news/20270101-top-ten-games-2026/",
+      "published": "2027-01-01 09:00"
     },
     {
-      "id": "ccdf02399447",
-      "original_title": "史上最高の小説100選・宇宙戦艦ヤマト制作陣インタビュー・「投資の神様」の必読書などAmazonで売上トップ100のGIGAZINE記事ランキング2026年版まとめ",
-      "title": "史上最高の小説100選・宇宙戦艦ヤマト制作陣インタビュー・「投資の神様」の必読書などAmazonで売上トップ100のGIGAZINE記事ランキング2026年版まとめ",
+      "id": "5c9c908d4853",
+      "original_title": "あけましておめでとうございます、今年もGIGAZINEをよろしくです",
+      "title": "あけましておめでとうございます、今年もGIGAZINEをよろしくです",
       "summary": [
-        "GIGAZINEの記事を電子化した書籍を対象に、「2026年で最もたくさん読まれた記事トップ100」がわかるランキングを作ってみました",
-        "Google検索の影響が大きい普段のアクセス解析記事と違い、Amazonならではのランキングとなっています",
-        "なお、集計期間は2026年1月1日～12月25日となっています"
+        "親愛なる読者の皆さま、あけましておめでとうございますー",
+        "2027年1月1日になりました",
+        "今年もGIGAZINEをなにとぞよろしくお願いします～"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261231-gigazine-kindle-ranking-2026/",
-      "published": "2026-12-31 10:00"
+      "link": "https://gigazine.net/news/20270101-akeome-kotoyoro/",
+      "published": "2027-01-01 00:00"
     },
     {
-      "id": "baaceba98d96",
-      "original_title": "「Claude Code、もう追えない…」人へ。2026年の進化まとめ【解説動画付き】",
-      "title": "「Claude Code、もう追えない…」人へ。2026年の進化まとめ【解説動画付き】",
+      "id": "c61c2b29fceb",
+      "original_title": "AI時代のボトルネックは人間 ── 対策その2：人の承認回数の削減",
+      "title": "AI時代のボトルネックは人間 ── 対策その2：人の承認回数の削減",
       "summary": [
-        "🎬 【解説動画付き】この記事の内容は、約3分の動画でも見られます 👇 はじめに 「Claude Codeの更新が早すぎて、もう追えない…」😰 そんな人のために、2026年の変化を1本にまとめました",
-        "更新履歴に載った2026年の版は、2.1.0（1月7日）から2.1...."
+        "はじめに 「AI時代のボトルネックは人間」シリーズの2回目です",
+        "AIを何本も並べて動かしても、人の返事を待つ間は止まります",
+        "その1では返事の候補を出して、1回の返事を速くする方法を書きました"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/NaokiIshimura/items/c371b2964447518f01e5",
-      "published": "2026-12-31 11:05"
+      "link": "https://qiita.com/meccha__eeyan/items/4ddc289148051a1dac7b",
+      "published": "2027-01-01 11:06"
     },
     {
-      "id": "ae26afc0eda5",
-      "original_title": "安全性の確認と、検索や運用の確認を、同じ「問題ない」で閉じない",
-      "title": "安全性の確認と、検索や運用の確認を、同じ「問題ない」で閉じない",
+      "id": "abb148d3ae67",
+      "original_title": "Codex Desktop の設定無視によるコード送信問題など、1/1 の AI ニュース",
+      "title": "Codex Desktop の設定無視によるコード送信問題など、1/1 の AI ニュース",
       "summary": [
-        "AI の回答がもっともらしく見えると、確認は一度で済んだように感じます",
-        "しかし、「責任を持って使えるか」という確認と、「検索や配信、監視が成り立っているか」という確認は、見ている対象が違います",
-        "片方を見て問題がなさそうでも、もう片方は残っていることがあります"
+        "開発に関わる AI のニュースを毎朝まとめています",
+        "各項目の最後に出典へのリンクを付けています",
+        "2027年1月1日更新"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/zhe_Joce/items/f4f3a68e5010602dc205",
-      "published": "2026-12-31 10:40"
+      "link": "https://qiita.com/xdaily/items/c6a995402c80b6afde6f",
+      "published": "2027-01-01 11:03"
     },
     {
-      "id": "ad7aceeadce9",
-      "original_title": "How to get the AI pop-ups in your Google Docs to go away",
-      "title": "Google ドキュメントの AI ポップアップを非表示にする方法",
+      "id": "9085e6a7042b",
+      "original_title": "AI is coming up with math that even experts find strange",
+      "title": "AIは専門家ですら奇妙な数学を考え出す",
       "summary": [
-        "厄介な「Gemini で書く」ポップアップを非表示にするために何をする必要があるかは次のとおりです"
+        "AI は現在、奇妙な新しい種類の数学など、独自のアイデアを考案しているかもしれません"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "published": "2026-12-30 15:27"
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2026-12-31 19:27"
     },
     {
-      "id": "bad7206bbe53",
-      "original_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "title": "Meta は AI に関する明るい話を売り込んできたが、プライベートでは AI 最高責任者は別の絵を描いた",
+      "id": "583c601f6753",
+      "original_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "title": "AI の墓場: 成功しなかったプロジェクトとスタートアップの実行リスト",
       "summary": [
-        "もうプライベートなことだと思うなら、Alexandr Wang の一日の様子を聞いてください"
+        "Apple の度重なる遅延 Siri AI から、OpenAI の厄介な「スーパーアプリ」発売まで、中止されたり期待を裏切られた AI プロジェクトを紹介します"
       ],
       "group": "overseas",
       "category": "海外・3大AI情報",
       "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "published": "2026-12-30 00:02"
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2026-12-31 18:30"
     }
   ]
 }
