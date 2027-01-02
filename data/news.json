@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01 11:28",
+  "updated_at": "2027-01-02 11:26",
   "total_count": 19,
   "articles": [
     {
       "id": "6c47c3245176",
       "original_title": "Animating worlds",
-      "title": "世界をアニメーション化する",
+      "title": "アニメーションの世界",
       "summary": [
         "アーティストが AI を使用して完全に編集可能なアニメーションを作成および改良する方法の詳細なプレビュー"
       ],
@@ -123,33 +123,33 @@
       "published": "2026-12-30 19:26"
     },
     {
-      "id": "db5e0d2be199",
-      "original_title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
-      "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "id": "3214cf9370be",
+      "original_title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+      "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
       "summary": [
-        "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか",
-        "情シスに頼らないAI推進体制をどう作ればよいのでしょうか",
-        "「AX」のギモンを解説します"
+        "ビジネスを支えるAIへの投資をどう判断すればよいのか",
+        "実は、AI投資は「4つの問い」で整理できる",
+        "AIの価値や成果をつぶさない、投資の鍵とは"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
-      "published": "2027-01-01 08:00"
+      "link": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "published": "2027-01-02 08:00"
     },
     {
-      "id": "bf558bab0e9b",
-      "original_title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
-      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+      "id": "7c613209852f",
+      "original_title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
       "summary": [
-        "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting",
-        "Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ"
+        "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年",
+        "テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか"
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "ITmedia AI+",
-      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
-      "published": "2026-12-31 12:00"
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "published": "2027-01-02 05:00"
     },
     {
       "id": "bde1acf9ed60",
@@ -180,64 +180,76 @@
       "published": "2026-12-31 06:07"
     },
     {
-      "id": "3e8ec68611a6",
-      "original_title": "2026年発売のプレイすべきゲーム10選",
-      "title": "2026年発売のプレイすべきゲーム10選",
+      "id": "e3eb926a617f",
+      "original_title": "手のひらにすっぽり収まる卵型のマウスにシリコン製の殻をかぶせて着せ替えられるエレコムの「EGG MOUSE」レビュー",
+      "title": "手のひらにすっぽり収まる卵型のマウスにシリコン製の殻をかぶせて着せ替えられるエレコムの「EGG MOUSE」レビュー",
       "summary": [
-        "年末年始は大掃除をしたり、親戚や知り合いのあいさつ回りに出かけたりと、忙しく過ごしている人も少なくないはず",
-        "そんな忙しい時間が終わって、お家でのんびりタイムを過ごしている際にプレイしたい「2026年発売のゲーム」を、海外ゲームメディアのGame Informerが10個選出しています",
+        "エレコムが1988年に発売した卵型のマウス「EGG MOUSE(エッグマウス)」の2026年モデルが登場しました",
+        "新しいEGG MOUSEはシリコン製のカバーを交換して見た目を変えられるほか、最大3台のデバイスとペアリングできるBluetooth接続の静音マウスになっています",
+        "GIGAZINE冬のプレゼント企画で提供してもらったので、実際にどんなマウスなのか確かめてみました"
+      ],
+      "group": "japan",
+      "category": "国内主要AI情報",
+      "source_name": "GIGAZINE",
+      "link": "https://gigazine.net/news/20270102-elecom-egg-mouse/",
+      "published": "2027-01-02 10:00"
+    },
+    {
+      "id": "dd5e8239a11d",
+      "original_title": "子どもが「良かった」など短い言葉でしか話さないのはなぜか？どうすればもっと話すようになるのか？",
+      "title": "子どもが「良かった」など短い言葉でしか話さないのはなぜか？どうすればもっと話すようになるのか？",
+      "summary": [
+        "幼い子どもは親が何を聞いても「良かった」「楽しかった」など短い言葉でしか返さず、多くを語ろうとしないことがあります",
+        "この行動は多くの子どもに共通し、その理由もある程度分かっているということで、教育学の専門家が詳しく解説しています",
         "続きを読む..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20270101-top-ten-games-2026/",
-      "published": "2027-01-01 09:00"
+      "link": "https://gigazine.net/news/20270102-teen-one-word-answer/",
+      "published": "2027-01-02 08:00"
     },
     {
-      "id": "5c9c908d4853",
-      "original_title": "あけましておめでとうございます、今年もGIGAZINEをよろしくです",
-      "title": "あけましておめでとうございます、今年もGIGAZINEをよろしくです",
+      "id": "6fffa4cfe99f",
+      "original_title": "ブラウザ完結で音声のBPM・キー・Camelotコードを解析する設計メモ（Web Audio API + TypeScript）",
+      "title": "ブラウザ完結で音声のBPM・キー・Camelotコードを解析する設計メモ（Web Audio API + TypeScript）",
       "summary": [
-        "親愛なる読者の皆さま、あけましておめでとうございますー",
-        "2027年1月1日になりました",
-        "今年もGIGAZINEをなにとぞよろしくお願いします～"
-      ],
-      "group": "japan",
-      "category": "国内主要AI情報",
-      "source_name": "GIGAZINE",
-      "link": "https://gigazine.net/news/20270101-akeome-kotoyoro/",
-      "published": "2027-01-01 00:00"
-    },
-    {
-      "id": "c61c2b29fceb",
-      "original_title": "AI時代のボトルネックは人間 ── 対策その2：人の承認回数の削減",
-      "title": "AI時代のボトルネックは人間 ── 対策その2：人の承認回数の削減",
-      "summary": [
-        "はじめに 「AI時代のボトルネックは人間」シリーズの2回目です",
-        "AIを何本も並べて動かしても、人の返事を待つ間は止まります",
-        "その1では返事の候補を出して、1回の返事を速くする方法を書きました"
+        "はじめに 音源ファイルの BPM（テンポ）・キー（調）・Camelotコード（DJのハーモニックミキシング用表記） を確認したいとき、毎回サーバーへアップロードするのは待ち時間もプライバシー面の懸念もあります",
+        "この記事では、Web Audio API を使ってブラウザ内..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/meccha__eeyan/items/4ddc289148051a1dac7b",
-      "published": "2027-01-01 11:06"
+      "link": "https://qiita.com/Natalia724/items/dbb42c4a97779030303c",
+      "published": "2027-01-02 11:17"
     },
     {
-      "id": "abb148d3ae67",
-      "original_title": "Codex Desktop の設定無視によるコード送信問題など、1/1 の AI ニュース",
-      "title": "Codex Desktop の設定無視によるコード送信問題など、1/1 の AI ニュース",
+      "id": "0b76eb242ad3",
+      "original_title": "Microsoft AIのCEOとVercelのCEOが、2027年予測を15本ずつ出した。見ている未来は近いのに、受け止め方が正反対だった",
+      "title": "Microsoft AIのCEOとVercelのCEOが、2027年予測を15本ずつ出した。見ている未来は近いのに、受け止め方が正反対だった",
       "summary": [
-        "開発に関わる AI のニュースを毎朝まとめています",
-        "各項目の最後に出典へのリンクを付けています",
-        "2027年1月1日更新"
+        "Microsoft AIのCEO、Mustafa Suleymanが2026年12月29日に出した「2027年のAI予測」15本を、前の記事で読んだ",
+        "年が明けた2027年1月1日、今度はVercelのCEO、Guillermo Rauchが「2027 predict..."
       ],
       "group": "japan",
       "category": "国内主要AI情報",
       "source_name": "Qiita AIトレンド",
-      "link": "https://qiita.com/xdaily/items/c6a995402c80b6afde6f",
-      "published": "2027-01-01 11:03"
+      "link": "https://qiita.com/tkymato/items/b5fb1504a72a4f98582d",
+      "published": "2027-01-02 10:42"
+    },
+    {
+      "id": "77c2763ad70b",
+      "original_title": "How to regain control of your feed if you’re sticking with social media",
+      "title": "ソーシャルメディアを使い続けている場合にフィードのコントロールを取り戻す方法",
+      "summary": [
+        "ソーシャルメディアをやめるのは言うは易く行うは難し",
+        "ただし、フィードにうんざりしていて、ソーシャル メディアを完全にやめる準備ができていない場合は、フィードを再利用して再び機能させるための措置を講じることができます"
+      ],
+      "group": "overseas",
+      "category": "海外・3大AI情報",
+      "source_name": "TechCrunch AI",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published": "2027-01-01 18:00"
     },
     {
       "id": "9085e6a7042b",
@@ -251,19 +263,6 @@
       "source_name": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "published": "2026-12-31 19:27"
-    },
-    {
-      "id": "583c601f6753",
-      "original_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "title": "AI の墓場: 成功しなかったプロジェクトとスタートアップの実行リスト",
-      "summary": [
-        "Apple の度重なる遅延 Siri AI から、OpenAI の厄介な「スーパーアプリ」発売まで、中止されたり期待を裏切られた AI プロジェクトを紹介します"
-      ],
-      "group": "overseas",
-      "category": "海外・3大AI情報",
-      "source_name": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "published": "2026-12-31 18:30"
     }
   ]
 }
